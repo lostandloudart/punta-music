@@ -1,38 +1,192 @@
 {
-"pasan cosas":["My Tribe · Nick Warren & Ledger","DJs","Nick Warren, referente británico del progressive house y mitad de Way Out West, comparte la cabina con Ledger en Pasan Cosas."],
-"daltonica":["Daltonica","Fiestas","Ferona recibe a Daltonica en La Juanita. La fiesta va de las nueve de la noche a la una de la madrugada."],
-"solomun":["Solomun","DJs","El DJ y productor de Hamburgo, cofundador del sello Diynamic, combina graves de house con pasajes melódicos y vocales."],
-"custom by":["Custom by Coco Club","Fiestas","Coco Club lleva su fiesta Custom al Centro de Convenciones para una noche de baile en Punta del Este."],
-"oak point":["Oak Point & Lima","Fiestas","Una noche de Infinit que reúne a Oak Point y Lima en la pista de Lotus Club."],
-"nelson cedres":["Cuarteto Nelson Cedrés y Yamile Burich","En vivo","La saxofonista argentina Yamile Burich se suma al cuarteto de Nelson Cedrés para una noche de jazz en La Juanita."],
-"zorrito":["Zorrito Von y los Gustocks","En vivo","Fabián «Zorrito» Von Quintiero, tecladista que acompañó a Charly García, llega con su banda de rock y funk."],
-"black coffee":["Black Coffee","DJs","El productor sudafricano mezcla percusiones africanas, voces y bases de deep house en la celebración de Año Nuevo de Cipriani."],
-"hot since":["Hot Since 82","DJs","Daley Padley, productor británico detrás de Knee Deep in Sound, se mueve entre el deep house y el tech house."],
-"michael bibi":["Michael Bibi","DJs","El londinense que cofundó Solid Grooves lleva su tech house de bajos marcados a Narbona."],
-"music on":["Music On · Marco Carola y Mau P","DJs","El napolitano Marco Carola comparte su ciclo de house y techno con el productor neerlandés Mau P."],
-"franky":["Franky Rizardo","DJs","El DJ neerlandés presenta su ciclo FLOW, dedicado al house y a los ritmos de club."],
-"hugel":["HUGEL · Punta Verano","DJs","El productor francés cruza house y ritmos latinos en el cierre de Punta Verano frente al mar. Para mayores de 21 años."],
-"whomadewho":["WhoMadeWho","DJs","El trío de Copenhague cruza electrónica, rock independiente y voces melódicas."],
-"artbat":["ARTBAT, Mind Against y Mariano Mellino","DJs","El dúo ucraniano ARTBAT encabeza una fecha de techno melódico junto a Mind Against y Mariano Mellino."],
-"miss monique":["Miss Monique","DJs","La DJ ucraniana y fundadora de Siona Records recorre el progressive house y el techno melódico."],
-"onga x":["La K’onga y DJ Sanata","En vivo","La banda de Villa Dolores trae cuarteto cordobés y canciones románticas. DJ Sanata completa la fecha."],
-"bum bum":["Festival Bum Bum","En vivo","El festival de cuarteto nacido en Córdoba llega al Centro de Convenciones de Punta del Este."],
-"club de la cumbia":["El Club de la Cumbia","En vivo","Una noche dedicada a la cumbia en Open Park. La grilla completa se consulta en RedTickets."],
-"k4os":["K4OS","En vivo","El grupo argentino de pop combina armonías vocales, coreografías y producción electrónica."],
-"loli molina":["Loli Molina","En vivo","La guitarrista y cantautora argentina presenta sus canciones en el formato íntimo de Pueblo Narakan."],
-"drexler":["Jorge Drexler · Taracá","En vivo","El cantautor uruguayo combina guitarra, poesía y ritmos del Río de la Plata en su gira Taracá."],
-"falta y resto":["Falta y Resto","En vivo","La murga uruguaya reúne canto coral, humor político y la batería tradicional del carnaval."],
-"fernando cabrera":["Fernando Cabrera","En vivo","El compositor montevideano explora la canción uruguaya con su fraseo particular y arreglos de guitarra."],
-"fattoruso":["Ha Dúo · Fattoruso y Barrocas","En vivo","Hugo Fattoruso y Albana Barrocas cruzan teclados, voces y percusión con raíces en el candombe."],
-"placido domingo":["Plácido Domingo","En vivo","El cantante lírico español presenta un concierto en el Museo de Arte Contemporáneo Atchugarry."],
-"adriana varela":["Adriana Varela","En vivo","La intérprete argentina aborda el tango rioplatense con voz grave y fraseo conversado."],
-"nito mestre":["Nito Mestre","En vivo","La voz y flauta de Sui Generis recorre la canción y el rock acústico argentino."],
-"sasha -":["Sasha","DJs","El DJ galés, conocido por sus sesiones junto a John Digweed, trae su selección de progressive house a La Barra."],
-"polenta":["Polenta","Fiestas","La fiesta argentina mezcla pop, reguetón y clásicos de pista en el Centro de Convenciones."],
-"martínez brothers":["The Martínez Brothers y Seth Troxler","DJs","Los hermanos del Bronx se unen a Seth Troxler en una fecha de house y techno."],
-"chris stass":["Chris Stussy, Mateo Dufour y Nahomi","DJs","El productor neerlandés de house comparte cabina con Mateo Dufour y Nahomi."],
-"my tribe closing":["My Tribe · Simon Vuarambon","DJs","Simon Vuarambon, Geovhan y Diego Acosta despiden el ciclo con una selección de electrónica progresiva."],
-"massano":["Massano · Key Mood","DJs","El productor británico de techno melódico encabeza la noche de Key Mood."],
-"la tm -":["La TM · Año Nuevo","DJs","Tommy Muñoz, Puli Demaría y Ale Schultz reciben el año en Narbona."],
-"mood -":["MOOD","Fiestas","Matiné para adolescentes de 12 a 15 años." ]
+  "pasan cosas": [
+    "My Tribe · Pasan Cosas",
+    "DJs",
+    "Roy Rosenfeld y Calu Rivero con La Bomba de Tiempo en Narbona."
+  ],
+  "daltonica": [
+    "Daltonica",
+    "Fiestas",
+    "Ferona recibe a Daltonica en La Juanita. La fiesta va de las nueve de la noche a la una de la madrugada."
+  ],
+  "solomun": [
+    "Solomun",
+    "DJs",
+    "El DJ y productor de Hamburgo, cofundador del sello Diynamic, combina graves de house con pasajes melódicos y vocales."
+  ],
+  "custom by": [
+    "Custom by Coco Club",
+    "Fiestas",
+    "Coco Club lleva su fiesta Custom al Centro de Convenciones para una noche de baile en Punta del Este."
+  ],
+  "oak point": [
+    "Oak Point & Lima",
+    "Fiestas",
+    "Una noche de Infinit que reúne a Oak Point y Lima en la pista de Lotus Club."
+  ],
+  "nelson cedres": [
+    "Cuarteto Nelson Cedrés y Yamile Burich",
+    "En vivo",
+    "La saxofonista argentina Yamile Burich se suma al cuarteto de Nelson Cedrés para una noche de jazz en La Juanita."
+  ],
+  "zorrito": [
+    "Zorrito Von y los Gustocks",
+    "En vivo",
+    "Fabián «Zorrito» Von Quintiero, tecladista que acompañó a Charly García, llega con su banda de rock y funk."
+  ],
+  "black coffee": [
+    "Black Coffee",
+    "DJs",
+    "El productor sudafricano mezcla percusiones africanas, voces y bases de deep house en la celebración de Año Nuevo de Cipriani."
+  ],
+  "hot since": [
+    "Hot Since 82",
+    "DJs",
+    "Daley Padley, productor británico detrás de Knee Deep in Sound, se mueve entre el deep house y el tech house."
+  ],
+  "michael bibi": [
+    "Michael Bibi",
+    "DJs",
+    "El londinense que cofundó Solid Grooves lleva su tech house de bajos marcados a Narbona."
+  ],
+  "music on": [
+    "Music On · Marco Carola y Mau P",
+    "DJs",
+    "El napolitano Marco Carola comparte su ciclo de house y techno con el productor neerlandés Mau P."
+  ],
+  "franky": [
+    "Franky Rizardo",
+    "DJs",
+    "El DJ neerlandés presenta su ciclo FLOW, dedicado al house y a los ritmos de club."
+  ],
+  "hugel": [
+    "HUGEL · Punta Verano",
+    "DJs",
+    "El productor francés cruza house y ritmos latinos en el cierre de Punta Verano frente al mar. Para mayores de 21 años."
+  ],
+  "whomadewho": [
+    "WhoMadeWho",
+    "DJs",
+    "El trío de Copenhague cruza electrónica, rock independiente y voces melódicas."
+  ],
+  "artbat": [
+    "ARTBAT, Mind Against y Mariano Mellino",
+    "DJs",
+    "El dúo ucraniano ARTBAT encabeza una fecha de techno melódico junto a Mind Against y Mariano Mellino."
+  ],
+  "miss monique": [
+    "Miss Monique",
+    "DJs",
+    "La DJ ucraniana y fundadora de Siona Records recorre el progressive house y el techno melódico."
+  ],
+  "onga x": [
+    "La K’onga y DJ Sanata",
+    "En vivo",
+    "La banda de Villa Dolores trae cuarteto cordobés y canciones románticas. DJ Sanata completa la fecha."
+  ],
+  "bum bum": [
+    "Festival Bum Bum",
+    "En vivo",
+    "El festival de cuarteto nacido en Córdoba llega al Centro de Convenciones de Punta del Este."
+  ],
+  "club de la cumbia": [
+    "El Club de la Cumbia",
+    "En vivo",
+    "Una noche dedicada a la cumbia en Open Park. La grilla completa se consulta en RedTickets."
+  ],
+  "k4os": [
+    "K4OS",
+    "En vivo",
+    "El grupo argentino de pop combina armonías vocales, coreografías y producción electrónica."
+  ],
+  "loli molina": [
+    "Loli Molina",
+    "En vivo",
+    "La guitarrista y cantautora argentina presenta sus canciones en el formato íntimo de Pueblo Narakan."
+  ],
+  "drexler": [
+    "Jorge Drexler · Taracá",
+    "En vivo",
+    "El cantautor uruguayo combina guitarra, poesía y ritmos del Río de la Plata en su gira Taracá."
+  ],
+  "falta y resto": [
+    "Falta y Resto",
+    "En vivo",
+    "La murga uruguaya reúne canto coral, humor político y la batería tradicional del carnaval."
+  ],
+  "fernando cabrera": [
+    "Fernando Cabrera",
+    "En vivo",
+    "El compositor montevideano explora la canción uruguaya con su fraseo particular y arreglos de guitarra."
+  ],
+  "fattoruso": [
+    "Ha Dúo · Fattoruso y Barrocas",
+    "En vivo",
+    "Hugo Fattoruso y Albana Barrocas cruzan teclados, voces y percusión con raíces en el candombe."
+  ],
+  "placido domingo": [
+    "Plácido Domingo",
+    "En vivo",
+    "El cantante lírico español presenta un concierto en el Museo de Arte Contemporáneo Atchugarry."
+  ],
+  "adriana varela": [
+    "Adriana Varela",
+    "En vivo",
+    "La intérprete argentina aborda el tango rioplatense con voz grave y fraseo conversado."
+  ],
+  "nito mestre": [
+    "Nito Mestre",
+    "En vivo",
+    "La voz y flauta de Sui Generis recorre la canción y el rock acústico argentino."
+  ],
+  "sasha -": [
+    "Sasha",
+    "DJs",
+    "El DJ galés, conocido por sus sesiones junto a John Digweed, trae su selección de progressive house a La Barra."
+  ],
+  "polenta": [
+    "Polenta",
+    "Fiestas",
+    "La fiesta argentina mezcla pop, reguetón y clásicos de pista en el Centro de Convenciones."
+  ],
+  "martínez brothers": [
+    "The Martínez Brothers y Seth Troxler",
+    "DJs",
+    "Los hermanos del Bronx se unen a Seth Troxler en una fecha de house y techno."
+  ],
+  "chris stass": [
+    "Chris Stussy, Mateo Dufour y Nahomi",
+    "DJs",
+    "El productor neerlandés de house comparte cabina con Mateo Dufour y Nahomi."
+  ],
+  "my tribe closing": [
+    "My Tribe · Simon Vuarambon",
+    "DJs",
+    "Simon Vuarambon, Geovhan y Diego Acosta despiden el ciclo con una selección de electrónica progresiva."
+  ],
+  "massano": [
+    "Massano · Key Mood",
+    "DJs",
+    "El productor británico de techno melódico encabeza la noche de Key Mood."
+  ],
+  "la tm -": [
+    "La TM · Año Nuevo",
+    "DJs",
+    "Tommy Muñoz, Puli Demaría y Ale Schultz reciben el año en Narbona."
+  ],
+  "mood -": [
+    "MOOD",
+    "Fiestas",
+    "Matiné para adolescentes de 12 a 15 años."
+  ],
+  "triple nelson": [
+    "La Triple Nelson",
+    "En vivo",
+    "Christian Cary, Fernando Pintos y Rafael Ugo combinan rock y blues uruguayo. Presentan su disco De amor, de locura y de guerra."
+  ],
+  "adrian berra": [
+    "Adrián Berra",
+    "En vivo",
+    "El cantautor argentino trae sus canciones de raíz acústica a Pueblo Narakan."
+  ]
 }

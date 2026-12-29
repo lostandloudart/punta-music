@@ -77,14 +77,27 @@ def main():
     path=Path('docs/events.js')
     data=json.loads(path.read_text().split('=',1)[1])
     events=data['events']
+    cache=Path('previous.js')
+    prior={}
+    if cache.exists():
+        previous=json.loads(cache.read_text().split('=',1)[1])
+        for e in previous['events']:
+            if e['url'].startswith('https://plandeleste.com/') and e['date'][:10]>=today:
+                e.setdefault('stale',previous['updated'][:10])
+                if (dt.date.fromisoformat(today)-dt.date.fromisoformat(e['stale'])).days<=2:
+                    prior[e['url']]=e
     try:
         links=re.findall('<loc>(https://plandeleste.com/evento/[^<]+)</loc>',get('https://plandeleste.com/sitemaps/eventos.xml'))
         candidates=[u for u in links if re.search('candlelight|guy-gerber|cafe-misterio|collage-x-resolute|en-vivo|dj-|recital-|concierto-|ferona|narakan|jazz-en-|musica-en-|tributo-',u) and not re.search('piriapolis|arboretum|medio-y-medio',u)]
         with concurrent.futures.ThreadPoolExecutor(3) as pool:
-            for j in [pool.submit(plan,u) for u in candidates[-100:]]:
+            for u,j in [(u,pool.submit(plan,u)) for u in candidates[-100:]]:
                 try:merge(events,j.result())
-                except Exception as err:print('Ficha no disponible',err)
-    except Exception as err:print('Plan del Este',err)
+                except Exception as err:
+                    print('Ficha no disponible',err)
+                    merge(events,prior.get(u))
+    except Exception as err:
+        print('Plan del Este',err)
+        for e in prior.values():merge(events,e)
     try:
         for e in direct():merge(events,e)
     except Exception as err:print('Agenda del Este',err)

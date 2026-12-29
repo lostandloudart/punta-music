@@ -1,3 +1,4 @@
 node_modules/
 issues.json
 __pycache__/
+previous.js

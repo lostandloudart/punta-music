@@ -1,4 +1,4 @@
-let mode='week', focusDate=today
+let mode='cards', focusDate=today
 const asDay=d=>new Date(d+'T12:00:00Z')
 function shift(d,n){
  const x=asDay(d)
@@ -27,6 +27,14 @@ function within(d){
  return d===focusDate
 }
 function calendar(all){
+ const cards=mode==='cards'
+ $('#views').hidden=false
+ $('#heading').textContent=cards?'Cartelera':'Agenda'
+ $('#switch').textContent=cards?'Agenda ↓':'Cartelera ↑'
+ $('#switch').onclick=()=>{
+  selectView(cards?'week':'cards')
+  $('#agenda').scrollIntoView()
+ }
  const cal=$('#calendar')
  cal.replaceChildren()
  for(const btn of document.querySelectorAll('#views button')){
@@ -36,6 +44,7 @@ function calendar(all){
   btn.onclick=()=>selectView(btn.dataset.view)
  }
  day.options[0].textContent=mode==='cards'?'Todas las fechas':'Ir a fecha…'
+ if(mode==='day'&&[...day.options].some(o=>o.value===focusDate))day.value=focusDate
  if(mode==='cards')return false
  const visible=all.filter(e=>within(e.date.slice(0,10)))
  $('#count').textContent=visible.length
@@ -117,7 +126,9 @@ function calendar(all){
 function resetFilters(){
  kind='Todos'
  $('#ig').checked=false
- zone.value=day.value=query.value=''
+ $('#free').checked=false
+ zone.value=day.value=query.value=venue.value=''
+ updateVenues()
  render()
 }
 render()

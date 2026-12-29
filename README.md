@@ -19,3 +19,9 @@ El precio de RedTickets corresponde a la opción más económica detectada, salv
 Después de los dos comandos anteriores, ejecutá `python3 instagram.py`. El filtro «Con Instagram» incluye perfiles de organizadores identificados por Plan del Este y anuncios cuyo enlace original en Agenda del Este sea un post o reel público con horario exacto. No se recorren cuentas ni historias automáticamente.
 
 El botón «Sugerir un evento» abre un formulario público de GitHub. Para aceptar una propuesta, bloqueá la conversación con Lock conversation, verificá los datos y el enlace, aplicá la etiqueta aprobado y dejá el issue abierto. La siguiente ejecución diaria lo incorpora. Para retirarlo cerrá el issue o quitá la etiqueta y ejecutá Agenda diaria. El flujo descarga las propuestas en issues.json y solo publica los campos de la ficha.
+
+## Fuentes adicionales y criterios
+
+Para reproducir la actualización completa, copiá docs/events.js a previous.js antes de arrancar. Después de instagram.py ejecutá en orden tickets.py, local.py y editorial.py. El orden exacto figura en .github/workflows/agenda.yml.
+
+Entraste y Venti aportan horarios convertidos a Uruguay, y Entraste aporta lotes disponibles. Uruguay en Vacaciones y Punta Vibe complementan la agenda por localidad, sala y selección de eventos musicales. Se descartan fichas sin horario preciso o lugar definido. Las notas de prensa y reseñas en editorial.py son selecciones manuales de la temporada. Los enlaces de Google Maps usan el nombre del lugar o su dirección y, para Open Park, las coordenadas de Entraste. En embarcaciones hay que confirmar el muelle.

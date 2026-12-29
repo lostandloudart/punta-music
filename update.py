@@ -38,7 +38,7 @@ def red(url):
     zone=next((z for k,z in [('Open Park',zones[1]),('Pueblo Narakan',zones[0]),('Centro de Convenciones',zones[0]),('Atchugarry',zones[2]),('MACA',zones[2]),('Enjoy',zones[0])] if k in venue),None)
     if not zone:return
     title=field('TITLE')
-    if not any(k.lower() in title.lower() for k in bios) and not re.search('concierto|en vivo|festival musical|dj set',title,re.I):return
+    if venue!='Pueblo Narakan' and not any(k.lower() in title.lower() for k in bios) and not re.search('concierto|en vivo|festival musical|dj set',title,re.I):return
     dates=re.findall(r'\d{4}-\d\d-\d\d',re.search(r'alloweddates":"(.*?)"',s.replace(chr(92)+'"',"'"))[1])
     t=re.search(r'(\d{1,2})(?::(\d\d))?\s*hs',field('DATELONG'))
     if len(dates)!=1 or not t:return
@@ -51,6 +51,16 @@ def collect(source):
         s=fetch('https://redtickets.uy/categoria/124/Punta_del_Este/'+str(n))
         links.update('https://redtickets.uy'+x for x in re.findall('href="(/evento/[^"]+)',s))
         if f'Punta_del_Este/{n+1}"' not in s:break
+    # La categoría geográfica omite recitales indexados solo en Música.
+    try:
+        for n in range(1,16):
+            s=fetch('https://redtickets.uy/seccion/UY-2/1/'+str(n))
+            for card in s.split('class="rt-card-primary"')[1:]:
+                match=re.search('href="(/evento/[^"]+)',card)
+                if match and re.search('Pueblo Narakan|Centro de Convenciones de Punta del Este|Open Park|Atchugarry|MACA|Enjoy Punta',card[:1250],re.I):
+                    links.add('https://redtickets.uy'+match[1])
+            if f'UY-2/1/{n+1}"' not in s:break
+    except Exception as exc:errors.append(str(exc))
     return sorted(links)
 events=[]
 errors=[]

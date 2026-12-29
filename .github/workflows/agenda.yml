@@ -20,7 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - if: github.event_name != 'push'
-        run: python3 update.py
+        run: |
+          cp docs/events.js previous.js
+          python3 update.py
       - if: github.event_name != 'push'
         run: npm ci --ignore-scripts
       - if: github.event_name != 'push'
@@ -31,7 +33,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh api --paginate --slurp 'repos/{owner}/{repo}/issues?state=open&labels=aprobado&per_page=100' | jq -e 'add // []' > issues.json
       - if: github.event_name != 'push'
-        run: python3 instagram.py
+        run: |
+          python3 instagram.py
+          python3 tickets.py
+          python3 local.py
+          python3 editorial.py
       - if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'

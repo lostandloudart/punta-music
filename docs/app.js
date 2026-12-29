@@ -9,7 +9,20 @@ const date=d=>new Date(d+'T12:00:00-03:00').toLocaleDateString('es-UY',{weekday:
 const today=local(new Date()), events=window.agenda.events.filter(e=>e.date.slice(0,10)>=today)
 for(const d of new Set(events.map(e=>e.date.slice(0,10))))day.add(new Option(d===today?'Hoy · '+date(d):date(d),d))
 let kind='Todos'
-const clean=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+const venue=$('#venue')
+function updateVenues(){
+ const selection=venue.value
+ venue.replaceChildren(new Option('Todos los lugares',''))
+ const places=[...new Set(events.filter(e=>!zone.value||e.zone===zone.value).map(e=>e.venue))].sort((a,b)=>a.localeCompare(b,'es'))
+ for(const v of places)venue.add(new Option(v,v))
+ if(places.includes(selection))venue.value=selection
+}
+updateVenues()
+const clean=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')
+function match(e){
+ const text=clean([e.name,e.venue,e.zone,e.info,e.kind,e.destination,e.url.split('/').at(-1),e.zone==='Punta del Este'?'PDE':'',e.venue.includes('Atchugarry')?'MACA':''].join(' '))
+ return query.value.trim().split(/\s+/).every(word=>text.includes(clean(word)))
+}
 function add(parent,tag,value,cls){
  const el=document.createElement(tag)
  el.textContent=value||''
@@ -30,11 +43,28 @@ function show(e){
  a.replaceChildren()
  poster(a,e)
  add(a,'time',when(e)+' · '+e.kind)
+ if(e.end)add(a,'div','Finaliza a las '+e.end.slice(11)+(e.end.slice(0,10)!==e.date.slice(0,10)?' del día siguiente':''),'address')
  add(a,'h3',e.name)
  add(a,'div',e.venue+' · '+e.zone)
- add(a,'p',e.info)
+ if(e.info)add(a,'p',e.info)
+ else add(a,'p',e.kind==='En vivo'?'Presentación en vivo en '+e.venue+'.':'Fiesta en '+e.venue+'.')
+ if(e.detail)add(a,'p',e.detail)
+ if(e.press){
+  const ref=add(a,'a','Más en '+e.press[0]+' ↗','press')
+  ref.href=e.press[1]
+  ref.target='_blank'
+  ref.rel='noopener'
+ }
+ if(e.stale)add(a,'p','Última consulta exitosa el '+e.stale+'. Confirmá los datos antes de salir.')
+ if(e.provider||e.source)add(a,'div','Horario de '+(e.source||e.provider)+' · Hora de Uruguay','address')
  add(a,'strong',e.price||'Consultar precio')
  if(e.rate)add(a,'div',e.rate)
+ add(a,'br')
+ const route=add(a,'a','Cómo llegar ↗','route')
+ route.href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent((e.venue==="Open Park"?"-34.9143708,-54.8770504":null)||e.destination||[e.venue,e.zone,'Maldonado, Uruguay'].join(', '))
+ route.target='_blank'
+ route.rel='noopener'
+ if(e.destination)add(a,'div',e.destination,'address')
  add(a,'br')
  if(e.instagram){
   const ig=add(a,'a',e.post?'Ver publicación en Instagram ↗':'Instagram del organizador ↗','instagram')
@@ -43,12 +73,20 @@ function show(e){
   ig.rel='noopener'
   add(a,'br')
  }
- if(e.url===e.instagram)return
- const label=e.url.includes('plandeleste.com')?'Ver en Plan del Este':e.url.includes('agendadeleste.com')?'Ver en Agenda del Este':e.url.includes('redtickets.uy')?'Ver entradas en RedTickets':'Ver entradas en Ondapass'
+ if(e.url!==e.instagram){
+ const label=e.source?'Ver en '+e.source:e.provider&&!e.ticket?'Ver en '+e.provider:e.url.includes('plandeleste.com')?'Ver en Plan del Este':e.url.includes('agendadeleste.com')?'Ver en Agenda del Este':e.url.includes('redtickets.uy')?'Ver entradas en RedTickets':'Ver en Ondapass'
  const link=add(a,'a',label+' ↗')
  link.href=e.url
  link.target='_blank'
  link.rel='noopener'
+ }
+ if(e.ticket){
+  add(a,'br')
+  const ticket=add(a,'a','Entradas en '+e.provider+' ↗')
+  ticket.href=e.ticket
+  ticket.target='_blank'
+  ticket.rel='noopener'
+ }
  modal.showModal()
  modal.scrollTop=0
 }
@@ -61,13 +99,13 @@ function render(){
   tab.setAttribute('aria-pressed',tab.textContent===kind)
   tab.onclick=()=>{kind=tab.textContent;render()}
  }
- const all=events.filter(e=>(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&clean([e.name,e.venue,e.zone,e.info].join(' ')).includes(clean(query.value.trim())))
+ const all=events.filter(e=>(!venue.value||venue.value===e.venue)&&(!$('#free').checked||e.price==='Gratis')&&(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&match(e))
  if(calendar(all))return
  const matches=all.filter(e=>e.date.startsWith(day.value))
  $('#count').textContent=matches.length
  if(!matches.length){
   add(list,'p','No hay fechas para esta selección.')
-  add(list,'button','Ver toda la agenda').onclick=()=>{kind='Todos';$('#ig').checked=false;zone.value=day.value=query.value='';render()}
+  add(list,'button','Ver toda la agenda').onclick=resetFilters
  }
  for(const e of matches){
   const card=add(list,'button','','card'),cover=add(card,'div','','cover')
@@ -81,8 +119,13 @@ function render(){
   card.onclick=()=>show(e)
  }
 }
-$('#ig').onchange=query.oninput=zone.onchange=render
-day.onchange=()=>day.value?selectView('day',day.value):selectView('cards')
+$('#ig').onchange=$('#free').onchange=query.oninput=venue.onchange=render
+zone.onchange=()=>{updateVenues();render()}
+$('#clear').onclick=()=>{focusDate=today;resetFilters()}
+day.onchange=()=>{
+ if(mode==='cards'){focusDate=day.value||today;render()}
+ else selectView(day.value?'day':'cards',day.value||today)
+}
 $('dialog button').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal)modal.close()}
-$('footer').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de Ondapass, RedTickets y Plan del Este. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'
+$('footer').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de las fuentes enlazadas en cada ficha. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'
