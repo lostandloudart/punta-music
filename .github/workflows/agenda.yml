@@ -1,5 +1,8 @@
 name: Agenda diaria
 on:
+  push:
+    branches: [main]
+    paths: ["docs/**"]
   schedule:
     - cron: '23 10 * * *'
   workflow_dispatch:
@@ -16,15 +19,21 @@ jobs:
     environment: github-pages
     steps:
       - uses: actions/checkout@v4
-      - run: python3 update.py
-      - run: npm ci --ignore-scripts
-      - run: node prices.mjs
-      - name: Leer sugerencias aprobadas
+      - if: github.event_name != 'push'
+        run: python3 update.py
+      - if: github.event_name != 'push'
+        run: npm ci --ignore-scripts
+      - if: github.event_name != 'push'
+        run: node prices.mjs
+      - if: github.event_name != 'push'
+        name: Leer sugerencias aprobadas
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api --paginate --slurp 'repos/{owner}/{repo}/issues?state=open&labels=aprobado&per_page=100' | jq -e 'add // []' > issues.json
-      - run: python3 instagram.py
-      - run: |
+      - if: github.event_name != 'push'
+        run: python3 instagram.py
+      - if: github.event_name != 'push'
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/events.js

@@ -61,7 +61,9 @@ function render(){
   tab.setAttribute('aria-pressed',tab.textContent===kind)
   tab.onclick=()=>{kind=tab.textContent;render()}
  }
- const matches=events.filter(e=>(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&e.date.startsWith(day.value)&&clean([e.name,e.venue,e.zone,e.info].join(' ')).includes(clean(query.value.trim())))
+ const all=events.filter(e=>(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&clean([e.name,e.venue,e.zone,e.info].join(' ')).includes(clean(query.value.trim())))
+ if(calendar(all))return
+ const matches=all.filter(e=>e.date.startsWith(day.value))
  $('#count').textContent=matches.length
  if(!matches.length){
   add(list,'p','No hay fechas para esta selección.')
@@ -79,8 +81,8 @@ function render(){
   card.onclick=()=>show(e)
  }
 }
-$('#ig').onchange=query.oninput=zone.onchange=day.onchange=render
+$('#ig').onchange=query.oninput=zone.onchange=render
+day.onchange=()=>day.value?selectView('day',day.value):selectView('cards')
 $('dialog button').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal)modal.close()}
 $('footer').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de Ondapass, RedTickets y Plan del Este. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'
-render()
