@@ -1,5 +1,5 @@
 window.agenda={
-  "updated": "2026-12-29T08:30-03:00",
+  "updated": "2026-12-29T08:31-03:00",
   "events": [
     {
       "url": "https://ondapass.app/evento/29-12-my-tribe-pasan-cosas-a373",
