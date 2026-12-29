@@ -15,7 +15,7 @@ async function worker(){
    const options=[]
    for(const row of rows){
     const m=row.match(/^(.*?)\s*\((U\$S|US\$|USD|\$)\s*([\d.]+)(?:,00)?\)/)
-    if(!m||/parking|estacionamiento|traslado|club el pa.s|2x1|beneficio|exclusiv|socio|santander|prex|agotad|canje|descuento|itau|itaú|promo|prevent[a] exclusiva/i.test(row))continue
+    if(!m||/%|amigos |parking|estacionamiento|traslado|club el pa.s|2x1|beneficio|exclusiv|socio|santander|prex|agotad|canje|descuento|itau|itaú|promo|prevent[a] exclusiva/i.test(row))continue
     const value=Number(m[3].replace(/\.(?=\d{3}\b)/g,''))
     if(value>0)options.push({label:m[1],currency:m[2],value})
    }
