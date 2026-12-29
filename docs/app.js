@@ -34,6 +34,7 @@ function show(e){
  add(a,'div',e.venue+' · '+e.zone)
  add(a,'p',e.info)
  add(a,'strong',e.price||'Consultar precio')
+ if(e.rate)add(a,'div',e.rate)
  add(a,'br')
  const link=add(a,'a','Ver entradas en '+(e.url.includes('redtickets.uy')?'RedTickets':'Ondapass')+' ↗')
  link.href=e.url

@@ -1,5 +1,5 @@
 window.agenda={
-  "updated": "2026-12-29T08:29-03:00",
+  "updated": "2026-12-29T08:30-03:00",
   "events": [
     {
       "url": "https://ondapass.app/evento/29-12-my-tribe-pasan-cosas-a373",
@@ -437,9 +437,10 @@ window.agenda={
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/f7f07897-21cc-4369-b7a4-dee375e9d217_Event_35314.jpg",
-      "price": "",
+      "price": "Desde $ 2.290",
       "info": "Una noche dedicada a la cumbia en Open Park. La grilla completa se consulta en RedTickets.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Campo Tanda 4"
     },
     {
       "url": "https://ondapass.app/evento/8-01-my-tribe-closing-you-are-my-tribe-42ed",
@@ -459,9 +460,10 @@ window.agenda={
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/6fd7a1d3-4cf5-4c0c-80fa-12df38e255a9_Event_34772.jpg",
-      "price": "",
+      "price": "Desde $ 2.120",
       "info": "El grupo argentino de pop combina armonías vocales, coreografías y producción electrónica.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Amigos PianoPiano 20% off - Campo General"
     },
     {
       "url": "https://redtickets.uy/evento/Loli-Molina-I-Punta-del-Este-I-08-de-Enero/35547/",
@@ -470,9 +472,10 @@ window.agenda={
       "venue": "Pueblo Narakan",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/3972f07f-e560-4730-b16c-231008a1d78e_Event_35547.jpg",
-      "price": "",
+      "price": "Desde $ 770",
       "info": "La guitarrista y cantautora argentina presenta sus canciones en el formato íntimo de Pueblo Narakan.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Taburete en Barra o Silla en Mesa Compartida"
     },
     {
       "url": "https://redtickets.uy/evento/POLENTA-0801--PUNTA-DEL-ESTE/35462/",
@@ -481,9 +484,10 @@ window.agenda={
       "venue": "Centro de Convenciones de Punta del Este",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/076c47d2-6e11-494f-9413-f7426691cfb8_Event_0.jpg",
-      "price": "",
+      "price": "Desde US$ 30",
       "info": "La fiesta argentina mezcla pop, reguetón y clásicos de pista en el Centro de Convenciones.",
-      "kind": "Fiestas"
+      "kind": "Fiestas",
+      "rate": "General - Lote 2"
     },
     {
       "url": "https://ondapass.app/evento/key-presenta-chris-stassy-2d08",
@@ -514,9 +518,10 @@ window.agenda={
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/fbf833e2-5a99-4f6b-a66b-a615f0878940_Event_34875.jpg",
-      "price": "",
+      "price": "Desde $ 2.520",
       "info": "El cantautor uruguayo combina guitarra, poesía y ritmos del Río de la Plata en su gira Taracá.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "CAMPO GENERAL TANDA 1"
     },
     {
       "url": "https://redtickets.uy/evento/Falta-y-Resto-l-Punta-del-Este-l-15-de-Enero/35514/",
@@ -525,9 +530,10 @@ window.agenda={
       "venue": "Pueblo Narakan",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/dfd8a3d9-1210-4fc2-b006-dcb44f4e63e2_Event_35514.jpg",
-      "price": "",
+      "price": "Desde $ 1.880",
       "info": "La murga uruguaya reúne canto coral, humor político y la batería tradicional del carnaval.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Taburete en Barra o Silla en Mesa Compartida"
     },
     {
       "url": "https://ondapass.app/evento/croqueta-join-the-experience-e733",
@@ -580,9 +586,10 @@ window.agenda={
       "venue": "Pueblo Narakan",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/f84eff29-947e-49ee-9519-ba07de1a3c24_Event_35550.jpg",
-      "price": "",
+      "price": "Desde $ 770",
       "info": "Hugo Fattoruso y Albana Barrocas cruzan teclados, voces y percusión con raíces en el candombe.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Taburete en Barra o Silla en Mesa Compartida"
     },
     {
       "url": "https://ondapass.app/evento/key-mood-w-massano-more-d11a",
@@ -602,9 +609,22 @@ window.agenda={
       "venue": "Pueblo Narakan",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/831138ef-3697-4779-bf7a-44e01c70653b_Event_35548.jpg",
-      "price": "",
+      "price": "Desde $ 1.480",
       "info": "El compositor montevideano explora la canción uruguaya con su fraseo particular y arreglos de guitarra.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Taburete en Barra o Silla en Mesa Compartida"
+    },
+    {
+      "url": "https://redtickets.uy/evento/Placido-Domingo-en-el-MACA/35644/",
+      "date": "2027-02-06T20:30",
+      "name": "Plácido Domingo",
+      "venue": "Museo de Arte Contemporáneo Atchugarry",
+      "zone": "Manantiales",
+      "image": "https://files.redtickets.uy/imagenes/2f7d1d58-b05f-400f-9bfd-4b35d36effb8_Event_35644.jpg",
+      "price": "Desde $ 5.090",
+      "info": "El cantante lírico español presenta un concierto en el Museo de Arte Contemporáneo Atchugarry.",
+      "kind": "En vivo",
+      "rate": "GENERAL"
     },
     {
       "url": "https://ondapass.app/evento/key-presenta-the-martinez-brothers-seth-troxler-pde-6317",
@@ -624,9 +644,10 @@ window.agenda={
       "venue": "Pueblo Narakan",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/8c2b34ea-767e-48e1-b99d-5e3e0c2f26fa_Event_35513.jpg",
-      "price": "",
+      "price": "Desde $ 2.080",
       "info": "La intérprete argentina aborda el tango rioplatense con voz grave y fraseo conversado.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Taburete en Barra o Silla en Mesa Compartida"
     },
     {
       "url": "https://redtickets.uy/evento/Nito-Mestre-I-Punta-del-Este-I-26-de-Febrero/35515/",
@@ -635,9 +656,10 @@ window.agenda={
       "venue": "Pueblo Narakan",
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/922f1cc3-7e28-4d87-8f9b-b419505a7922_Event_35515.jpg",
-      "price": "",
+      "price": "Desde $ 2.580",
       "info": "La voz y flauta de Sui Generis recorre la canción y el rock acústico argentino.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "rate": "Taburete en Barra o Silla en Mesa Compartida"
     }
   ]
 }

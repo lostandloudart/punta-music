@@ -35,7 +35,7 @@ def red(url):
     s=fetch(url)
     def field(k):return html.unescape(re.search('TXT'+k+'" >([^<]+)',s)[1]).strip()
     venue=field('ADDRESS').split(' - ')[0]
-    zone=next((z for k,z in [('Open Park',zones[1]),('Pueblo Narakan',zones[0]),('Centro de Convenciones',zones[0]),('MACA',zones[2]),('Enjoy',zones[0])] if k in venue),None)
+    zone=next((z for k,z in [('Open Park',zones[1]),('Pueblo Narakan',zones[0]),('Centro de Convenciones',zones[0]),('Atchugarry',zones[2]),('MACA',zones[2]),('Enjoy',zones[0])] if k in venue),None)
     if not zone:return
     title=field('TITLE')
     if not any(k.lower() in title.lower() for k in bios) and not re.search('concierto|en vivo|festival musical|dj set',title,re.I):return
