@@ -87,7 +87,7 @@ function updateVenues(){
 region()
 const clean=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'')
 function match(e){
- const text=clean([e.name,e.venue,e.zone,e.info,e.kind,e.destination,e.url.split('/').at(-1),e.zone==='Punta del Este'?'PDE':e.zone==='Montevideo'?'MVD':'',e.venue.includes('Atchugarry')?'MACA':''].join(' '))
+ const text=clean([e.name,e.venue,e.zone,e.info,e.genre,e.detail,e.kind,e.destination,e.url.split('/').at(-1),e.zone==='Punta del Este'?'PDE':e.zone==='Montevideo'?'MVD':'',e.venue.includes('Atchugarry')?'MACA':''].join(' '))
  return query.value.trim().split(/\s+/).every(word=>text.includes(clean(word)))
 }
 function add(parent,tag,value,cls){
@@ -98,11 +98,14 @@ function add(parent,tag,value,cls){
  return el
 }
 function poster(parent,e){
+ parent.classList.add('artwork')
+ parent.style.setProperty('--tilt', (Number(e.date.slice(8,10))%3-1)*13+'deg')
  if(!e.image.startsWith('https://'))return
  const img=add(parent,'img')
  img.loading='lazy'
  img.alt=''
- img.onerror=()=>img.remove()
+ img.onload=()=>parent.classList.remove('artwork')
+ img.onerror=()=>{parent.classList.add('artwork');img.remove()}
  img.src=e.image
 }
 function eventURL(e){
@@ -131,6 +134,9 @@ function show(e){
  const grid=add(a,'div','','sheet')
  const visual=add(grid,'div','','visual')
  poster(visual,e)
+ const signature=$('.brand').cloneNode(true)
+ signature.classList.add('signed')
+ visual.append(signature)
  const content=add(grid,'div','','copy')
  const dateLabel=labelDate(e.date.slice(0,10),{weekday:'long',day:'numeric',month:'long',year:'numeric'})
  add(content,'time',e.kind+(e.format?'  /  '+e.format:''))
@@ -192,7 +198,13 @@ function show(e){
  if(e.ticket)external(sources,e.provider,e.ticket)
  if(e.press)external(sources,e.press[0],e.press[1])
  if(e.instagram&&e.instagram!==e.url)external(sources,e.post?'Publicación de Instagram':'Instagram del organizador',e.instagram)
- modal.showModal()
+ const more=events.filter(other=>other.venue===e.venue&&other.zone===e.zone&&other.date>e.date).slice(0,3)
+ if(more.length){
+  add(content,'h4','Próximas fechas en '+e.venue)
+  for(const next of more)add(content,'button',when(next)+' · '+next.name+' ↗','related').onclick=()=>show(next)
+ }
+ if(!modal.open)modal.showModal()
+ else modal.querySelector('button').focus({preventScroll:true})
  modal.scrollTop=0
 }
 function when(e){return date(e.date.slice(0,10))+' · '+e.date.slice(11)+' h'}
@@ -239,4 +251,5 @@ day.onchange=()=>{
 $('dialog button').onclick=()=>modal.close()
 modal.onclose=()=>{if(location.hash.startsWith('#evento='))history.replaceState(null,'',location.pathname+location.search)}
 modal.onclick=e=>{if(e.target===modal)modal.close()}
-$('footer').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de las fuentes enlazadas en cada ficha. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'
+$('#signature').append($('.brand').cloneNode(true))
+$('#updated').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de las fuentes enlazadas en cada ficha. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'

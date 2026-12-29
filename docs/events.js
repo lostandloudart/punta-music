@@ -13,7 +13,11 @@ window.agenda={
       "source": "Punta Vibe",
       "info": "El atardecer en el parque del MACA reúne a Carlita, Jimi Jules, Ahmed Spins, Ankhoï, Badaró y Enrico. La fecha integra el ciclo Réveillon Punta. Revisá si el pase incluye una fecha o el ciclo completo.",
       "ticket": "https://www.ingresse.com/reveillon-punta-del-este-26-27-usd/",
-      "provider": "Ingresse"
+      "provider": "Ingresse",
+      "genre": "House · Afro house",
+      "practical": [
+        "La venta anuncia pases para el ciclo Réveillon Punta. Comprobá que tu pase incluya el 29 de diciembre."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/29-12-my-tribe-pasan-cosas-a373",
@@ -29,7 +33,11 @@ window.agenda={
       "provider": "Venti",
       "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "end": "2026-12-30T03:00",
-      "detail": "Mayores de 21 años. Venti muestra las 19:00 en su calendario y las 18:00 en el anuncio. Confirmá la apertura antes de salir."
+      "detail": "Mayores de 21 años. Venti muestra las 19:00 en su calendario y las 18:00 en el anuncio. Confirmá la apertura antes de salir.",
+      "genre": "House progresivo · Percusión",
+      "practical": [
+        "Mayores de 21 años. El anuncio y el calendario de Venti difieren en la apertura (18:00 o 19:00)."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/daltonica-0c4e",
@@ -39,13 +47,17 @@ window.agenda={
       "zone": "José Ignacio",
       "image": "https://images.venti.live/user-images/1797673526035-lg.jpg",
       "price": "Desde US$ 20",
-      "info": "Ferona recibe a Daltonica en La Juanita. La fiesta va de las nueve de la noche a la una de la madrugada.",
+      "info": "Daltonica abre la noche en Ferona, en la zona de La Juanita. Es una fecha de cuatro horas, desde las nueve hasta la una, más temprana que las fiestas que arrancan a medianoche.",
       "kind": "Fiestas",
       "ticket": "https://venti.live/evento/daltonica",
       "provider": "Venti",
       "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2026-12-30T01:00"
+      "end": "2026-12-30T01:00",
+      "genre": "Fiesta · La Juanita",
+      "practical": [
+        "La entrada se ofrece por Venti. La grilla individual de artistas no figura en la ficha de venta."
+      ]
     },
     {
       "url": "https://redtickets.uy/evento/Pablo-Vares-y-Valeria-Galan-I-Flamenco-y-Handpan/35355/",
@@ -59,7 +71,11 @@ window.agenda={
       "kind": "En vivo",
       "rate": "Silla o taburete en mesa comartida o barra",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Flamenco · Handpan",
+      "practical": [
+        "La entrada más económica corresponde a una ubicación compartida, no a una mesa privada."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/solomun-pde-2026-d5a6",
@@ -80,7 +96,11 @@ window.agenda={
         "Electronic Groove",
         "https://ege.electronicgroove.com/key-producciones-anuncia-su-calendario-para-punta-del-este-2027/"
       ],
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "House · Electrónica",
+      "practical": [
+        "El cierre corresponde a la fiesta completa. La entrada general y el campo VIP son sectores distintos."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/custom-by-coco-club-pde-6086",
@@ -90,9 +110,13 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/e6bf8b1f-34af-48b6-8d01-4bd2695c4769_Event_34409.jpg",
       "price": "US$ 70 – US$ 150",
-      "info": "Coco Club lleva su fiesta Custom al Centro de Convenciones para una noche de baile en Punta del Este.",
+      "info": "Custom es la propuesta de Coco Club para el Centro de Convenciones. Es una de las fiestas de gran formato del 29 de diciembre y arranca a pocos minutos de la medianoche.",
       "kind": "Fiestas",
-      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay"
+      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay",
+      "genre": "Fiesta · Club",
+      "practical": [
+        "El acceso es por el Centro de Convenciones, en la zona del parque El Jagüel."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/oak-point-lima-by-infinit-b9ba",
@@ -102,8 +126,13 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://img.cobraticket.uy/CjkVI7SqT71yEX1RSSSAd.jpg",
       "price": "Desde US$ 20",
-      "info": "Una noche de Infinit que reúne a Oak Point y Lima en la pista de Lotus Club.",
-      "kind": "Fiestas"
+      "info": "Oak Point y Lima comparten la fecha de Infinit en Lotus Club. La venta corresponde a una misma noche en La Barra, con inicio al final del día 29.",
+      "kind": "Fiestas",
+      "genre": "Fiesta · Club",
+      "end": "2026-12-30T06:00",
+      "practical": [
+        "Verificá el nombre de la fiesta en el acceso. En la zona se anuncian fechas bajo las marcas OAK y Lotus."
+      ]
     },
     {
       "url": "https://app.entraste.com/events/palito-bombon",
@@ -115,9 +144,13 @@ window.agenda={
       "kind": "Fiestas",
       "price": "Desde US$ 50",
       "image": "https://storage.googleapis.com/entraste-media/1791986371_14257ee2db523478.webp",
-      "info": "Consultá la programación y las condiciones de ingreso en Entraste.",
+      "info": "Palito Bombón llega al predio de La 104 con una fiesta de cachengue y pop. La convocatoria es para la noche del martes 29, en el corredor de Manantiales.",
       "rate": "Preventa 5 +23",
-      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay"
+      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay",
+      "genre": "Cachengue · Pop",
+      "practical": [
+        "Las carteleras difieren sobre la disponibilidad. Consultá el lote activo en Entraste antes de salir."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/punta-verano-2027-hedkandi-albarino-y-mar-353b",
@@ -127,9 +160,15 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/30350_banner6.png",
       "price": "Desde $ 7.245",
-      "info": "Fiesta en Narbona. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "La fiesta de tarde de Hedkandi une música house, vinos y gastronomía de mar en Narbona. La edición con Albariño y Mar reúne a Punta Verano y Wine Locals.",
       "kind": "Fiestas",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay"
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
+      "genre": "House · Sunset",
+      "ticket": "https://mientrada.com.uy/PuntaVerano/evento/punta-verano-2027-hedkandi-ampamp-albarino-y-mar-30350",
+      "provider": "Mi Entrada",
+      "practical": [
+        "La organización anuncia servicio de comida y barra libre premium. Revisá la modalidad de tu entrada."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/mood-open-summer-2027-bee8",
@@ -139,8 +178,12 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/bc72804d-358b-48bd-a52b-7be693964e45_Event_35571.jpg",
       "price": "$ 900 – $ 1.200",
-      "info": "Matiné para adolescentes de 12 a 15 años.",
-      "kind": "Fiestas"
+      "info": "MOOD abre su temporada con una matiné en Lotus Club. La música empieza a las siete de la tarde y la propuesta está dirigida a un público adolescente.",
+      "kind": "Fiestas",
+      "genre": "Matiné · Adolescentes",
+      "practical": [
+        "Ingreso de 12 a 15 años. La edición de Año Nuevo tiene entrada independiente."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/cuarteto-nelson-cedres-y-yamile-burich-9d51",
@@ -150,13 +193,14 @@ window.agenda={
       "zone": "José Ignacio",
       "image": "https://images.venti.live/user-images/1797677859819-lg.jpg",
       "price": "Desde US$ 20",
-      "info": "La saxofonista argentina Yamile Burich se suma al cuarteto de Nelson Cedrés para una noche de jazz en La Juanita.",
+      "info": "La formación de Nelson Cedrés recibe a la saxofonista Yamile Burich. En este formato el saxo puede llevar la melodía y después ceder espacio a la improvisación de los demás músicos.",
       "kind": "En vivo",
       "ticket": "https://venti.live/evento/cuarteto-nelson-cedres-y-yamile-burich",
       "provider": "Venti",
       "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2026-12-31T01:00"
+      "end": "2026-12-31T01:00",
+      "genre": "Jazz · Cuarteto"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1093-tributo-a-creedence-clearwater-revival",
@@ -170,7 +214,8 @@ window.agenda={
       "source": "Uruguay en Vacaciones",
       "info": "El Pantano Gris repasa el repertorio de Creedence Clearwater Revival, la banda californiana que mezcló rock, blues y country a fines de los sesenta.",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "rate": "Precio de referencia de Uruguay en Vacaciones"
+      "rate": "Precio de referencia de Uruguay en Vacaciones",
+      "genre": "Rock de raíces · Tributo"
     },
     {
       "url": "https://puntavibe.com/eventos/yacht-party-bye-bye-2026-2026-12-30",
@@ -187,7 +232,11 @@ window.agenda={
       "ticket": "https://www.passline.com/eventos/yacht-party-bye-bye-2026",
       "provider": "Passline",
       "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay"
+      "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
+      "genre": "DJs · Fiesta a bordo",
+      "practical": [
+        "La salida es la noche del 30 de diciembre, no la del 31. Las mesas VIP se consultan aparte."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/imanol-theic-30-12-383a",
@@ -197,11 +246,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://storage.googleapis.com/entraste-media/1798117196_d0f2d5955173f079.webp",
       "price": "Desde $ 500",
-      "info": "Fiesta en Soho, Punta del Este. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Imanol Theic encabeza la noche del miércoles en Soho, en la rambla del puerto. El inicio publicado corresponde al final del 30 de diciembre, la noche previa a Año Nuevo.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/imanol-theic-3012",
       "provider": "Entraste",
-      "rate": "Primera tanda"
+      "rate": "Primera tanda",
+      "genre": "Fiesta · Puerto"
     },
     {
       "url": "https://ondapass.app/evento/ano-nuevo-en-el-mar-291f",
@@ -214,7 +264,12 @@ window.agenda={
       "info": "En cabina, Pam Mac Allister, Noda, Martin Kai y Paolo Giuliano.",
       "kind": "DJs",
       "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
-      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa."
+      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
+      "genre": "DJs · Navegación",
+      "end": "2026-12-31T20:00",
+      "practical": [
+        "Apertura 16:00, salida 16:30 y llegada al puerto 20:00. La entrada individual vale para la fecha elegida."
+      ]
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/842-ano-nuevo-en-the-grand-hotel",
@@ -232,6 +287,10 @@ window.agenda={
       "press": [
         "El País",
         "https://www.elpais.com.uy/vida-actual/verano/donde-festejar-ano-nuevo-en-punta-del-este-de-cenas-en-hoteles-a-fiestas-frente-al-mar-y-un-atardecer-en-barco"
+      ],
+      "genre": "Música en vivo · DJ set",
+      "practical": [
+        "Esta entrada corresponde al salón de la cena. El evento de Peces Raros en HUMA tiene otra entrada."
       ]
     },
     {
@@ -243,7 +302,12 @@ window.agenda={
       "image": "https://get-in.com/_next/image?url=https%3A%2F%2Fstatic.getin.xyz%2Fgallery%2Fdesktop_cover_20261028_152029_426089.png&w=640&q=90",
       "price": "Desde US$ 400",
       "info": "El productor sudafricano mezcla percusiones africanas, voces y bases de deep house en la celebración de Año Nuevo de Cipriani.",
-      "kind": "DJs"
+      "kind": "DJs",
+      "genre": "Afro house · Deep house",
+      "end": "2027-01-01T06:00",
+      "practical": [
+        "Verificá el acceso asignado en tu entrada. La programación de Cipriani utiliza más de un espacio."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/punta-verano-2027-reveillon-unique-3b1a",
@@ -253,8 +317,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/30351_banner6.png",
       "price": "Desde $ 18.300",
-      "info": "Fiesta en Serena Hotel, Mansa Beach. Consultá la programación y las condiciones de ingreso en Ondapass.",
-      "kind": "Fiestas"
+      "info": "Réveillon Unique es la celebración de medianoche de Punta Verano frente a la Mansa. El encuentro comienza en Serena Hotel una hora antes del cambio de año.",
+      "kind": "Fiestas",
+      "genre": "Fiesta · Réveillon",
+      "practical": [
+        "Revisá las condiciones de consumo del pase elegido. Las otras fechas de Punta Verano tienen servicios diferentes."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/la-tm-new-years-eve-pde-narbona-31-12-25-d503",
@@ -264,9 +332,13 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://imagenes.passline.com/eventos/la-tm-new-years-eve-pde-narbona-3112-545053-rec.jpg",
       "price": "Desde $ 8.000",
-      "info": "Tommy Muñoz, Puli Demaría y Ale Schultz reciben el año en Narbona.",
+      "info": "Tommy Muñoz, Puli Demaría y Ale Schultz comparten la fiesta en Narbona. La TM arma una noche de baile con varios DJs y una misma entrada para la celebración.",
       "kind": "DJs",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay"
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
+      "genre": "DJs · Año Nuevo",
+      "practical": [
+        "La convocatoria es el 31 antes de medianoche. El horario individual de cada DJ no está detallado."
+      ]
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/844-ano-nuevo-on-point-2027",
@@ -278,9 +350,13 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "source": "Uruguay en Vacaciones",
-      "info": "",
+      "info": "On Point recibe el año en Manantiales Point, en la zona del puerto de Punta del Este. La apertura anunciada es a las 23:55, justo antes del brindis.",
       "ticket": "https://www.passline.com/eventos/new-year-on-point-587994",
-      "provider": "Passline"
+      "provider": "Passline",
+      "genre": "Fiesta · Puerto",
+      "practical": [
+        "El nombre del local incluye Manantiales, pero la dirección publicada corresponde al puerto de Punta del Este."
+      ]
     },
     {
       "url": "https://puntavibe.com/eventos/spoy-nye-en-oak-2026-12-31",
@@ -294,7 +370,10 @@ window.agenda={
       "source": "Punta Vibe",
       "info": "La celebración de Año Nuevo de OAK comienza poco antes de medianoche en La Barra. En Flashpass se pueden consultar los sectores de la fiesta.",
       "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-01T07:00"
+      "end": "2027-01-01T07:00",
+      "genre": "Fiesta · Año Nuevo",
+      "ticket": "https://events.flashpass.com.ar/eventos/ano-nuevo-oak-5899",
+      "provider": "Flashpass"
     },
     {
       "url": "https://puntavibe.com/eventos/primero-sol-huma-2026-12-31",
@@ -315,7 +394,11 @@ window.agenda={
         "Jodify",
         "https://jodify.com.ar/event/3ff4f293-5626-4c22-880d-dffc27816f2d"
       ],
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Electrónica en vivo · Indie",
+      "practical": [
+        "El acceso es por The Grand Hotel, piso 9. La barra libre anunciada va de 23:59 a 06:00."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/hot-since-82-nye-la-finca-fragment-1ef6",
@@ -325,14 +408,18 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://images.venti.live/user-images/1788868982992-lg.jpg",
       "price": "US$ 100 – US$ 200",
-      "info": "Daley Padley, productor británico detrás de Knee Deep in Sound, se mueve entre el deep house y el tech house.",
+      "info": "El británico Daley Padley, conocido como Hot Since 82, lleva su sonido de club a una celebración conjunta de La Finca y Fragment. El predio de esta fecha es Medellín Polo Club.",
       "kind": "DJs",
       "ticket": "https://venti.live/evento/hot-since-82-NYE-la-finca-&-fragment",
       "provider": "Venti",
       "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
       "destination": "Medellín Polo Club, Ruta 10 km 176, Maldonado, Uruguay",
       "end": "2027-01-01T06:00",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Deep house · Tech house",
+      "practical": [
+        "Programá la vuelta desde la ruta 10. El predio está en el km 176, fuera de la península."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/fantasy-nye-2027-5bb2",
@@ -342,12 +429,16 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1790265566_f6e68dd2868597e5.webp",
       "price": "Desde US$ 140",
-      "info": "Fiesta en Open Park. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Fantasy recibe el año con una fiesta de cachengue en Open Park, junto al puente de La Barra. La propuesta está orientada a la pista y al repertorio popular de fiesta.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/fantasy-nye-2027",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "rate": "Lote general 7"
+      "rate": "Lote general 7",
+      "genre": "Cachengue · Año Nuevo",
+      "practical": [
+        "La entrada es para Fantasy en Open Park. Confirmá el predio, ya que hay otros eventos con nombres similares."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/el-templo-nye-2027-5095",
@@ -357,12 +448,16 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://storage.googleapis.com/entraste-media/1790701528_1c7b13eb4e397b08.webp",
       "price": "Desde US$ 150",
-      "info": "Fiesta en El bosque. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "El Templo instala su celebración en El Bosque, sobre la ruta 10. El horario de las 23:59 marca la noche del 31, aunque gran parte de la fiesta transcurre el 1 de enero.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/el-templo-nye-2027",
       "provider": "Entraste",
       "destination": "Ruta 10 km 169, Maldonado, Uruguay",
-      "rate": "PREVENTA 10 +30"
+      "rate": "PREVENTA 10 +30",
+      "genre": "Fiesta · Año Nuevo",
+      "practical": [
+        "La referencia de acceso es el km 169 de la ruta 10. Revisá la categoría de tu pase antes de comprar."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/montoya-nye-7d3a",
@@ -372,13 +467,17 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://images.venti.live/user-images/1791748721281-lg.jpg",
       "price": "Desde US$ 180",
-      "info": "Fiesta en Montoya. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "La Chacra Productions, Puzzle, Envuelto Group, OP y Be Blackout organizan la celebración frente al mar en Montoya Beach. La propuesta incluye barra libre y tiene tres sectores.",
       "kind": "Fiestas",
       "ticket": "https://venti.live/evento/montoya-nye-2027",
       "provider": "Venti",
       "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
       "destination": "Playa Montoya, La Barra, Maldonado, Uruguay",
-      "end": "2027-01-01T06:00"
+      "end": "2027-01-01T06:00",
+      "genre": "Fiesta de playa · Año Nuevo",
+      "practical": [
+        "General +21, VIP +24 y backstage +27. Elegí el sector según el requisito de ingreso."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/ano-nuevo-en-ferona-5ad2",
@@ -388,12 +487,13 @@ window.agenda={
       "zone": "José Ignacio",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "price": "",
-      "info": "Fiesta en Ferona La Juanita. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Ferona celebra el cambio de año en La Juanita. La fecha de medianoche forma parte de la programación de verano del espacio, que también recibe bandas y ciclos de DJs durante enero.",
       "kind": "Fiestas",
       "ticket": "https://venti.live/evento/a-o-nuevo-en-ferona",
       "provider": "Venti",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2027-01-01T05:00"
+      "end": "2027-01-01T05:00",
+      "genre": "Fiesta · Año Nuevo"
     },
     {
       "url": "https://ondapass.app/evento/nye-en-soho-9ed0",
@@ -403,11 +503,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://storage.googleapis.com/entraste-media/1797007645_caa4036f18636c6a.webp",
       "price": "Desde $ 1000",
-      "info": "Fiesta en Soho, Punta del Este. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "La fiesta de Soho se hace en la rambla del puerto, en la península. El ingreso publicado es a las 23:59 del jueves, con baile durante la madrugada del viernes.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/nye-en-soho",
       "provider": "Entraste",
-      "rate": "segunda tanda"
+      "rate": "segunda tanda",
+      "genre": "Fiesta · Año Nuevo"
     },
     {
       "url": "https://app.entraste.com/events/sensation-new-years-eve",
@@ -419,9 +520,10 @@ window.agenda={
       "kind": "DJs",
       "price": "Desde US$ 150",
       "image": "https://storage.googleapis.com/entraste-media/1789780754_f380466337514f68.webp",
-      "info": "Toman, Agustín Clark, Dellacasa y Sour District integran la programación electrónica de Año Nuevo en La 104.",
+      "info": "La pista electrónica de Sensation combina a Toman y Agustín Clark con Dellacasa y Sour District. Key participa en la selección musical de esta celebración en La 104.",
       "rate": "Preventa 11",
-      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay"
+      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay",
+      "genre": "House · Electrónica"
     },
     {
       "url": "https://venti.live/evento/s31-12-2026-collage-nye-aguaverde-wine-lodge",
@@ -433,9 +535,13 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "image": "https://images.venti.live/user-images/1792787991757-lg.jpg",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Collage Universe reúne dos formatos de cabina en Aguaverde. Primero se anuncian Sibil y Mayell en dúo. Tomas Station, Gulp y Momo Trosman comparten otro set entre tres DJs.",
       "end": "2027-01-01T07:00",
-      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay"
+      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay",
+      "genre": "House · Sesiones compartidas",
+      "practical": [
+        "Las mesas VIP se gestionan por separado. La productora identifica su cuenta como @collage_universe_."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/aura-nye-fb4e",
@@ -445,9 +551,14 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://cdn.flashpass.com.ar/events/portadas/R1lbCSkGktQJ.webp",
       "price": "US$ 160 – US$ 200",
-      "info": "Fiesta en Rock & Roll. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Aura recibe el año en Roll & Rock, sobre la Brava. La apertura se anuncia después del brindis, a diferencia de las fiestas que comienzan antes de medianoche.",
       "kind": "Fiestas",
-      "destination": "Parada 8, Playa Brava, Punta del Este, Uruguay"
+      "destination": "Parada 8, Playa Brava, Punta del Este, Uruguay",
+      "genre": "Fiesta · Playa Brava",
+      "end": "2027-01-01T08:00",
+      "practical": [
+        "La fecha de ingreso es el 1 de enero a las 00:30, en la madrugada que sigue al 31."
+      ]
     },
     {
       "url": "https://puntavibe.com/eventos/after-hour-power-boat-edition-ano-nuevo-en-el-mar-2027-01-01",
@@ -459,13 +570,17 @@ window.agenda={
       "kind": "Fiestas",
       "price": "$ 2440",
       "source": "Punta Vibe",
-      "info": "En la programación figuran CARLOS DIAZ, MATTEO AMERICOLA, BÖER, LELA, MAGIA.",
+      "info": "Carlos Díaz, Matteo Americola, Böer, Lela y Magia comparten la cabina del Oceanía. La fiesta empieza al amanecer y sigue a bordo hasta el mediodía.",
       "rate": "Precio de referencia de Punta Vibe",
       "end": "2027-01-01T13:00",
       "ticket": "https://www.passline.com/eventos/after-hour-power-boat-edition-ano-nuevo-en-el-mar",
       "provider": "Passline",
       "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay"
+      "destination": "Puerto de Punta del Este, amarra 42, entrada por Ártico, Uruguay",
+      "genre": "Electrónica · After a bordo",
+      "practical": [
+        "De 06:00 a 13:00. Amarra 42, entrada por Ártico. La salida puede reprogramarse por lluvia."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/first-sunset-2027-e581",
@@ -478,7 +593,12 @@ window.agenda={
       "info": "En cabina, Facundo Capott, Noda, Martin Kai, DJ Capu y Toker.",
       "kind": "DJs",
       "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
-      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa."
+      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
+      "genre": "DJs · Navegación",
+      "end": "2027-01-01T20:00",
+      "practical": [
+        "Apertura 16:00, salida 16:30 y regreso al puerto 20:00. El pase del 31 solo sirve si compraste el paquete de ambas fechas."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/la-fiesta-del-verano-clarita-x-alegria-cd77",
@@ -488,8 +608,10 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://img.cobraticket.uy/myCfPSKkNbrrsRfLYcboe.jpg",
       "price": "Desde US$ 30",
-      "info": "Fiesta en Lotus Club. Consultá la programación y las condiciones de ingreso en Ondapass.",
-      "kind": "Fiestas"
+      "info": "Clarita y Alegría se juntan en Lotus para La Fiesta del Verano. La convocatoria es para la noche del viernes 1, una vez terminadas las celebraciones de la madrugada de Año Nuevo.",
+      "kind": "Fiestas",
+      "genre": "Fiesta · Club",
+      "end": "2027-01-02T05:00"
     },
     {
       "url": "https://puntavibe.com/eventos/close-x-festa-plus15-en-open-park-2027-01-01",
@@ -501,9 +623,13 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "source": "Punta Vibe",
-      "info": "",
+      "info": "Close y Festa llevan su edición Plus15 a Open Park. La fecha corresponde a la noche del viernes 1 de enero, en el predio junto al puente de La Barra.",
       "ticket": "https://redtickets.uy/evento/CLOSE-x-FESTA--Open-Park/35476/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Fiesta · Plus15",
+      "practical": [
+        "Antes de comprar en RedTickets, revisá la edad de ingreso y la autorización requerida para menores."
+      ]
     },
     {
       "url": "https://puntavibe.com/eventos/club-house-pde-2027-01-01",
@@ -516,7 +642,13 @@ window.agenda={
       "price": "",
       "source": "Punta Vibe",
       "info": "Fiesta de Año Nuevo en formato de encuentro en una casa de Montoya. Confirmá el punto de ingreso con la organización antes de ir.",
-      "end": "2027-01-02T05:00"
+      "end": "2027-01-02T05:00",
+      "genre": "Fiesta · Montoya",
+      "ticket": "https://cobraticket.uy/e/club-house-pde-458596",
+      "provider": "CobraTicket",
+      "practical": [
+        "El mapa indica la zona de Montoya, no una dirección de acceso confirmada."
+      ]
     },
     {
       "url": "https://puntavibe.com/eventos/fronteo-yacht-party-open-summer-2027-01-02",
@@ -528,9 +660,15 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "source": "Punta Vibe",
-      "info": "",
+      "info": "Fronteo abre su temporada con una salida de tarde vinculada a Isla Gorriti. La entrada se vende por Mi Entrada y corresponde a una experiencia sobre el agua.",
       "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay"
+      "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
+      "genre": "Fiesta a bordo",
+      "ticket": "https://www.mientrada.com.uy/evento/fronteo-yacht-party-open-summer-31026",
+      "provider": "Mi Entrada",
+      "practical": [
+        "Isla Gorriti es la referencia de la actividad. Consultá el punto de embarque y la hora límite antes de ir."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/sabado-2-01-michael-bibi-18-10b6",
@@ -540,9 +678,13 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://www.passline.com/imagenes/eventos/-799705-rec.jpg",
       "price": "US$ 100 – US$ 320",
-      "info": "El londinense que cofundó Solid Grooves lleva su tech house de bajos marcados a Narbona.",
+      "info": "Michael Bibi es uno de los fundadores del sello y ciclo londinense Solid Grooves. Su música gira alrededor de líneas de bajo sincopadas, voces cortas y percusión seca. En Narbona toca en el entorno de los viñedos.",
       "kind": "DJs",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay"
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
+      "genre": "Tech house",
+      "practical": [
+        "La entrada se anuncia para mayores de 18 años. Confirmá la hora de apertura en el pase."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/mood-new-year-cd52",
@@ -552,8 +694,12 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/34a53d19-ef7b-4112-82bf-27916e433667_Event_35654.jpg",
       "price": "$ 700 – $ 900",
-      "info": "Matiné para adolescentes de 12 a 15 años.",
-      "kind": "Fiestas"
+      "info": "La edición de Año Nuevo de MOOD se celebra por la tarde en Lotus Club. Es la segunda fecha del ciclo de verano para adolescentes, con inicio anunciado a las 19:00.",
+      "kind": "Fiestas",
+      "genre": "Matiné · Adolescentes",
+      "practical": [
+        "Matiné de 12 a 15 años. Corresponde al sábado 2 de enero."
+      ]
     },
     {
       "date": "2027-01-02T20:30",
@@ -566,7 +712,11 @@ window.agenda={
       "info": "Festival al aire libre en la parada 42 de la Mansa. La electrónica se mezcla con percusión y vientos en vivo. A las 21:30 se presenta Nikko Art Music.",
       "image": "",
       "url": "https://www.puntanews.com.uy/reunir-miles-personas-debut",
-      "source": "Punta News"
+      "source": "Punta News",
+      "genre": "Electrónica · Percusión en vivo",
+      "practical": [
+        "Actividad gratuita al aire libre, en la parada 42 de la Mansa."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/zorrito-von-y-los-gustocks-dd86",
@@ -581,7 +731,8 @@ window.agenda={
       "ticket": "https://venti.live/evento/zorrito-von-y-los-gustocks",
       "provider": "Venti",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2027-01-03T01:00"
+      "end": "2027-01-03T01:00",
+      "genre": "Rock · Funk"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1091-adrian-berra-conciertos-intimos",
@@ -597,7 +748,8 @@ window.agenda={
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
       "rate": "Precio de referencia de Uruguay en Vacaciones",
       "ticket": "https://redtickets.uy/evento/Adrian-Berra-I-Punta-del-Este-l-02-de-Enero/35512/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Canción de autor"
     },
     {
       "url": "https://ondapass.app/evento/music-on-pde-2027-688c",
@@ -618,7 +770,8 @@ window.agenda={
         "Resident Advisor",
         "https://es.ra.co/events/2489895"
       ],
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Tech house · B2B"
     },
     {
       "url": "https://venti.live/evento/bonaire-punta-del-este-2027",
@@ -630,9 +783,13 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "image": "https://images.venti.live/user-images/1792508652978-lg.jpg",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Bonaire reúne en Aguaverde a Pabels, Dobao, Juna, Pato Mallet, Loïc, Signo, Rockets e Isabella. La propuesta se presenta como Asamblea Hedonista, con una selección de varios artistas para la misma noche.",
       "end": "2027-01-03T06:00",
-      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay"
+      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay",
+      "genre": "Electrónica · Festival",
+      "practical": [
+        "La organización indica ingreso para mayores de 23 años."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/paradise-2-fancy-x-odisea-x-set-3ffc",
@@ -642,9 +799,13 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/ec347d33-2502-44c7-8f98-ef6da8f47b75_Event_34991.jpg",
       "price": "US$ 25 – US$ 70",
-      "info": "Fiesta en Centro de Convenciones. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Paradise junta a 2 Fancy, Odisea y Set en el Centro de Convenciones. La fiesta abre al final del sábado 2 y continúa en la madrugada del domingo.",
       "kind": "Fiestas",
-      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay"
+      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay",
+      "genre": "Fiesta · Club",
+      "practical": [
+        "Los accesos corresponden al Centro de Convenciones, en el entorno de El Jagüel."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/volve-mi-negra-pde-02-01-9cb5",
@@ -654,12 +815,13 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://storage.googleapis.com/entraste-media/1791118836_0525a7ad51d1c2f6.webp",
       "price": "Desde US$ 65",
-      "info": "Fiesta en El bosque. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Volvé Mi Negra lleva su fiesta de cachengue al predio El Bosque. Es una fecha de baile con apertura a última hora del sábado, sobre el tramo de la ruta 10 que sigue a Manantiales.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/volve-mi-negra-pde-0201",
       "provider": "Entraste",
       "destination": "Ruta 10 km 169, Maldonado, Uruguay",
-      "rate": "PREVENTA 4 H+25 M+23"
+      "rate": "PREVENTA 4 H+25 M+23",
+      "genre": "Cachengue"
     },
     {
       "url": "https://app.entraste.com/events/lovers",
@@ -671,9 +833,10 @@ window.agenda={
       "kind": "Fiestas",
       "price": "Desde US$ 60",
       "image": "https://storage.googleapis.com/entraste-media/1791825908_3e667955f01ae725.webp",
-      "info": "Consultá la programación y las condiciones de ingreso en Entraste.",
+      "info": "Lovers ocupa el predio de La 104 la noche del 2 de enero. La programación de esta pista cambia en cada fecha de verano, con entradas independientes para las distintas fiestas.",
       "rate": "PREVENTA 7 +21",
-      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay"
+      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay",
+      "genre": "Fiesta · Club"
     },
     {
       "url": "https://app.entraste.com/events/soho-pde",
@@ -685,8 +848,9 @@ window.agenda={
       "kind": "Fiestas",
       "price": "Desde $ 500",
       "image": "https://storage.googleapis.com/entraste-media/1793380501_031e661e802a00fe.webp",
-      "info": "Una noche de reguetón y éxitos de pista en Soho, sobre la rambla del puerto de Punta del Este.",
-      "rate": "Sabados de Noviembre"
+      "info": "La selección de Soho combina reguetón y éxitos de pista. Es una opción para salir por la península y seguir la noche sin desplazarse hasta los predios de la ruta 10.",
+      "rate": "Sabados de Noviembre",
+      "genre": "Reguetón · Pop"
     },
     {
       "url": "https://puntavibe.com/eventos/picheo-808-2027-01-02",
@@ -700,7 +864,10 @@ window.agenda={
       "source": "Punta Vibe",
       "info": "Picheo tiene dos noches anunciadas en La Barra, el 2 y el 8 de enero. Verificá la fecha en Cobraticket antes de elegir tu entrada.",
       "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-03T06:00"
+      "end": "2027-01-03T06:00",
+      "genre": "Fiesta · Club",
+      "ticket": "https://cobraticket.uy/e/picheo-808-994585",
+      "provider": "CobraTicket"
     },
     {
       "url": "https://puntavibe.com/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este-2027-01-03",
@@ -712,13 +879,17 @@ window.agenda={
       "kind": "Fiestas",
       "price": "$ 2440",
       "source": "Punta Vibe",
-      "info": "En la programación figuran CARLOS DIAZ, MATTEO AMERICOLA, BÖER, LELA, MAGIA.",
+      "info": "La edición Ibiza en Punta del Este lleva a Carlos Díaz, Matteo Americola, Böer, Lela y Magia al Oceanía. Es una salida de mañana, con DJs a bordo y regreso a primera hora de la tarde.",
       "rate": "Precio de referencia de Punta Vibe",
       "end": "2027-01-03T13:00",
       "ticket": "https://www.passline.com/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este",
       "provider": "Passline",
       "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay"
+      "destination": "Puerto de Punta del Este, amarra 42, entrada por Ártico, Uruguay",
+      "genre": "Electrónica · After a bordo",
+      "practical": [
+        "De 06:00 a 13:00. Amarra 42, entrada por Ártico. Sujeto a reprogramación si llueve."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/yacht-party-20c6",
@@ -728,10 +899,11 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/5c07df5e-2f93-4460-9bae-4a03bc4fa21b_Event_0.jpg",
       "price": "US$ 22 – US$ 32",
-      "info": "Fiesta en Puerto Punta del Este. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Salida de tarde desde el puerto de Punta del Este. La actividad se desarrolla en el agua, por lo que la hora de presentación en el muelle puede ser anterior a la de la fiesta.",
       "kind": "Fiestas",
       "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay"
+      "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
+      "genre": "Fiesta a bordo"
     },
     {
       "url": "https://ondapass.app/evento/arcana-experience-3-de-enero-punta-del-este-22d0",
@@ -747,7 +919,11 @@ window.agenda={
       "provider": "Venti",
       "destination": "Museo de Arte Contemporáneo Atchugarry, Ruta 104 km 4,5, Manantiales, Uruguay",
       "end": "2027-01-03T23:59",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Electrónica · Festival",
+      "practical": [
+        "Mayores de 18 años. Las puertas cierran a las 21:00 aunque la actividad continúe."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/artbat-mind-against-mariano-mellino-plastik-funk-x-endless-s-b67e",
@@ -757,13 +933,14 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://images.venti.live/user-images/1792073550332-lg.jpg",
       "price": "",
-      "info": "El dúo ucraniano ARTBAT encabeza una fecha de techno melódico junto a Mind Against y Mariano Mellino.",
+      "info": "ARTBAT y Mind Against son dos dúos que construyen sus sets con sintetizadores y largos desarrollos melódicos. La fecha de Endless Sound incluye a Mariano Mellino y Plastik Funk.",
       "kind": "DJs",
       "ticket": "https://venti.live/evento/artbat-mind-against-mariano-mellino-plastik-funk-descoqueo",
       "provider": "Venti",
       "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "end": "2027-01-04T01:00",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Techno melódico"
     },
     {
       "url": "https://ondapass.app/evento/punta-verano-2027-hugel-closing-season-bd83",
@@ -775,7 +952,11 @@ window.agenda={
       "price": "Desde US$ 230",
       "info": "El productor francés cruza house y ritmos latinos en el cierre de Punta Verano frente al mar. Para mayores de 21 años.",
       "kind": "DJs",
-      "destination": "Playa Manantiales, Maldonado, Uruguay"
+      "destination": "Playa Manantiales, Maldonado, Uruguay",
+      "genre": "House latino · Sunset",
+      "practical": [
+        "Mayores de 21 años. Llevá documento de identidad. El anuncio incluye barra libre premium."
+      ]
     },
     {
       "url": "https://venti.live/evento/vinocio-en-ferona-parte-2",
@@ -787,9 +968,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "El dúo argentino Vinocio cruza soul, jazz y hip hop en un formato íntimo.",
+      "info": "Vinocio trabaja con instrumentos en vivo sobre ritmos de soul y hip hop. La segunda parte de su paso por Ferona está pensada para bailar, con especial protagonismo del bajo y los teclados.",
       "end": "2027-01-04T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Soul · Jazz · Hip hop"
     },
     {
       "url": "https://ondapass.app/evento/pm-pres-listen-to-flow-franky-rizardo-20df",
@@ -799,13 +981,17 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://images.venti.live/user-images/1792074467845-lg.jpg",
       "price": "",
-      "info": "El DJ neerlandés presenta su ciclo FLOW, dedicado al house y a los ritmos de club.",
+      "info": "El neerlandés Franky Rizardo encabeza Listen to Flow. El ciclo conecta su trabajo de productor y DJ con una selección de house de club en la que mandan el bajo y la percusión.",
       "kind": "DJs",
       "ticket": "https://venti.live/evento/PM-Pres-LISTEN-TO-FLOW-FRANKY-RIZARDO",
       "provider": "Venti",
       "destination": "Medellín Polo Club, Ruta 10 km 176, Maldonado, Uruguay",
       "end": "2027-01-04T06:00",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "House · Tech house",
+      "practical": [
+        "El predio es Medellín Polo Club, en el km 176 de la ruta 10."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/arde-by-jw-2027-7e36",
@@ -815,12 +1001,13 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1790775318_93933e1c3cd6a21f.webp",
       "price": "Desde US$ 80",
-      "info": "Fiesta en Open Park. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Arde by JW tiene su fecha de verano en Open Park la noche del domingo 3. Es una fiesta con entrada propia dentro de la programación del predio de La Barra.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/arde-by-jw-2027",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "rate": "Lote 9"
+      "rate": "Lote 9",
+      "genre": "Fiesta · Open Park"
     },
     {
       "url": "https://ondapass.app/evento/cipriani-nye-04-01-whomadewho-3604",
@@ -857,11 +1044,14 @@ window.agenda={
       "date": "2027-01-04T18:00",
       "price": "$ 7200",
       "kind": "DJs",
-      "info": "El productor de house melódico toca al atardecer en la terraza de The Grand Hotel.",
+      "info": "El productor israelí Guy Gerber lleva su electrónica de melodías largas y bajos profundos a HUMA. El set se escucha desde la terraza del Grand Hotel frente a Playa Brava.",
       "image": "https://plandeleste.com/x/6KFbpEcmLYj1/opengraph-image",
       "url": "https://plandeleste.com/evento/guy-gerber-en-huma-sunset-6KFbpEcmLYj1",
       "instagram": "https://www.instagram.com/rooftophuma/",
-      "destination": "The Grand Hotel, Punta del Este, Uruguay"
+      "destination": "The Grand Hotel, Punta del Este, Uruguay",
+      "genre": "House melódico",
+      "ticket": "https://www.passline.com/eventos/guy-gerber-huma-585158",
+      "provider": "Passline"
     },
     {
       "url": "https://venti.live/evento/colectivo-obligado",
@@ -873,9 +1063,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Colectivo Obligado lleva el cruce entre jazz y funk a Ferona. Es una propuesta para bailar con músicos en vivo, en el escenario de La Juanita.",
       "end": "2027-01-05T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Jazz funk · Música bailable"
     },
     {
       "url": "https://ondapass.app/evento/miss-monique-pde-2027-0f5c",
@@ -885,14 +1076,15 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1791314207_889a8f8e6b6f4e53.webp",
       "price": "Desde US$ 60",
-      "info": "La DJ ucraniana y fundadora de Siona Records recorre el progressive house y el techno melódico.",
+      "info": "Miss Monique alterna el pulso constante del progressive house con pasajes de techno melódico. La fecha forma parte del ciclo de Key en Open Park.",
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/miss-monique-pde-2027",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-05T06:00",
       "rate": "Lote 4 - Acceso hasta las 00:00 hs",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Progressive house"
     },
     {
       "url": "https://app.entraste.com/events/pixel",
@@ -904,9 +1096,10 @@ window.agenda={
       "kind": "Fiestas",
       "price": "Desde US$ 70",
       "image": "https://storage.googleapis.com/entraste-media/1795543391_a0030a41756da563.webp",
-      "info": "Consultá la programación y las condiciones de ingreso en Entraste.",
+      "info": "Pixel ocupa La 104 en la noche del lunes 4. El predio de Manantiales también recibe otras fiestas durante el verano y cada una tiene su propia entrada.",
       "rate": "Lote 5 +19",
-      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay"
+      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay",
+      "genre": "Fiesta · Club"
     },
     {
       "url": "https://redtickets.uy/evento/PABLO-NOVAK-I-Pablo-Canta-de-Chico/35322/",
@@ -920,7 +1113,8 @@ window.agenda={
       "kind": "En vivo",
       "rate": "Silla o Taburete en barra o mesa compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Canción · Relatos"
     },
     {
       "url": "https://ondapass.app/evento/cordon-beer-la-k-onga-x-dj-sanata-6d5b",
@@ -930,10 +1124,11 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/e808a4d7-58b8-456a-83b5-89210a05edd6_Event_34942.jpg",
       "price": "US$ 30 – US$ 50",
-      "info": "La banda de Villa Dolores trae cuarteto cordobés y canciones románticas. DJ Sanata completa la fecha.",
+      "info": "La K’onga trae el ritmo del cuarteto de Villa Dolores y las voces de sus cantantes. DJ Sanata completa el encuentro con una sesión para seguir bailando.",
       "kind": "En vivo",
       "instagram": "https://www.instagram.com/centrodeconvencionespdeok/",
-      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay"
+      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay",
+      "genre": "Cuarteto · DJ set"
     },
     {
       "url": "https://ondapass.app/evento/blavicio-at-open-park-05-01-81b6",
@@ -949,7 +1144,8 @@ window.agenda={
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-06T06:00",
-      "rate": "GENERAL #9"
+      "rate": "GENERAL #9",
+      "genre": "Fiesta · Club"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/851-bob-moses",
@@ -963,7 +1159,8 @@ window.agenda={
       "source": "Uruguay en Vacaciones",
       "info": "Tom Howie y Jimmy Vallance forman el dúo canadiense Bob Moses. Combinan voces y guitarras de indie rock con bases de house. La fecha es en la terraza de The Grand Hotel, frente a Playa Brava.",
       "ticket": "https://www.passline.com/eventos/bob-moses",
-      "provider": "Passline"
+      "provider": "Passline",
+      "genre": "Indie dance · House"
     },
     {
       "url": "https://ondapass.app/evento/festival-bum-bum-punta-del-este-27-dba2",
@@ -979,7 +1176,8 @@ window.agenda={
       "press": [
         "El País",
         "https://www.elpais.com.uy/tvshow/musica/andres-calamaro-y-la-mona-jimenez-encabezan-un-nuevo-festival-en-punta-del-este-fecha-grilla-y-entradas"
-      ]
+      ],
+      "genre": "Cuarteto · Rock argentino"
     },
     {
       "name": "Café Misterio Summer Edition: Fer Picón, DJ Oliver y Sofi Car",
@@ -988,14 +1186,15 @@ window.agenda={
       "date": "2027-01-06T21:00",
       "price": "Desde US$ 100",
       "kind": "DJs",
-      "info": "Fer Picón, DJ Oliver y Sofi Car comparten la cabina en la edición de verano de Café Misterio.",
+      "info": "La edición de verano de Café Misterio se traslada a Narbona. Fer Picón, DJ Oliver y Sofi Car se reparten la programación de la noche.",
       "image": "https://plandeleste.com/x/OOM5Y5gt6cvr/opengraph-image",
       "url": "https://plandeleste.com/evento/cafe-misterio-summer-edition-fer-picon-dj-oliver-y-sofi-car-OOM5Y5gt6cvr",
       "instagram": "https://www.instagram.com/cafemisterio/",
       "ticket": "https://app.entraste.com/events/cafe-misterio-2027",
       "provider": "Entraste",
       "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
-      "rate": "Lote 2 "
+      "rate": "Lote 2 ",
+      "genre": "DJs · Fiesta de verano"
     },
     {
       "url": "https://venti.live/evento/nico-bereciartua-en-ferona",
@@ -1007,9 +1206,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "El guitarrista argentino Nico Bereciartúa combina blues y rock de raíces estadounidenses.",
+      "info": "Nico Bereciartúa lleva la guitarra eléctrica al frente de una propuesta de rock con raíces en el blues. El recital se desarrolla en La Juanita.",
       "end": "2027-01-07T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Blues · Rock"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/515-martes-on-fire-i-punta-del-este",
@@ -1024,7 +1224,8 @@ window.agenda={
       "info": "El bajista uruguayo Francisco Fattoruso dirige este encuentro de músicos. La propuesta combina funk, jazz e improvisación, con espacio para que los instrumentistas se turnen en el centro de la escena.",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
       "ticket": "https://redtickets.uy/evento/MARTES-ON-FIRE-I-PUNTA-DEL-ESTE/35447/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Funk · Improvisación"
     },
     {
       "url": "https://app.entraste.com/events/bresh-pde",
@@ -1036,9 +1237,10 @@ window.agenda={
       "kind": "Fiestas",
       "price": "Desde US$ 60",
       "image": "https://storage.googleapis.com/entraste-media/1793045262_c16a4bc5d4fb8524.webp",
-      "info": "La fiesta Bresh trae una selección de pop, reguetón y clásicos de pista a Open Park.",
+      "info": "Bresh reúne canciones de distintas décadas en una pista de pop, reguetón y éxitos latinos. La edición del 6 de enero tiene lugar en Open Park.",
       "rate": "General Lote 4",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay"
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
+      "genre": "Pop · Reguetón · Fiesta"
     },
     {
       "url": "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--Open-Park/35314/",
@@ -1048,10 +1250,11 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/f7f07897-21cc-4369-b7a4-dee375e9d217_Event_35314.jpg",
       "price": "Desde $ 2.290",
-      "info": "Una noche dedicada a la cumbia en Open Park. La grilla completa se consulta en RedTickets.",
+      "info": "El ciclo de Montevideo se traslada a la costa para una edición al aire libre. El público puede elegir entre campo y mesas VIP según la disponibilidad de la fecha.",
       "kind": "En vivo",
       "rate": "Campo Tanda 4",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay"
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
+      "genre": "Cumbia · Baile"
     },
     {
       "url": "https://ondapass.app/evento/8-01-my-tribe-closing-you-are-my-tribe-42ed",
@@ -1061,13 +1264,14 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://images.venti.live/user-images/1793198736594-lg.jpg",
       "price": "",
-      "info": "Simon Vuarambon, Geovhan y Diego Acosta despiden el ciclo con una selección de electrónica progresiva.",
+      "info": "Simon Vuarambon, Geovhan y Diego Acosta cierran My Tribe en Narbona. La programación se concentra en la electrónica progresiva y las transiciones largas.",
       "kind": "DJs",
       "ticket": "https://venti.live/evento/MY-TRIBE-Closing-you-are-my-tribe-closing",
       "provider": "Venti",
       "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "end": "2027-01-09T03:00",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Progressive house"
     },
     {
       "name": "Collage x ReSolute — Closing Party (Ricardo Villalobos, Kenny Larkin, Cassy)",
@@ -1076,7 +1280,7 @@ window.agenda={
       "date": "2027-01-08T20:00",
       "price": "",
       "kind": "DJs",
-      "info": "Ricardo Villalobos, Kenny Larkin y Cassy se reúnen en el cierre de Collage y ReSolute.",
+      "info": "ReSolute lleva su ciclo neoyorquino a Aguaverde. La programación incluye a Ricardo Villalobos, Kenny Larkin, Cassy y Tania Vulcano, con distintos enfoques del house y el techno.",
       "image": "https://plandeleste.com/x/5Chc70b9bDTk/opengraph-image",
       "url": "https://plandeleste.com/evento/collage-x-resolute-closing-party-ricardo-villalobos-kenny-larkin-cassy-5Chc70b9bDTk",
       "instagram": "https://www.instagram.com/collage_universe_/",
@@ -1088,7 +1292,8 @@ window.agenda={
         "Resident Advisor",
         "https://ra.co/events/2601417"
       ],
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "House · Techno"
     },
     {
       "url": "https://redtickets.uy/evento/K4OS--Open-Park/34772/",
@@ -1098,10 +1303,11 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/6fd7a1d3-4cf5-4c0c-80fa-12df38e255a9_Event_34772.jpg",
       "price": "Desde $ 2.620",
-      "info": "El grupo argentino de pop combina armonías vocales, coreografías y producción electrónica.",
+      "info": "El grupo argentino combina canto a varias voces con coreografías de conjunto. Es un concierto de pop con una puesta escénica pensada alrededor del baile.",
       "kind": "En vivo",
       "rate": "Campo general Tanda 1",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay"
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
+      "genre": "Pop · Coreografías"
     },
     {
       "url": "https://venti.live/evento/chinwezz-y-amigos",
@@ -1113,9 +1319,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Tade Fonk y Francisco Iudica, conocido como Franky93, forman Chinwezz. El proyecto de Buenos Aires se presenta con invitados en Ferona y pone el acento en el trabajo rítmico de los dos productores.",
       "end": "2027-01-09T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Electrónica en vivo"
     },
     {
       "url": "https://redtickets.uy/evento/Loli-Molina-I-Punta-del-Este-I-08-de-Enero/35547/",
@@ -1129,7 +1336,8 @@ window.agenda={
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Canción · Guitarra"
     },
     {
       "url": "https://redtickets.uy/evento/POLENTA-0801--PUNTA-DEL-ESTE/35462/",
@@ -1139,10 +1347,14 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/076c47d2-6e11-494f-9413-f7426691cfb8_Event_0.jpg",
       "price": "Desde US$ 30",
-      "info": "La fiesta argentina mezcla pop, reguetón y clásicos de pista en el Centro de Convenciones.",
+      "info": "Polenta reúne clásicos de pista, pop y reguetón en el Centro de Convenciones. La fiesta tiene sectores de acceso diferenciados.",
       "kind": "Fiestas",
       "rate": "General - Lote 2",
-      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay"
+      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay",
+      "genre": "Pop · Reguetón",
+      "practical": [
+        "La entrada de estacionamiento no incluye el acceso a la fiesta."
+      ]
     },
     {
       "url": "https://puntavibe.com/eventos/festival-branca-2027-01-08",
@@ -1156,7 +1368,8 @@ window.agenda={
       "source": "Punta Vibe",
       "info": "La edición de verano del Festival Fernet Branca se realiza en Open Park, junto al puente de La Barra. Entraste gestiona las entradas y los sectores.",
       "ticket": "https://app.entraste.com/events/festival-0801",
-      "provider": "Entraste"
+      "provider": "Entraste",
+      "genre": "Festival · Fiesta"
     },
     {
       "url": "https://puntavibe.com/eventos/picheo-808-2027-01-08",
@@ -1169,7 +1382,10 @@ window.agenda={
       "price": "",
       "source": "Punta Vibe",
       "info": "Picheo tiene dos noches anunciadas en La Barra, el 2 y el 8 de enero. Verificá la fecha en Cobraticket antes de elegir tu entrada.",
-      "end": "2027-01-09T02:00"
+      "end": "2027-01-09T02:00",
+      "genre": "Fiesta · Club",
+      "ticket": "https://cobraticket.uy/e/picheo-808-371046",
+      "provider": "CobraTicket"
     },
     {
       "name": "Candlelight: Las Cuatro Estaciones de Vivaldi",
@@ -1178,12 +1394,15 @@ window.agenda={
       "date": "2027-01-09T17:30",
       "price": "$ 2000",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Los cuatro conciertos de Vivaldi recorren las estaciones del año a través de las cuerdas. Los contrastes entre la voz solista y el conjunto evocan tormentas, cantos de pájaros y paisajes de invierno.",
       "image": "https://plandeleste.com/x/SBoHg0rqxBum/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-las-cuatro-estaciones-de-vivaldi-SBoHg0rqxBum",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación."
+      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación.",
+      "genre": "Clásica · Vivaldi",
+      "ticket": "https://feverup.com/m/804600",
+      "provider": "Fever"
     },
     {
       "url": "https://venti.live/evento/mono-roots-slow-burnin",
@@ -1197,7 +1416,8 @@ window.agenda={
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "info": "Mono Roots y Slow Burnin comparten una noche de reggae en La Juanita. La fecha reúne ambos proyectos en el escenario de Ferona.",
       "end": "2027-01-10T00:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Reggae · Doble recital"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/526-gato-negro-rock-n-roll-sessions",
@@ -1209,10 +1429,11 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "source": "Uruguay en Vacaciones",
-      "info": "",
+      "info": "Gato Negro dedica esta sesión al rock and roll en Narbona. La cita es en el predio de Camino de la Vid y tiene una entrada propia, separada de las fiestas electrónicas del mismo lugar.",
       "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "ticket": "https://redtickets.uy/evento/GATO-NEGRO-ROCK-N-ROLL-SESSIONS/35494/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Rock and roll"
     },
     {
       "name": "Candlelight: Ed Sheeran y Coldplay",
@@ -1221,12 +1442,15 @@ window.agenda={
       "date": "2027-01-09T21:30",
       "price": "$ 4050",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "El programa reúne canciones de Ed Sheeran y Coldplay en versiones instrumentales. Las cuerdas toman el lugar de la voz y reparten entre los instrumentos las melodías del pop británico.",
       "image": "https://plandeleste.com/x/Mou6gGcywykP/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-Mou6gGcywykP",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop instrumental · Homenaje",
+      "ticket": "https://feverup.com/m/804599",
+      "provider": "Fever"
     },
     {
       "url": "https://redtickets.uy/evento/La-Triple-Nelson-l-Punta-del-Este-l-9-de-Enero/35318/",
@@ -1240,7 +1464,8 @@ window.agenda={
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Rock · Blues"
     },
     {
       "url": "https://ondapass.app/evento/key-presenta-chris-stassy-2d08",
@@ -1250,14 +1475,15 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1790019407_e299270b1ade93a6.webp",
       "price": "Desde US$ 38",
-      "info": "El productor neerlandés de house comparte cabina con Mateo Dufour y Nahomi.",
+      "info": "Chris Stussy combina bajos elásticos, percusión de club y pasajes de deep house. Mateo Dufour y Nahomi completan la programación de Key.",
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-presenta-chris-stassy",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-10T06:00",
       "rate": "Lote 3 - Acceso hasta las 00:00hs",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "House · DJ set"
     },
     {
       "url": "https://ondapass.app/evento/oversize-xxl-09-01-44b4",
@@ -1267,9 +1493,10 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/3db0cc57-14a0-4150-867f-774bd3b62712_Event_0.jpg",
       "price": "US$ 30 – US$ 70",
-      "info": "Fiesta en Centro de Convenciones. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Oversize y Odisea reúnen sus pistas en la edición XXL de la gira de verano. La sede es el Centro de Convenciones, cerca de El Jagüel.",
       "kind": "Fiestas",
-      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay"
+      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay",
+      "genre": "Fiesta · Club"
     },
     {
       "url": "https://redtickets.uy/evento/Jorge-Drexler--Taraca--Open-Park/34875/",
@@ -1282,7 +1509,8 @@ window.agenda={
       "info": "El cantautor uruguayo presenta Taracá en Open Park. Su música combina guitarra acústica, ritmos de raíz rioplatense y producción electrónica, con letras que juegan con la métrica y los dobles sentidos.",
       "kind": "En vivo",
       "rate": "CAMPO GENERAL TANDA 1",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay"
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
+      "genre": "Canción rioplatense"
     },
     {
       "url": "https://venti.live/evento/joaco-burgos",
@@ -1296,7 +1524,8 @@ window.agenda={
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "info": "El cantante argentino forma parte de la nueva escena de soul y R&B en español. Su repertorio combina voces melódicas y ritmos urbanos en un formato de canción.",
       "end": "2027-01-11T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Soul · R&B"
     },
     {
       "url": "https://venti.live/evento/benicio-catalina",
@@ -1308,9 +1537,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Benicio y Catalina se presentan juntos en Ferona. La fecha forma parte del ciclo de recitales de La Juanita y comienza a las nueve de la noche.",
       "end": "2027-01-13T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Canción · Dúo"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/535-dominic-miller-i-12-y-13-de-enero-i-punta-del-este",
@@ -1325,7 +1555,8 @@ window.agenda={
       "info": "El guitarrista de Sting presenta Diana. En su trabajo solista, Miller explora el jazz y la música instrumental con una guitarra melódica y arreglos de cámara.",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
       "ticket": "https://redtickets.uy/evento/DOMINIC-MILLER-I-12-Y-13-DE-ENERO-I-PUNTA-DEL-ESTE/35317/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Jazz · Guitarra instrumental"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1086-la-cofradia-de-candombe",
@@ -1337,7 +1568,8 @@ window.agenda={
       "kind": "En vivo",
       "price": "Gratis",
       "source": "Uruguay en Vacaciones",
-      "info": "El trío cruza los ritmos del candombe con la improvisación del jazz. La presentación forma parte de la programación musical del Museo Ralli."
+      "info": "El trío cruza los ritmos del candombe con la improvisación del jazz. La presentación forma parte de la programación musical del Museo Ralli.",
+      "genre": "Candombe · Jazz"
     },
     {
       "url": "https://venti.live/evento/anita-alvarez-de-toledo-septeto",
@@ -1351,7 +1583,8 @@ window.agenda={
       "image": "https://images.venti.live/user-images/1797675945496-lg.jpg",
       "info": "Anita Álvarez de Toledo, cantante argentina de trayectoria en el rock y el soul, llega a Ferona en formato de septeto.",
       "end": "2027-01-14T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Soul · Rock · Septeto"
     },
     {
       "url": "https://venti.live/evento/s",
@@ -1363,9 +1596,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Só es una banda cordobesa de funk. En Ferona presenta un concierto de música bailable, con el bajo y la percusión como eje del encuentro.",
       "end": "2027-01-15T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Funk"
     },
     {
       "url": "https://puntavibe.com/eventos/club-jueves-2027-01-14",
@@ -1378,7 +1612,10 @@ window.agenda={
       "price": "",
       "source": "Punta Vibe",
       "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
-      "end": "2027-01-15T06:00"
+      "end": "2027-01-15T06:00",
+      "genre": "Fiesta semanal",
+      "ticket": "https://cobraticket.uy/e/club-jueves-266458",
+      "provider": "CobraTicket"
     },
     {
       "url": "https://venti.live/evento/mr-koolt-y-melina-serser",
@@ -1393,7 +1630,8 @@ window.agenda={
       "info": "Los DJs uruguayos Mr. Koolt y Melina Serser comparten cabina. Son dos referentes de la escena de clubes de Montevideo, con selecciones que atraviesan house, electro y techno.",
       "end": "2027-01-16T01:00",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "House · Electro"
     },
     {
       "url": "https://redtickets.uy/evento/Falta-y-Resto-l-Punta-del-Este-l-15-de-Enero/35514/",
@@ -1403,11 +1641,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/dfd8a3d9-1210-4fc2-b006-dcb44f4e63e2_Event_35514.jpg",
       "price": "Desde $ 1.880",
-      "info": "La murga uruguaya reúne canto coral, humor político y la batería tradicional del carnaval.",
+      "info": "El coro, la batería de murga y los textos de actualidad son las herramientas de Falta y Resto. El formato de Narakan acerca al público a las distintas voces del conjunto.",
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Murga uruguaya"
     },
     {
       "url": "https://app.entraste.com/events/key-presenta-argy",
@@ -1419,11 +1658,12 @@ window.agenda={
       "kind": "DJs",
       "price": "Desde US$ 40",
       "image": "https://storage.googleapis.com/entraste-media/1790691259_20e9e4e195503c4a.webp",
-      "info": "El productor griego Argy presenta su selección de techno melódico en Open Park.",
+      "info": "Argy, productor griego de electrónica, combina patrones rítmicos repetitivos con capas de sintetizador. Key presenta esta fecha en Open Park.",
       "end": "2027-01-16T06:00",
       "rate": "Lote 5 - Acceso hasta las 00:00hs",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Techno melódico"
     },
     {
       "url": "https://ondapass.app/evento/croqueta-join-the-experience-e733",
@@ -1433,9 +1673,16 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://img.cobraticket.uy/UOdLRw6UUATPi51PLfk7X.jpg",
       "price": "",
-      "info": "Fiesta en Narbona. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "info": "Croqueta vuelve a Narbona con su celebración de cierre de verano. La convocatoria es a las 23:30 del viernes, en el predio de Camino de la Vid.",
       "kind": "Fiestas",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay"
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
+      "genre": "Fiesta · Cierre de ciclo",
+      "ticket": "https://cobraticket.uy/e/croqueta-join-the-experience-590567",
+      "provider": "CobraTicket",
+      "end": "2027-01-16T06:00",
+      "practical": [
+        "Evento para mayores de 18 años. CobraTicket gestiona la venta."
+      ]
     },
     {
       "url": "https://venti.live/evento/zorrito-von-y-los-gustocks-2",
@@ -1449,7 +1696,8 @@ window.agenda={
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "info": "Fabián Von Quintiero, tecladista que acompañó a Charly García, llega con los Gustocks. El grupo tiene dos presentaciones de rock y funk anunciadas en La Juanita, el 2 y el 16 de enero.",
       "end": "2027-01-17T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Rock · Funk"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/543-cinema-lirico-heroe-lirico-pop-en-punta-del-este",
@@ -1463,7 +1711,8 @@ window.agenda={
       "source": "Uruguay en Vacaciones",
       "info": "El trío Héroe lleva al escenario música de películas con arreglos para voces líricas. El espectáculo combina repertorio cinematográfico y pop.",
       "ticket": "https://redtickets.uy/evento/CINEMA-LIRICO--Heroe-Lirico-Pop-en-Punta-del-Este/34898/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Lírico pop · Cine"
     },
     {
       "url": "https://ondapass.app/evento/sasha-oak-club-la-barra-4d00",
@@ -1473,9 +1722,10 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/f529ba95-8860-42e4-beaa-ed878cf95e2d_Event_35595.jpg",
       "price": "US$ 81 – US$ 115",
-      "info": "El DJ galés, conocido por sus sesiones junto a John Digweed, trae su selección de progressive house a La Barra.",
+      "info": "El DJ galés Sasha es conocido por construir sesiones de desarrollo gradual y transiciones largas. La presentación de La Barra tiene lugar en OAK.",
       "kind": "DJs",
-      "destination": "Oak Club, La Barra, Maldonado, Uruguay"
+      "destination": "Oak Club, La Barra, Maldonado, Uruguay",
+      "genre": "Progressive house"
     },
     {
       "url": "https://ondapass.app/evento/blavicio-3rd-chapter-at-open-park-bcbe",
@@ -1491,20 +1741,8 @@ window.agenda={
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-17T06:00",
-      "rate": "GENERAL #4 "
-    },
-    {
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/966-taumaturgos",
-      "name": "Taumaturgos",
-      "venue": "Pueblo Narakan",
-      "zone": "Punta del Este",
-      "date": "2027-01-19T21:30",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-taumaturgos.jpg",
-      "kind": "En vivo",
-      "price": "",
-      "source": "Uruguay en Vacaciones",
-      "info": "El ciclo de Pueblo Narakan tiene dos presentaciones anunciadas, el 19 y el 26 de enero. Ambas comienzan a las 21:30.",
-      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay"
+      "rate": "GENERAL #4 ",
+      "genre": "Fiesta · Club"
     },
     {
       "url": "https://puntavibe.com/eventos/club-jueves-2027-01-21",
@@ -1517,7 +1755,10 @@ window.agenda={
       "price": "",
       "source": "Punta Vibe",
       "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
-      "end": "2027-01-22T06:00"
+      "end": "2027-01-22T06:00",
+      "genre": "Fiesta semanal",
+      "ticket": "https://cobraticket.uy/e/club-jueves-201616",
+      "provider": "CobraTicket"
     },
     {
       "url": "https://venti.live/evento/palta-and-the-moods",
@@ -1531,7 +1772,8 @@ window.agenda={
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "info": "La banda argentina combina soul, funk y jazz con arreglos de vientos y un pulso bailable. Su presentación es en Ferona, en La Juanita.",
       "end": "2027-01-23T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Soul · Funk"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/200-ave-fenix",
@@ -1546,7 +1788,8 @@ window.agenda={
       "info": "El espectáculo combina música clásica y puesta en escena en el Cine Teatro Cantegril. La venta se realiza por RedTickets.",
       "rate": "Precio de referencia de Uruguay en Vacaciones",
       "ticket": "https://redtickets.uy/evento/AVE-FENIX--PUNTA-DEL-ESTE/35272/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Música clásica · Espectáculo escénico"
     },
     {
       "url": "https://app.entraste.com/events/farrazo-punta-del-este",
@@ -1558,9 +1801,13 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "image": "https://storage.googleapis.com/entraste-media/1798412499_bfd78fe340bd42a2.webp",
-      "info": "Consultá la programación y las condiciones de ingreso en Entraste.",
+      "info": "Farrazo lleva su edición de Punta del Este al predio de Open Park. La fiesta tiene acceso a campo y backstage, con requisitos diferentes para cada sector.",
       "end": "2027-01-23T06:00",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay"
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
+      "genre": "Fiesta · Club",
+      "practical": [
+        "Entraste indica campo general +20 y backstage +23 para mujeres y +25 para hombres. Verificá el sector al elegir tu pase."
+      ]
     },
     {
       "name": "Candlelight: Lo Mejor de Hans Zimmer",
@@ -1569,12 +1816,15 @@ window.agenda={
       "date": "2027-01-23T17:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "El repertorio de Hans Zimmer pasa de la escala de una orquesta de cine al formato de cámara. Los instrumentos reconstruyen los motivos y las capas rítmicas de sus bandas sonoras.",
       "image": "https://plandeleste.com/x/65GGyh9AtPZE/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-lo-mejor-de-hans-zimmer-65GGyh9AtPZE",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación."
+      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación.",
+      "genre": "Bandas sonoras · Homenaje",
+      "ticket": "https://feverup.com/m/828068",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: Tributo a Joan Manuel Serrat",
@@ -1583,12 +1833,15 @@ window.agenda={
       "date": "2027-01-23T19:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "La música de Joan Manuel Serrat se presenta sin voz cantada. Las cuerdas siguen el fraseo de sus canciones y destacan las melodías que acompañan a los textos.",
       "image": "https://plandeleste.com/x/ihm9LqUmzL9i/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-joan-manuel-serrat-ihm9LqUmzL9i",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Canción de autor · Homenaje",
+      "ticket": "https://feverup.com/m/828069",
+      "provider": "Fever"
     },
     {
       "url": "https://puntavibe.com/eventos/playme-summer-2027-12-anos-2027-01-23",
@@ -1600,9 +1853,10 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "source": "Punta Vibe",
-      "info": "",
+      "info": "PlayMe celebra sus doce años en Roll & Rock Beach House. La fiesta comienza a las ocho de la noche frente a Playa Brava, antes de la franja habitual de medianoche.",
       "ticket": "https://redtickets.uy/evento/PlayMe-Summer-2027/35545/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Fiesta de playa · Aniversario"
     },
     {
       "url": "https://puntavibe.com/eventos/latm-2027-01-23",
@@ -1614,8 +1868,9 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "source": "Punta Vibe",
-      "info": "",
-      "end": "2027-01-24T05:00"
+      "info": "La convocatoria de La TM comienza a las diez en La Barra. La organización también anuncia una edición +35 más tarde esa noche. Revisá cuál de las dos aparece en tu pase.",
+      "end": "2027-01-24T05:00",
+      "genre": "Fiesta · Club"
     },
     {
       "url": "https://puntavibe.com/eventos/latm-35-2027-01-23",
@@ -1627,7 +1882,13 @@ window.agenda={
       "kind": "Fiestas",
       "price": "",
       "source": "Punta Vibe",
-      "info": "La edición para mayores de 35 años se realiza en OAK a las 23:00. La otra fecha de La TM de esa misma noche figura con un horario diferente."
+      "info": "La edición para mayores de 35 años se realiza en OAK a las 23:00. La otra fecha de La TM de esa misma noche figura con un horario diferente.",
+      "genre": "Fiesta · Mayores de 35",
+      "ticket": "https://cobraticket.uy/e/latm-35-885311",
+      "provider": "CobraTicket",
+      "practical": [
+        "El anuncio identifica esta fecha como +35."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/blavicio-4st-chapter-at-open-park-b960",
@@ -1642,7 +1903,8 @@ window.agenda={
       "ticket": "https://app.entraste.com/events/blavicio-4st-chapter-at-open-park",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "rate": "GENERAL TANDA 4"
+      "rate": "GENERAL TANDA 4",
+      "genre": "Fiesta · Club"
     },
     {
       "name": "Candlelight: Ed Sheeran y Coldplay",
@@ -1651,12 +1913,15 @@ window.agenda={
       "date": "2027-01-24T16:30",
       "price": "$ 1645",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "El programa reúne canciones de Ed Sheeran y Coldplay en versiones instrumentales. Las cuerdas toman el lugar de la voz y reparten entre los instrumentos las melodías del pop británico.",
       "image": "https://plandeleste.com/x/wHxR65tndGId/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-wHxR65tndGId",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop instrumental · Homenaje",
+      "ticket": "https://feverup.com/m/804599",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: Homenaje a Charly García",
@@ -1665,26 +1930,16 @@ window.agenda={
       "date": "2027-01-24T18:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Las canciones de Charly García pasan a un formato instrumental. Las cuerdas se reparten los papeles que en las versiones de rock tienen la voz, los teclados y las guitarras.",
       "image": "https://plandeleste.com/x/DKSnWSdLNW8g/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-homenaje-a-charly-garcia-DKSnWSdLNW8g",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
-    },
-    {
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/981-taumaturgos",
-      "name": "Taumaturgos",
-      "venue": "Pueblo Narakan",
-      "zone": "Punta del Este",
-      "date": "2027-01-26T21:30",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-taumaturgos-2.jpg",
-      "kind": "En vivo",
-      "price": "",
-      "source": "Uruguay en Vacaciones",
-      "info": "El ciclo de Pueblo Narakan tiene dos presentaciones anunciadas, el 19 y el 26 de enero. Ambas comienzan a las 21:30.",
-      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay"
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Rock argentino · Homenaje",
+      "ticket": "https://feverup.com/m/837800",
+      "provider": "Fever"
     },
     {
       "url": "https://redtickets.uy/evento/Ha-Duo-Fattoruso--Barrocas-I-Punta-del-Este-I-26-de-enero/35550/",
@@ -1694,11 +1949,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/f84eff29-947e-49ee-9519-ba07de1a3c24_Event_35550.jpg",
       "price": "Desde $ 770",
-      "info": "Hugo Fattoruso y Albana Barrocas cruzan teclados, voces y percusión con raíces en el candombe.",
+      "info": "Hugo Fattoruso y Albana Barrocas alternan teclados, percusión y canto. El formato de dúo permite escuchar cómo se complementan los patrones rítmicos y la armonía.",
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Candombe · Fusión"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1088-tributo-a-paco-de-lucia",
@@ -1710,7 +1966,8 @@ window.agenda={
       "kind": "En vivo",
       "price": "Gratis",
       "source": "Uruguay en Vacaciones",
-      "info": "Homenaje al guitarrista de Algeciras que abrió el flamenco al jazz y a la música latinoamericana. El encuentro es en el Museo Ralli, con acceso gratuito."
+      "info": "Homenaje al guitarrista de Algeciras que abrió el flamenco al jazz y a la música latinoamericana. El encuentro es en el Museo Ralli, con acceso gratuito.",
+      "genre": "Guitarra · Flamenco"
     },
     {
       "url": "https://venti.live/evento/anita-alvarez-de-toledo-septeto-2",
@@ -1724,7 +1981,8 @@ window.agenda={
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "info": "Anita Álvarez de Toledo, cantante argentina de trayectoria en el rock y el soul, llega a Ferona en formato de septeto.",
       "end": "2027-01-28T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Soul · Rock · Septeto"
     },
     {
       "url": "https://puntavibe.com/eventos/club-jueves-2027-01-28",
@@ -1737,7 +1995,10 @@ window.agenda={
       "price": "",
       "source": "Punta Vibe",
       "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
-      "end": "2027-01-29T06:00"
+      "end": "2027-01-29T06:00",
+      "genre": "Fiesta semanal",
+      "ticket": "https://cobraticket.uy/e/club-jueves-767510",
+      "provider": "CobraTicket"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/287-flamenco-handpan",
@@ -1750,7 +2011,8 @@ window.agenda={
       "price": "",
       "source": "Uruguay en Vacaciones",
       "info": "El encuentro entre flamenco y handpan combina los acentos rítmicos del flamenco con la percusión melódica de este instrumento de metal.",
-      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay"
+      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
+      "genre": "Flamenco · Percusión melódica"
     },
     {
       "url": "https://ondapass.app/evento/key-mood-w-massano-more-d11a",
@@ -1760,14 +2022,15 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1793643250_8f9121b069969bce.webp",
       "price": "Desde US$ 35",
-      "info": "El productor británico de techno melódico encabeza la noche de Key Mood.",
+      "info": "Massano, productor de Liverpool, encabeza Key Mood. Su música combina secuencias de sintetizador, bajos de club y cambios de intensidad a lo largo del set.",
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-mood-wmassano-more",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-31T06:00",
       "rate": "Lote 3 - Acceso hasta las 00:00 hs ",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Techno melódico"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/991-musica-en-el-faro-escalandrum",
@@ -1783,7 +2046,8 @@ window.agenda={
       "press": [
         "Modo Punta",
         "https://modopunta.com/agenda/musica-en-el-faro-2027-jose-ignacio/"
-      ]
+      ],
+      "genre": "Jazz contemporáneo"
     },
     {
       "url": "https://venti.live/evento/pow",
@@ -1795,9 +2059,10 @@ window.agenda={
       "kind": "En vivo",
       "price": "",
       "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "info": "Consultá la programación y las condiciones de ingreso en Venti.",
+      "info": "Paco Gallardo lidera POW, un proyecto de tres músicos. El concierto de febrero continúa el ciclo de presentaciones de Ferona en La Juanita.",
       "end": "2027-02-05T01:00",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay"
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Trío en vivo"
     },
     {
       "url": "https://redtickets.uy/evento/Fernando-Cabrera-I-Punta-del-Este-I-05-de-febrero/35548/",
@@ -1807,11 +2072,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/831138ef-3697-4779-bf7a-44e01c70653b_Event_35548.jpg",
       "price": "Desde $ 1.480",
-      "info": "El compositor montevideano explora la canción uruguaya con su fraseo particular y arreglos de guitarra.",
+      "info": "La guitarra sostiene el fraseo irregular y las melodías de Fernando Cabrera. En Narakan se presenta en un espacio más íntimo que la fecha de Montevideo del ciclo Música de la Tierra.",
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Canción uruguaya"
     },
     {
       "name": "Candlelight: Ed Sheeran y Coldplay",
@@ -1820,13 +2086,16 @@ window.agenda={
       "date": "2027-02-06T17:30",
       "price": "$ 1700",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "El programa reúne canciones de Ed Sheeran y Coldplay en versiones instrumentales. Las cuerdas toman el lugar de la voz y reparten entre los instrumentos las melodías del pop británico.",
       "image": "https://plandeleste.com/x/lAeov620WC3E/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-lAeov620WC3E",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop instrumental · Homenaje",
+      "ticket": "https://feverup.com/m/804599",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: Queen vs. ABBA",
@@ -1835,13 +2104,16 @@ window.agenda={
       "date": "2027-02-06T19:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Los arreglos instrumentales reúnen el rock de Queen y el pop de ABBA en un mismo programa. Las cuerdas recrean tanto las armonías vocales como los motivos de piano y guitarra.",
       "image": "https://plandeleste.com/x/l3Qj2kL4O1bK/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-queen-vs-abba-l3Qj2kL4O1bK",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop y rock · Homenaje",
+      "ticket": "https://feverup.com/m/804598",
+      "provider": "Fever"
     },
     {
       "url": "https://redtickets.uy/evento/Placido-Domingo-en-el-MACA/35644/",
@@ -1851,10 +2123,11 @@ window.agenda={
       "zone": "Manantiales",
       "image": "https://files.redtickets.uy/imagenes/2f7d1d58-b05f-400f-9bfd-4b35d36effb8_Event_35644.jpg",
       "price": "Desde $ 5.090",
-      "info": "El cantante lírico español presenta un concierto en el Museo de Arte Contemporáneo Atchugarry.",
+      "info": "El cantante español visita el MACA para un concierto de repertorio lírico. La cita es en el complejo cultural de la ruta 104, a unos kilómetros de la costa de Manantiales.",
       "kind": "En vivo",
       "rate": "GENERAL",
-      "destination": "Museo de Arte Contemporáneo Atchugarry, Ruta 104 km 4,5, Manantiales, Uruguay"
+      "destination": "Museo de Arte Contemporáneo Atchugarry, Ruta 104 km 4,5, Manantiales, Uruguay",
+      "genre": "Canto lírico"
     },
     {
       "url": "https://ondapass.app/evento/key-presenta-the-martinez-brothers-seth-troxler-pde-6317",
@@ -1864,14 +2137,15 @@ window.agenda={
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1796821094_57cae0d0d049d8e5.webp",
       "price": "Desde US$ 30",
-      "info": "Los hermanos del Bronx se unen a Seth Troxler en una fecha de house y techno.",
+      "info": "Los hermanos del Bronx comparten la fecha con Seth Troxler. La programación de Key coloca en una misma noche dos enfoques del house y del techno de club.",
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-presenta-the-martinez-brothers-seth-troxler",
       "provider": "Entraste",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-02-07T06:00",
       "rate": "Lote 3 - Acceso hasta las 00:00hs",
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior."
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "House · Techno"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1001-martes-on-fire",
@@ -1886,7 +2160,8 @@ window.agenda={
       "info": "El bajista uruguayo Francisco Fattoruso dirige este encuentro de músicos. La propuesta combina funk, jazz e improvisación, con espacio para que los instrumentistas se turnen en el centro de la escena.",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
       "ticket": "https://redtickets.uy/evento/MARTES-ON-FIRE-I-PUNTA-DEL-ESTE/35447/",
-      "provider": "Redtickets"
+      "provider": "Redtickets",
+      "genre": "Funk · Jam session"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1002-musica-en-el-faro-camerata-bariloche",
@@ -1902,7 +2177,8 @@ window.agenda={
       "press": [
         "Modo Punta",
         "https://modopunta.com/agenda/musica-en-el-faro-2027-jose-ignacio/"
-      ]
+      ],
+      "genre": "Clásica · Orquesta de cámara"
     },
     {
       "url": "https://redtickets.uy/evento/Adriana-Varela--l-Punta-del-Este-l-16-de-Febrero/35513/",
@@ -1912,11 +2188,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/8c2b34ea-767e-48e1-b99d-5e3e0c2f26fa_Event_35513.jpg",
       "price": "Desde $ 2.080",
-      "info": "La intérprete argentina aborda el tango rioplatense con voz grave y fraseo conversado.",
+      "info": "Adriana Varela interpreta el repertorio rioplatense con voz grave y un fraseo cercano a la conversación. Su manera de contar las letras es el hilo conductor del recital.",
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Tango"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1008-musica-en-el-faro-karin-lechner",
@@ -1932,7 +2209,8 @@ window.agenda={
       "press": [
         "Modo Punta",
         "https://modopunta.com/agenda/musica-en-el-faro-2027-jose-ignacio/"
-      ]
+      ],
+      "genre": "Piano clásico"
     },
     {
       "name": "Candlelight: Las Cuatro Estaciones de Vivaldi",
@@ -1941,13 +2219,16 @@ window.agenda={
       "date": "2027-02-20T17:30",
       "price": "$ 1645",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Los cuatro conciertos de Vivaldi recorren las estaciones del año a través de las cuerdas. Los contrastes entre la voz solista y el conjunto evocan tormentas, cantos de pájaros y paisajes de invierno.",
       "image": "https://plandeleste.com/x/ll79wZKet3QZ/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-las-cuatro-estaciones-de-vivaldi-ll79wZKet3QZ",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación."
+      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación.",
+      "genre": "Clásica · Vivaldi",
+      "ticket": "https://feverup.com/m/804600",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: De Música Ligera",
@@ -1956,13 +2237,16 @@ window.agenda={
       "date": "2027-02-20T21:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Un cuarteto de cuerdas lleva el repertorio de rock al formato de cámara. Los instrumentos se reparten melodías vocales, líneas de bajo y figuras de guitarra en un salón iluminado con velas.",
       "image": "https://plandeleste.com/x/ZzrO40nOAnxo/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-de-musica-ligera-ZzrO40nOAnxo",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación."
+      "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación.",
+      "genre": "Rock en español · Cuarteto",
+      "ticket": "https://feverup.com/m/828070",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: Ed Sheeran y Coldplay",
@@ -1971,13 +2255,16 @@ window.agenda={
       "date": "2027-02-21T16:30",
       "price": "$ 1645",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "El programa reúne canciones de Ed Sheeran y Coldplay en versiones instrumentales. Las cuerdas toman el lugar de la voz y reparten entre los instrumentos las melodías del pop británico.",
       "image": "https://plandeleste.com/x/YISM4jYfFo7d/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-YISM4jYfFo7d",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop instrumental · Homenaje",
+      "ticket": "https://feverup.com/m/804599",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: Tributo a Adele",
@@ -1986,13 +2273,16 @@ window.agenda={
       "date": "2027-02-21T20:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Un programa instrumental dedicado a Adele. El contraste entre pasajes íntimos y grandes crescendos permite escuchar cómo las cuerdas reconstruyen la intensidad de las interpretaciones vocales.",
       "image": "https://plandeleste.com/x/SOMmSSzQmLHG/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-adele-SOMmSSzQmLHG",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop · Homenaje",
+      "ticket": "https://feverup.com/m/838596",
+      "provider": "Fever"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1021-nico-ibarburu",
@@ -2005,7 +2295,8 @@ window.agenda={
       "price": "",
       "source": "Uruguay en Vacaciones",
       "info": "El guitarrista y compositor uruguayo combina canción, candombe y jazz. En su música, los arreglos de guitarra dialogan con ritmos del Río de la Plata.",
-      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay"
+      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
+      "genre": "Guitarra · Fusión uruguaya"
     },
     {
       "url": "https://redtickets.uy/evento/Nito-Mestre-I-Punta-del-Este-I-26-de-Febrero/35515/",
@@ -2015,11 +2306,12 @@ window.agenda={
       "zone": "Punta del Este",
       "image": "https://files.redtickets.uy/imagenes/922f1cc3-7e28-4d87-8f9b-b419505a7922_Event_35515.jpg",
       "price": "Desde $ 2.580",
-      "info": "La voz y flauta de Sui Generis recorre la canción y el rock acústico argentino.",
+      "info": "Nito Mestre, cofundador de Sui Generis, presenta su repertorio en la península. La voz, la flauta y la canción acústica son marcas de su trayectoria dentro del rock argentino.",
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida",
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa."
+      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
+      "genre": "Rock acústico"
     },
     {
       "name": "Candlelight: Tributo a Joan Manuel Serrat",
@@ -2028,13 +2320,16 @@ window.agenda={
       "date": "2027-03-06T17:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "La música de Joan Manuel Serrat se presenta sin voz cantada. Las cuerdas siguen el fraseo de sus canciones y destacan las melodías que acompañan a los textos.",
       "image": "https://plandeleste.com/x/hTSBZCpWGsdS/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-joan-manuel-serrat-hTSBZCpWGsdS",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Canción de autor · Homenaje",
+      "ticket": "https://feverup.com/m/828069",
+      "provider": "Fever"
     },
     {
       "name": "Candlelight: Tributo a Taylor Swift",
@@ -2043,13 +2338,16 @@ window.agenda={
       "date": "2027-03-06T21:30",
       "price": "$ 1650",
       "kind": "En vivo",
-      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "info": "Los arreglos de cámara trasladan al lenguaje de las cuerdas las melodías vocales del repertorio de Taylor Swift. La presentación se realiza a la luz de las velas.",
       "image": "https://plandeleste.com/x/zOKbWutgkDTA/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-taylor-swift-zOKbWutgkDTA",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
       "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
-      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona."
+      "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
+      "genre": "Pop · Homenaje",
+      "ticket": "https://feverup.com/m/838627",
+      "provider": "Fever"
     }
   ]
 }

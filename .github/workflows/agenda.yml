@@ -45,6 +45,8 @@ jobs:
           python3 montevideo.py
           node prices.mjs --montevideo
       - if: github.event_name != 'push'
+        run: python3 profiles.py
+      - if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

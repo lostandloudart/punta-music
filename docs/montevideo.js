@@ -15,7 +15,8 @@ window.montevideo={
       "info": "La Orquesta Juvenil Nacional del Sodre despide el año con Identidad. El programa propone escuchar la música uruguaya desde el sonido de una orquesta sinfónica en la sala Eduardo Fabini.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40020169/ojns-gala-de-ano-nuevo",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Sinfónica"
     },
     {
       "name": "FIN DE AÑO RIKOTERO (WALTER SIDOTTI - BARBAZUL - PLAGIO)",
@@ -31,7 +32,8 @@ window.montevideo={
       "info": "Walter Sidotti, baterista de Patricio Rey y sus Redonditos de Ricota, comparte la despedida del año con Barbazul y Plagio. Una noche dedicada al repertorio ricotero.",
       "ticket": "https://redtickets.uy/evento/FIN-DE-ANO-RIKOTERO-WALTER-SIDOTTI--BARBAZUL--PLAGIO/35284/",
       "provider": "RedTickets",
-      "rate": "TANDA 1"
+      "rate": "TANDA 1",
+      "genre": "Rock argentino"
     },
     {
       "name": "EL MEDIODÍA - La Previa del Año Nuevo",
@@ -47,7 +49,8 @@ window.montevideo={
       "info": "El Club de El Viejo Oeste adelanta la celebración de fin de año al mediodía del 31. La entrada de esta previa es distinta de la fiesta de medianoche.",
       "ticket": "https://redtickets.uy/evento/EL-MEDIODIA--La-Previa-del-Ano-Nuevo/35648/",
       "provider": "RedTickets",
-      "rate": "Tercera Tanda"
+      "rate": "Tercera Tanda",
+      "genre": "Fiesta de mediodía"
     },
     {
       "name": "AÑO NUEVO en El Club de El Viejo Oeste",
@@ -63,7 +66,8 @@ window.montevideo={
       "info": "El Club de El Viejo Oeste recibe el año con una fiesta nocturna. Esta fecha es la celebración de medianoche, separada de la previa del mediodía.",
       "ticket": "https://redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
       "provider": "RedTickets",
-      "rate": "Anticipadas (Con Consumición)"
+      "rate": "Anticipadas (Con Consumición)",
+      "genre": "Fiesta de Año Nuevo"
     },
     {
       "name": "404 NEW YEAR EXPERIENCE",
@@ -79,7 +83,8 @@ window.montevideo={
       "info": "La fiesta de Año Nuevo de 404 se realiza en Sala 26. La venta incluye opciones grupales, así que conviene revisar cuántos accesos cubre cada tarifa.",
       "ticket": "https://redtickets.uy/evento/404-NEW-YEAR-EXPERIENCE/35471/",
       "provider": "RedTickets",
-      "rate": ""
+      "rate": "",
+      "genre": "Electrónica"
     },
     {
       "name": "HAPPY NEW YEAR BY NO SLEEP CLUB",
@@ -95,7 +100,8 @@ window.montevideo={
       "info": "No Sleep Club recibe el año en The Cube. La fecha corresponde a la madrugada del 1 de enero, después del brindis del 31.",
       "ticket": "https://redtickets.uy/evento/HAPPY-NEW-YEAR-BY-NO-SLEEP-CLUB/35535/",
       "provider": "RedTickets",
-      "rate": "GENERAL LOTE 1"
+      "rate": "GENERAL LOTE 1",
+      "genre": "Electrónica"
     },
     {
       "name": "Recibimos el 2027",
@@ -109,7 +115,8 @@ window.montevideo={
       "price": "Desde $ 200",
       "kind": "Fiestas",
       "info": "Primera fiesta del año de Ossolana Boliche, la noche del sábado 2 de enero.",
-      "rate": "Referencia publicada por Uruguay en Vacaciones"
+      "rate": "Referencia publicada por Uruguay en Vacaciones",
+      "genre": "Fiesta"
     },
     {
       "name": "Festival Cyranos",
@@ -125,7 +132,8 @@ window.montevideo={
       "info": "Cyranos reúne a conjuntos del carnaval uruguayo en el anfiteatro Canario Luna. Es una oportunidad para conocer sus propuestas antes del concurso oficial.",
       "rate": "General",
       "ticket": "https://redtickets.uy/evento/Festival-Cyranos/35853/",
-      "provider": "RedTickets"
+      "provider": "RedTickets",
+      "genre": "Carnaval"
     },
     {
       "name": "Festi Caballeros",
@@ -141,7 +149,8 @@ window.montevideo={
       "info": "Encuentro de carnaval organizado en torno a los parodistas Caballeros. La función combina canciones, humor y escenas teatrales.",
       "ticket": "https://redtickets.uy/evento/Festi-Caballeros/35417/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Parodistas"
     },
     {
       "name": "Tabladito de la Doña",
@@ -157,7 +166,9 @@ window.montevideo={
       "info": "Una noche de previa del carnaval en el Canario Luna. Los conjuntos llevan sus espectáculos de verano al escenario del barrio.",
       "ticket": "https://redtickets.uy/evento/Tabladito-de-la-Dona/35711/",
       "provider": "RedTickets",
-      "rate": "Bono colaboración"
+      "rate": "Bono colaboración",
+      "genre": "Carnaval",
+      "detail": "El programa anunciado reúne a Doña Bastarda, La Farola, Sorda de un Oído, Zíngaros, Yambo Kenia, La Nueva Milonga, Patos Cabreros y La Margarita."
     },
     {
       "name": "ÑU EN SUVD",
@@ -173,7 +184,9 @@ window.montevideo={
       "info": "La Sociedad Urbana Villa Dolores recibe a Ñu en su escenario de barrio.",
       "ticket": "https://redtickets.uy/evento/NU-EN-SUVD/24309/",
       "provider": "RedTickets",
-      "rate": "PRE-VENTA"
+      "rate": "PRE-VENTA",
+      "genre": "Música de fusión",
+      "detail": "La formación mezcla mandolina y bouzouki con vibráfono, clavicordio, contrabajo, percusión y beatbox. El concierto pertenece al ciclo de los martes en Villa Dolores."
     },
     {
       "name": "AVATAR",
@@ -189,7 +202,8 @@ window.montevideo={
       "info": "La banda sueca de metal combina riffs de guitarra, cambios de ritmo y una puesta en escena teatral encabezada por Johannes Eckerström.",
       "ticket": "https://redtickets.uy/evento/AVATAR/32404/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Metal"
     },
     {
       "name": "TABLADO 1ERO DE MAYO - Festival VALORES 15.01",
@@ -205,7 +219,11 @@ window.montevideo={
       "info": "Festival de verano en el circuito de tablados de Montevideo. Es una función de carnaval con varios números, por lo que la hora de apertura puede ser anterior a la salida del conjunto anunciado.",
       "ticket": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-VALORES-1501/35734/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Carnaval",
+      "practical": [
+        "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
+      ]
     },
     {
       "name": "TABLADO 1ERO DE MAYO - Festival DOÑA BASTARDA 17.01",
@@ -221,7 +239,11 @@ window.montevideo={
       "info": "Festival de verano en el circuito de tablados de Montevideo. Es una función de carnaval con varios números, por lo que la hora de apertura puede ser anterior a la salida del conjunto anunciado.",
       "ticket": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-DONA-BASTARDA-1701/35735/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Murga",
+      "practical": [
+        "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
+      ]
     },
     {
       "name": "TABLADO CLUB MALVIN - Festival de la Justa 17.01",
@@ -237,7 +259,11 @@ window.montevideo={
       "info": "Festival de verano en el circuito de tablados de Montevideo. Es una función de carnaval con varios números, por lo que la hora de apertura puede ser anterior a la salida del conjunto anunciado.",
       "ticket": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-la-Justa-1701/35329/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Carnaval",
+      "practical": [
+        "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
+      ]
     },
     {
       "name": "TABLADO CLUB MALVIN - Festival de Patos Cabreros 18.01",
@@ -253,7 +279,11 @@ window.montevideo={
       "info": "Festival de verano en el circuito de tablados de Montevideo. Es una función de carnaval con varios números, por lo que la hora de apertura puede ser anterior a la salida del conjunto anunciado.",
       "ticket": "https://redtickets.uy/evento/TABLADO-CLUB-MALVIN--Festival-de-Patos-Cabreros-1801/35481/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Murga",
+      "practical": [
+        "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
+      ]
     },
     {
       "name": "TABLADO 1ERO DE MAYO - Festival ASALTANTES CON PATENTE 18.01",
@@ -269,7 +299,11 @@ window.montevideo={
       "info": "Festival de verano en el circuito de tablados de Montevideo. Es una función de carnaval con varios números, por lo que la hora de apertura puede ser anterior a la salida del conjunto anunciado.",
       "ticket": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-ASALTANTES-CON-PATENTE-1801/35736/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Murga",
+      "practical": [
+        "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
+      ]
     },
     {
       "name": "TABLADO 1ERO DE MAYO - Festival QUESO MAGRO 19.01",
@@ -285,7 +319,11 @@ window.montevideo={
       "info": "Festival de verano en el circuito de tablados de Montevideo. Es una función de carnaval con varios números, por lo que la hora de apertura puede ser anterior a la salida del conjunto anunciado.",
       "ticket": "https://redtickets.uy/evento/TABLADO-1ERO-DE-MAYO--Festival-QUESO-MAGRO-1901/35737/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Murga",
+      "practical": [
+        "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
+      ]
     },
     {
       "name": "FOGÓN Y GUITARRA. Castillo Pittamiglio",
@@ -301,7 +339,9 @@ window.montevideo={
       "info": "Concierto acústico en el Castillo Pittamiglio. El formato de fogón pone en primer plano la guitarra y la canción.",
       "ticket": "https://redtickets.uy/evento/FOGON-Y-GUITARRA-Castillo-Pittamiglio/35586/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Guitarra acústica",
+      "detail": "La experiencia incluye un recorrido guiado por el Castillo Pittamiglio y un encuentro musical alrededor del fuego."
     },
     {
       "name": "MAGNONE IBARBURU En familia 2",
@@ -317,7 +357,9 @@ window.montevideo={
       "info": "En familia 2 reúne a Estela Magnone y la familia Ibarburu. El encuentro cruza generaciones de la canción popular uruguaya en la Sala Zitarrosa.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40022074/magnone-ibarburu-en-familia-2",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Canción uruguaya",
+      "detail": "Alberto y Estela Magnone, junto con Nicolás y Martín Ibarburu, convocan a distintas generaciones de sus familias para compartir escenario."
     },
     {
       "name": "ULI JON ROTH",
@@ -333,7 +375,8 @@ window.montevideo={
       "info": "El guitarrista alemán que integró Scorpions en los años setenta combina hard rock, improvisación y recursos de la música clásica.",
       "ticket": "https://redtickets.uy/evento/ULI-JON-ROTH/35115/",
       "provider": "RedTickets",
-      "rate": "Pre venta"
+      "rate": "Pre venta",
+      "genre": "Rock neoclásico"
     },
     {
       "name": "JUECES DE MARMOL - Tributo a PAPPO (Arg)",
@@ -349,7 +392,8 @@ window.montevideo={
       "info": "La banda argentina homenajea a Pappo, guitarrista de Los Gatos, Pappo’s Blues y Riff. El recorrido une blues eléctrico y rock pesado.",
       "ticket": "https://redtickets.uy/evento/JUECES-DE-MARMOL--Tributo-a-PAPPO-Arg/34497/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Blues rock"
     },
     {
       "name": "Uats",
@@ -365,14 +409,15 @@ window.montevideo={
       "info": "Los músicos que acompañan a Ca7riel y Paco Amoroso se presentan como quinteto con material propio en la Sociedad Urbana Villa Dolores.",
       "ticket": "https://redtickets.uy/evento/Uats/35655/",
       "provider": "RedTickets",
-      "rate": "TANDA 1"
+      "rate": "TANDA 1",
+      "genre": "Quinteto"
     },
     {
       "name": "Desfile de Llamadas 2027",
       "date": "2027-02-05T19:30",
       "venue": "Isla de Flores & Doctor Aquiles R. Lanza",
       "zone": "Montevideo",
-      "destination": "Isla de Flores & Doctor Aquiles R. Lanza, Montevideo, Uruguay",
+      "destination": "Durazno y Aquiles Lanza, Montevideo, Uruguay",
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/13bdf26f-6cba-44b1-af25-185727589f6e-event-35598.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/778-desfile-de-llamadas-2027",
       "source": "Uruguay en Vacaciones",
@@ -380,7 +425,12 @@ window.montevideo={
       "kind": "En vivo",
       "info": "Las comparsas de candombe recorren Isla de Flores con cuerdas de tambores y cuerpos de baile. La entrada publicada corresponde a una ubicación preferencial en el recorrido.",
       "ticket": "https://redtickets.uy/evento/Desfile-de-Llamadas-2027-Palco-Premium/35598/",
-      "provider": "RedTickets"
+      "provider": "RedTickets",
+      "genre": "Candombe",
+      "detail": "El palco cuenta con baños propios. La organización estima unas cinco horas de desfile. El acceso al palco es por Durazno y Aquiles Lanza desde las 19:00.",
+      "practical": [
+        "La estructura del palco anunciado no es accesible para sillas de ruedas. La venta corresponde al palco y no al acceso general a la calle."
+      ]
     },
     {
       "name": "LA MÚSICA DE LAS IDEAS - SERGIO FEFEROVICH en Montevideo",
@@ -396,7 +446,8 @@ window.montevideo={
       "info": "El pianista y director argentino combina música, relatos y humor para explorar cómo se construyen las obras y qué escucha el público.",
       "ticket": "https://redtickets.uy/evento/LA-MUSICA-DE-LAS-IDEAS--SERGIO-FEFEROVICH-en-Montevideo/35033/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Música y humor"
     },
     {
       "name": "La Filarmónica Beethoven 2027: Vanguardia",
@@ -412,7 +463,12 @@ window.montevideo={
       "info": "La Filarmónica de Montevideo dedica su ciclo de febrero a Beethoven. Cada presentación en el Solís propone un programa diferente.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40021789/la-filarmonica-beethoven-2027-vanguardia",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Sinfónica",
+      "detail": "Martín García dirige a la orquesta con Enrique Graf al piano. El programa une la obertura de Fidelio, el cuarto concierto para piano y la primera sinfonía.",
+      "practical": [
+        "Concierto apto para todo público."
+      ]
     },
     {
       "name": "ALVACAST - 40 AÑOS DE AL BORDE DEL ABISMO",
@@ -428,7 +484,8 @@ window.montevideo={
       "info": "La banda uruguaya de heavy metal celebra cuatro décadas de Al borde del abismo, uno de sus primeros trabajos discográficos.",
       "ticket": "https://redtickets.uy/evento/ALVACAST--40-ANOS-DE-AL-BORDE-DEL-ABISMO/35587/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Heavy metal"
     },
     {
       "name": "LOLFEST",
@@ -444,7 +501,9 @@ window.montevideo={
       "info": "Fiesta temática con música asociada a los primeros años de las redes sociales, especialmente al período de 2010 a 2015.",
       "ticket": "https://redtickets.uy/evento/LOLFEST/35560/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Fiesta temática",
+      "detail": "El repertorio abarca EDM, nightcore y Vocaloid. La propuesta también incluye juegos, un espacio para fotos y una convocatoria para asistir con disfraz o cosplay."
     },
     {
       "name": "VAGOS DEL SUR",
@@ -460,7 +519,8 @@ window.montevideo={
       "info": "La banda uruguaya de rock llega a Live Era con un repertorio de guitarras y canciones en español.",
       "ticket": "https://redtickets.uy/evento/VAGOS-DEL-SUR/35137/",
       "provider": "RedTickets",
-      "rate": "General - Primera Tanda"
+      "rate": "General - Primera Tanda",
+      "genre": "Rock uruguayo"
     },
     {
       "name": "La Filarmónica Beethoven 2027: Testamento",
@@ -476,7 +536,12 @@ window.montevideo={
       "info": "La Filarmónica de Montevideo dedica su ciclo de febrero a Beethoven. Cada presentación en el Solís propone un programa diferente.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40021788/la-filarmonica-beethoven-2027-testamento",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Sinfónica",
+      "detail": "Martín García dirige y Javier Toledo toca como solista. El programa combina la obertura de La consagración de la casa, el tercer concierto para piano y la segunda sinfonía.",
+      "practical": [
+        "Concierto apto para todo público."
+      ]
     },
     {
       "name": "BIOHAZARD",
@@ -492,7 +557,8 @@ window.montevideo={
       "info": "El grupo de Brooklyn cruza el hardcore neoyorquino con el metal y el rap. Los cambios de voz y los riffs rítmicos definen su sonido.",
       "ticket": "https://redtickets.uy/evento/BIOHAZARD/34729/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Hardcore"
     },
     {
       "name": "La Filarmónica Beethoven 2027: Bonaparte",
@@ -508,7 +574,12 @@ window.montevideo={
       "info": "La Filarmónica de Montevideo dedica su ciclo de febrero a Beethoven. Cada presentación en el Solís propone un programa diferente.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40021787/la-filarmonica-beethoven-2027-bonaparte",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Sinfónica",
+      "detail": "Agustín Urbina interpreta el primer concierto para piano bajo la dirección de Martín García. La tercera sinfonía, conocida como Heroica, da nombre a la velada.",
+      "practical": [
+        "Concierto apto para todo público."
+      ]
     },
     {
       "name": "Fernando Cabrera y Bolsa de Naylon - Música de la Tierra",
@@ -524,7 +595,8 @@ window.montevideo={
       "info": "El compositor montevideano comparte esta fecha del ciclo Música de la Tierra con Bolsa de Naylon. Su obra cruza canción de autor, guitarra y ritmos del Río de la Plata.",
       "ticket": "https://redtickets.uy/evento/Fernando-Cabrera-y-Bolsa-de-Naylon--Musica-de-la-Tierra/34771/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Canción de autor"
     },
     {
       "name": "Cielo Amnesia y Dos Lunáticos",
@@ -540,7 +612,8 @@ window.montevideo={
       "info": "Cielo Amnesia y Dos Lunáticos comparten el escenario de The Shannon Irish Pub en una fecha de dos bandas.",
       "ticket": "https://redtickets.uy/evento/Cielo-Amnesia-y-Dos-Lunaticos/35527/",
       "provider": "RedTickets",
-      "rate": "Primera Tanda"
+      "rate": "Primera Tanda",
+      "genre": "Rock en vivo"
     },
     {
       "name": "MTV HITZ + TK 90",
@@ -556,7 +629,8 @@ window.montevideo={
       "info": "MTV Hitz y TK 90 reúnen en una sola noche repertorios ligados a la era de los videoclips y los años noventa.",
       "ticket": "https://redtickets.uy/evento/MTV-HITZ---TK-90/34435/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Pop y rock"
     },
     {
       "name": "Buenos Vampiros",
@@ -572,7 +646,8 @@ window.montevideo={
       "info": "La banda de Mar del Plata combina bajo melódico, guitarras con efectos y voces alternadas en canciones de postpunk en español.",
       "ticket": "https://redtickets.uy/evento/Buenos-Vampiros/34628/",
       "provider": "RedTickets",
-      "rate": "Pre venta"
+      "rate": "Pre venta",
+      "genre": "Postpunk"
     },
     {
       "name": "Reik",
@@ -588,7 +663,8 @@ window.montevideo={
       "info": "El trío mexicano formado en Mexicali combina baladas de guitarra acústica con pop latino y ritmos urbanos. Jesús Navarro comparte el escenario con Julio Ramírez y Bibi Marín.",
       "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40021115/AA",
       "provider": "Tickantel",
-      "rate": "Referencia publicada por Uruguay en Vacaciones"
+      "rate": "Referencia publicada por Uruguay en Vacaciones",
+      "genre": "Pop latino"
     },
     {
       "name": "BSM - Studio Ghibli",
@@ -604,7 +680,9 @@ window.montevideo={
       "info": "La Banda Sinfónica de Montevideo lleva al Teatro Solís un programa dedicado a la música de las películas del estudio japonés de animación.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40022124/bsm-studio-ghibli",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Música de cine",
+      "detail": "La banda abre su temporada con música de películas como Mi vecino Totoro, El viaje de Chihiro y El castillo en el cielo."
     },
     {
       "name": "Marta Gomez - Música de la Tierra",
@@ -620,7 +698,8 @@ window.montevideo={
       "info": "La cantautora colombiana presenta su repertorio en el ciclo Música de la Tierra. Sus canciones unen poesía, guitarra y ritmos del folclore latinoamericano.",
       "ticket": "https://redtickets.uy/evento/Marta-Gomez--Musica-de-la-Tierra/34781/",
       "provider": "RedTickets",
-      "rate": "General"
+      "rate": "General",
+      "genre": "Folclore latinoamericano"
     },
     {
       "name": "BEJO",
@@ -636,7 +715,8 @@ window.montevideo={
       "info": "El rapero canario combina juegos de palabras, humor y una manera muy rítmica de frasear sobre bases de hip hop.",
       "ticket": "https://redtickets.uy/evento/BEJO/35180/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Rap"
     },
     {
       "name": "CARAS EXTRAÑAS",
@@ -652,7 +732,8 @@ window.montevideo={
       "info": "El proyecto de Junior, ex cantante de La 25, retoma el rock de guitarras y los estribillos corales de la escena barrial argentina.",
       "ticket": "https://redtickets.uy/evento/CARAS-EXTRANAS/34449/",
       "provider": "RedTickets",
-      "rate": "Tanda 2"
+      "rate": "Tanda 2",
+      "genre": "Rock argentino"
     },
     {
       "name": "OVERKILL en Uruguay",
@@ -668,7 +749,8 @@ window.montevideo={
       "info": "La banda de Nueva Jersey es una de las pioneras del thrash metal estadounidense. Su repertorio se apoya en riffs veloces y la voz de Bobby Blitz.",
       "ticket": "https://redtickets.uy/evento/OVERKILL-en-Uruguay/34371/",
       "provider": "RedTickets",
-      "rate": "Tanda 1 - General"
+      "rate": "Tanda 1 - General",
+      "genre": "Thrash metal"
     },
     {
       "name": "Epica",
@@ -684,7 +766,8 @@ window.montevideo={
       "info": "La banda neerlandesa de metal sinfónico alterna la voz de Simone Simons con voces guturales, coros y arreglos orquestales.",
       "rate": "General - Tanda 1",
       "ticket": "https://redtickets.uy/evento/EPICA-en-Montevideo/32473/",
-      "provider": "RedTickets"
+      "provider": "RedTickets",
+      "genre": "Metal sinfónico"
     },
     {
       "name": "DAVID CROSS BAND - Playing KING CRIMSON",
@@ -700,7 +783,9 @@ window.montevideo={
       "info": "El violinista británico vuelve a las composiciones de King Crimson con su propia banda, en una noche de rock progresivo.",
       "ticket": "https://redtickets.uy/evento/DAVID-CROSS-BAND--Playing-KING-CRIMSON/35331/",
       "provider": "RedTickets",
-      "rate": "PLATEA GENERAL B"
+      "rate": "PLATEA GENERAL B",
+      "genre": "Rock progresivo",
+      "detail": "Acompañan al violinista Markus Reuter en guitarra, Jeremy Stacey a la batería, Mick Paul en voz y bajo y Sheila Maloney en teclados."
     },
     {
       "name": "CORDERA y la Caravana magica en Montevideo",
@@ -716,7 +801,8 @@ window.montevideo={
       "info": "Gustavo Cordera trae su proyecto La Caravana Mágica, donde se mezclan rock argentino, cumbia y percusión latinoamericana.",
       "ticket": "https://redtickets.uy/evento/CORDERA-y-la-Caravana-magica-en-Montevideo/33970/",
       "provider": "RedTickets",
-      "rate": "General - Tanda 1"
+      "rate": "General - Tanda 1",
+      "genre": "Rock y cumbia"
     },
     {
       "name": "SOBREDOSIS DE SODA",
@@ -732,7 +818,8 @@ window.montevideo={
       "info": "El grupo tributo recrea en vivo el repertorio de Soda Stereo y recorre distintas etapas del trío argentino.",
       "ticket": "https://redtickets.uy/evento/SOBREDOSIS-DE-SODA/34844/",
       "provider": "RedTickets",
-      "rate": "Pre venta"
+      "rate": "Pre venta",
+      "genre": "Tributo · Rock argentino"
     },
     {
       "name": "Otello",
@@ -748,7 +835,8 @@ window.montevideo={
       "info": "Ópera de Giuseppe Verdi basada en la tragedia de Shakespeare. La partitura reúne grandes escenas corales y el drama íntimo de Otello y Desdémona.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40022082/opera-otello",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Ópera"
     },
     {
       "name": "Rafael Basurto",
@@ -764,7 +852,8 @@ window.montevideo={
       "info": "El cantante mexicano, última primera voz del trío Los Panchos, presenta un repertorio de boleros y canción romántica.",
       "ticket": "https://redtickets.uy/evento/LOS-PANCHOS-Rafael-Basurto-La-Ultima--Voz-de-Los-Panchos/35301/",
       "provider": "RedTickets",
-      "rate": "TERTULIA"
+      "rate": "TERTULIA",
+      "genre": "Bolero"
     },
     {
       "name": "ARCH ENEMY",
@@ -780,7 +869,8 @@ window.montevideo={
       "info": "La banda sueca combina guitarras gemelas, solos y voces extremas, rasgos del death metal melódico escandinavo.",
       "ticket": "https://redtickets.uy/evento/ARCH-ENEMY/35170/",
       "provider": "RedTickets",
-      "rate": "Tanda 1 - General"
+      "rate": "Tanda 1 - General",
+      "genre": "Death metal melódico"
     },
     {
       "name": "Sin Bandera",
@@ -796,7 +886,8 @@ window.montevideo={
       "info": "Leonel García y Noel Schajris vuelven a unir sus voces en un concierto de pop romántico con piano, guitarra y armonías vocales.",
       "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40021451/AA",
       "provider": "Tickantel",
-      "rate": "Referencia publicada por Uruguay en Vacaciones"
+      "rate": "Referencia publicada por Uruguay en Vacaciones",
+      "genre": "Balada pop"
     },
     {
       "name": "Mocedades",
@@ -812,7 +903,8 @@ window.montevideo={
       "info": "El conjunto vocal español presenta su repertorio en formato sinfónico. Los arreglos orquestales acompañan las armonías a varias voces que distinguen al grupo.",
       "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40022058/AA",
       "provider": "Tickantel",
-      "rate": "Referencia publicada por Uruguay en Vacaciones"
+      "rate": "Referencia publicada por Uruguay en Vacaciones",
+      "genre": "Pop sinfónico"
     },
     {
       "name": "Julieta Laso",
@@ -828,7 +920,8 @@ window.montevideo={
       "info": "La cantante argentina, ex integrante de la Orquesta Típica Fernández Fierro, lleva su voz grave del tango a la canción popular latinoamericana.",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40021526/julieta-laso",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Tango"
     },
     {
       "name": "CERO DRAMA",
@@ -844,7 +937,9 @@ window.montevideo={
       "info": "Festival que reúne música, arte, moda y gastronomía en el Espacio de Arte Contemporáneo. Es un plan de tarde con distintas actividades.",
       "ticket": "https://redtickets.uy/evento/CERO-DRAMA/35532/",
       "provider": "RedTickets",
-      "rate": "Tanda 1"
+      "rate": "Tanda 1",
+      "genre": "Festival multidisciplinario",
+      "detail": "El festival combina shows en vivo con marcas emergentes de diseño uruguayo, intervenciones de arte y actividades participativas."
     },
     {
       "name": "Ha*Ash",
@@ -860,7 +955,8 @@ window.montevideo={
       "info": "Las hermanas Hanna y Ashley combinan armonías vocales, pop latino y raíces de country en un repertorio centrado en historias de amor y desamor.",
       "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40021655/AA",
       "provider": "Tickantel",
-      "rate": "Referencia publicada por Uruguay en Vacaciones"
+      "rate": "Referencia publicada por Uruguay en Vacaciones",
+      "genre": "Pop y country"
     },
     {
       "name": "La oreja de Van Gogh",
@@ -875,7 +971,8 @@ window.montevideo={
       "kind": "En vivo",
       "info": "El grupo de San Sebastián lleva a Montevideo su pop de guitarras y melodías vocales, con un repertorio que se remonta a finales de los noventa.",
       "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40020981/AA",
-      "provider": "Tickantel"
+      "provider": "Tickantel",
+      "genre": "Pop español"
     },
     {
       "name": "NICK OLIVERI (Queen of the Stone Age/ Kyuss)",
@@ -891,7 +988,8 @@ window.montevideo={
       "info": "El bajista y cantante que integró Kyuss y Queens of the Stone Age presenta su proyecto personal, ligado al punk y al rock del desierto.",
       "ticket": "https://redtickets.uy/evento/NICK-OLIVERI--Queen-of-the-Stone-Age-Kyuss/34978/",
       "provider": "RedTickets",
-      "rate": "Pre venta"
+      "rate": "Pre venta",
+      "genre": "Rock alternativo"
     },
     {
       "name": "Antonio Orozco",
@@ -907,7 +1005,8 @@ window.montevideo={
       "info": "El cantautor español presenta su gira en El Galpón. Sus canciones combinan balada pop, guitarra y una voz de timbre rasgado.",
       "rate": "Platea Lateral",
       "ticket": "https://redtickets.uy/evento/ANTONIO-OROZCO-TOUR-AMERICA-UNICO-Sala-Campodonico/34470/",
-      "provider": "RedTickets"
+      "provider": "RedTickets",
+      "genre": "Pop español"
     },
     {
       "name": "EDU FALASCHI - Rebirth of Shadows",
@@ -923,7 +1022,8 @@ window.montevideo={
       "info": "El cantante brasileño revisita su etapa en Angra y el repertorio de Rebirth en una noche de power metal.",
       "ticket": "https://redtickets.uy/evento/EDU-FALASCHI--Rebirth-of-Shadows/33068/",
       "provider": "RedTickets",
-      "rate": "Pre venta"
+      "rate": "Pre venta",
+      "genre": "Power metal"
     },
     {
       "name": "Rata Blanca",
@@ -936,7 +1036,8 @@ window.montevideo={
       "source": "Uruguay en Vacaciones",
       "price": "",
       "kind": "En vivo",
-      "info": "La banda argentina de Walter Giardino combina hard rock y metal neoclásico, con largos solos de guitarra y melodías vocales agudas."
+      "info": "La banda argentina de Walter Giardino combina hard rock y metal neoclásico, con largos solos de guitarra y melodías vocales agudas.",
+      "genre": "Hard rock"
     },
     {
       "name": "PRETTY BOY FLOYD - South America Tour",
@@ -952,7 +1053,8 @@ window.montevideo={
       "info": "El grupo de Los Ángeles recupera el sonido del glam metal de fines de los ochenta, con guitarras distorsionadas y coros de hard rock.",
       "ticket": "https://redtickets.uy/evento/PRETTY-BOY-FLOYD--South-America-Tour/35278/",
       "provider": "RedTickets",
-      "rate": "Pre venta"
+      "rate": "Pre venta",
+      "genre": "Glam metal"
     }
   ]
 }

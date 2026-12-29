@@ -222,3 +222,58 @@ dialog>button{margin:14px 14px -56px -56px}
 .sources{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
 .sources a{background:none;font-size:13px;margin:6px 12px 0 0;padding:0;text-decoration:underline}
 @media(max-width:730px){.sheet{grid-template-columns:1fr}.visual{position:static;min-height:0;padding:14px}.visual img{height:26dvh;max-width:85%;margin:auto}.visual:not(:has(img)):before{width:22%}.copy{padding:22px 18px}.actions a{font-size:13px}.copy h3{font-size:32px}.copy time{padding:0}.copy p{font-size:15px}dialog article .save,dialog article:not(:has(img)) .save{margin:9px -50px -52px 9px}dialog>button{margin:9px 9px -52px -52px}}
+
+/* Punta Music — identidad de temporada */
+:root{--radius:9px;--soft:#e6e7de;--rule:1px solid var(--line)}
+.brand{color:var(--paper);line-height:1.15;letter-spacing:-.025em}
+.brand img{display:block;aspect-ratio:1;flex:none}
+#tonight,.actions a,.period button,.empty button,#list>button,.chip,.slot,.gig,.cell,#tabs button,#views button,.search input,select{border-radius:var(--radius)}
+#views,#tabs{background:var(--soft);padding:4px;gap:2px;border-radius:12px}
+#tabs button{border:0;height:37px}
+#tabs button.active,#views button.active,.chip.active{color:var(--lime);background:var(--ink)}
+#views button.active{box-shadow:0 1px 4px #10110f26}
+#tonight:hover,.actions .primary:hover{background:#e0ff79;color:var(--ink)}
+#tabs button:focus-visible,#views button:focus-visible,.save:focus-visible,dialog button:focus-visible,.links button:focus-visible{outline-color:#6e861c}
+.card h3{font:clamp(22px,1.95vw,33px)/1.13 var(--type);text-transform:uppercase;letter-spacing:-.01em}
+.card aside span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--soft);font:20px/1 Arial}
+.card:hover aside span{background:var(--lime)}
+.period>strong{font:clamp(25px,2.6vw,40px)/1.12 var(--type);letter-spacing:0;text-transform:uppercase}
+.period button,.empty button,#list>button{background:var(--soft);border:0}
+.period button:not([aria-label]),.empty button,#list>button{background:var(--lime)}
+.period button:hover:not(:disabled),.empty button:hover,#list>button:hover{background:var(--ink);color:var(--lime)}
+.cell,.gig,.slot{background:#fffefa;border-color:#dedfd6}
+.cell{font:27px var(--type)}.busy span{font:800 14px var(--body)}
+.cell.now,.chip.now{border-color:var(--ink);background:var(--ink);color:var(--lime)}
+.slot time,.gig time{display:inline-block;font-weight:900;background:var(--lime);color:var(--ink);padding:4px 7px;border-radius:5px;letter-spacing:.01em}
+.cover,.visual{background:var(--ink)}
+.artwork{isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#252820,#10110f 71%)}
+.artwork:before,.visual.artwork:not(:has(img)):before{content:'';display:block;position:absolute;inset:0;width:auto;aspect-ratio:auto;background:repeating-radial-gradient(circle at 50% 48%,transparent 0 8px,#f7f7f01a 9px,transparent 10px 13px);z-index:-1}
+.artwork:after{content:'';display:block;background:url(favicon.svg) center/contain no-repeat;position:absolute;inset:25% 20% 30%;transform:rotate(var(--tilt));z-index:-1}
+.artwork img{visibility:hidden}
+.visual,.visual:has(img){background-color:var(--ink);align-content:center;padding:62px 24px 24px;gap:20px}
+.visual img:not(.brand img){max-height:65dvh}
+.visual .signed{font:20px/1 var(--type);gap:7px;color:var(--paper)}
+.visual .signed img{width:27px;height:27px;margin:0;border-radius:0;visibility:visible}
+.visual.artwork .signed{position:absolute;bottom:18px}
+.visual.artwork .signed img{display:none}
+.copy time{color:var(--ink);font-weight:900}
+.tips{background:#eff5d9;border-left:4px solid var(--lime)}
+footer{background:var(--ink);color:var(--paper);padding:36px 0;border:0}
+.endbar{display:flex;gap:40px;align-items:center;justify-content:space-between}
+.endbar p{max-width:600px;color:#c3c6bc}
+.endbar>a{color:var(--lime);white-space:nowrap}
+.endbar .brand{white-space:nowrap}
+@media(max-width:920px){.endbar{flex-direction:column;gap:16px;align-items:flex-start}}
+@media(max-width:730px){
+.visual,.visual:has(img){padding:14px 0;gap:12px}
+.visual .signed{font-size:16px}.visual .signed img{width:21px;height:21px}
+.visual.artwork{min-height:190px}.visual.artwork .signed{bottom:13px}
+.card h3{font-size:clamp(18px,5vw,23px)}
+#tabs button{height:33px}
+.period>strong{font-size:21px}
+.cell{font-size:18px}.busy span{font-size:12px}
+.slot time{font-size:14px}
+}
+.copy .related{display:block;width:100%;padding:13px 0;border-top:1px solid #10110f30;text-align:left;font-weight:700;line-height:1.4;border-radius:0}.related:hover{text-decoration:underline}
+.visual .signed{display:flex;background:transparent;padding:0;margin:0;color:var(--paper)}
+@media(max-width:730px){.visual{position:relative}}
