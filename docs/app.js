@@ -36,7 +36,16 @@ function show(e){
  add(a,'strong',e.price||'Consultar precio')
  if(e.rate)add(a,'div',e.rate)
  add(a,'br')
- const link=add(a,'a','Ver entradas en '+(e.url.includes('redtickets.uy')?'RedTickets':'Ondapass')+' ↗')
+ if(e.instagram){
+  const ig=add(a,'a',e.post?'Ver publicación en Instagram ↗':'Instagram del organizador ↗','instagram')
+  ig.href=e.instagram
+  ig.target='_blank'
+  ig.rel='noopener'
+  add(a,'br')
+ }
+ if(e.url===e.instagram)return
+ const label=e.url.includes('plandeleste.com')?'Ver en Plan del Este':e.url.includes('agendadeleste.com')?'Ver en Agenda del Este':e.url.includes('redtickets.uy')?'Ver entradas en RedTickets':'Ver entradas en Ondapass'
+ const link=add(a,'a',label+' ↗')
  link.href=e.url
  link.target='_blank'
  link.rel='noopener'
@@ -52,11 +61,11 @@ function render(){
   tab.setAttribute('aria-pressed',tab.textContent===kind)
   tab.onclick=()=>{kind=tab.textContent;render()}
  }
- const matches=events.filter(e=>(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&e.date.startsWith(day.value)&&clean([e.name,e.venue,e.zone,e.info].join(' ')).includes(clean(query.value.trim())))
+ const matches=events.filter(e=>(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&e.date.startsWith(day.value)&&clean([e.name,e.venue,e.zone,e.info].join(' ')).includes(clean(query.value.trim())))
  $('#count').textContent=matches.length
  if(!matches.length){
   add(list,'p','No hay fechas para esta selección.')
-  add(list,'button','Ver toda la agenda').onclick=()=>{kind='Todos';zone.value=day.value=query.value='';render()}
+  add(list,'button','Ver toda la agenda').onclick=()=>{kind='Todos';$('#ig').checked=false;zone.value=day.value=query.value='';render()}
  }
  for(const e of matches){
   const card=add(list,'button','','card'),cover=add(card,'div','','cover')
@@ -70,8 +79,8 @@ function render(){
   card.onclick=()=>show(e)
  }
 }
-query.oninput=zone.onchange=day.onchange=render
+$('#ig').onchange=query.oninput=zone.onchange=day.onchange=render
 $('dialog button').onclick=()=>modal.close()
 modal.onclick=e=>{if(e.target===modal)modal.close()}
-$('footer').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de Ondapass y RedTickets. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'
+$('footer').textContent='Hora de Uruguay · Última consulta '+new Date(window.agenda.updated).toLocaleString('es-UY',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Montevideo'})+'. Precios orientativos de Ondapass, RedTickets y Plan del Este. Confirmá horario, edad de ingreso y disponibilidad antes de salir.'
 render()

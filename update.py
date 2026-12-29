@@ -72,5 +72,5 @@ for key,parser in [('onda',onda),('red',red)]:
                 e=previous.get(u)
             if e and not any(x['date']==e['date'] and x['name'].lower().split()[0]==e['name'].lower().split()[0] for x in events):events.append(e)
 print(len(events),errors[:5])
-if not events or len(errors)>10 or len(events)<len([x for x in old if x['date'][:10]>=today])*.6:raise SystemExit('Revisar fuentes')
+if not events or len(errors)>10 or len(events)<len([x for x in old if x['date'][:10]>=today and x['url'].startswith(('https://ondapass.app/','https://redtickets.uy/'))])*.6:raise SystemExit('Revisar fuentes')
 path.write_text('window.agenda='+json.dumps(dict(updated=now.isoformat(timespec='minutes'),events=sorted(events,key=lambda e:e['date'])),ensure_ascii=False,indent=2))

@@ -1,0 +1,52 @@
+name: Sugerir un evento de Instagram
+description: Proponé una fecha musical para Punta Music. Los datos se publican en GitHub y se revisan antes de sumarlos a la agenda.
+title: "[Instagram] "
+body:
+  - type: input
+    attributes:
+      label: Instagram
+      description: Enlace público al post o reel del organizador.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Evento
+      description: Artista o nombre del evento.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Fecha y hora
+      description: Hora de Uruguay, en formato AAAA-MM-DD HH:MM.
+      placeholder: "2027-01-10 21:30"
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Tipo
+      options: [En vivo, DJs, Fiestas]
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Zona
+      options: [Punta del Este, La Barra, Manantiales, José Ignacio]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Lugar
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Precio
+      description: Incluí la moneda, Gratis o Consultar precio.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Reseña
+      description: Contanos brevemente quién toca.
+    validations:
+      required: true

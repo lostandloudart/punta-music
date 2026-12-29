@@ -387,6 +387,18 @@ window.agenda={
       "kind": "DJs"
     },
     {
+      "name": "Guy Gerber en HUMA (sunset)",
+      "venue": "HUMA — rooftop de The Grand Hotel",
+      "zone": "Punta del Este",
+      "date": "2027-01-04T18:00",
+      "price": "$ 7200",
+      "kind": "DJs",
+      "info": "El productor de house melódico toca al atardecer en la terraza de The Grand Hotel.",
+      "image": "https://plandeleste.com/x/6KFbpEcmLYj1/opengraph-image",
+      "url": "https://plandeleste.com/evento/guy-gerber-en-huma-sunset-6KFbpEcmLYj1",
+      "instagram": "https://www.instagram.com/rooftophuma/"
+    },
+    {
       "url": "https://ondapass.app/evento/miss-monique-pde-2027-0f5c",
       "date": "2027-01-04T23:00",
       "name": "Miss Monique",
@@ -406,7 +418,8 @@ window.agenda={
       "image": "https://files.redtickets.uy/imagenes/e808a4d7-58b8-456a-83b5-89210a05edd6_Event_34942.jpg",
       "price": "US$ 30 – US$ 50",
       "info": "La banda de Villa Dolores trae cuarteto cordobés y canciones románticas. DJ Sanata completa la fecha.",
-      "kind": "En vivo"
+      "kind": "En vivo",
+      "instagram": "https://www.instagram.com/centrodeconvencionespdeok/"
     },
     {
       "url": "https://ondapass.app/evento/blavicio-at-open-park-05-01-81b6",
@@ -431,6 +444,18 @@ window.agenda={
       "kind": "En vivo"
     },
     {
+      "name": "Café Misterio Summer Edition: Fer Picón, DJ Oliver y Sofi Car",
+      "venue": "Narbona Punta del Este",
+      "zone": "Manantiales",
+      "date": "2027-01-06T21:00",
+      "price": "US$ 100",
+      "kind": "DJs",
+      "info": "Fer Picón, DJ Oliver y Sofi Car comparten la cabina en la edición de verano de Café Misterio.",
+      "image": "https://plandeleste.com/x/OOM5Y5gt6cvr/opengraph-image",
+      "url": "https://plandeleste.com/evento/cafe-misterio-summer-edition-fer-picon-dj-oliver-y-sofi-car-OOM5Y5gt6cvr",
+      "instagram": "https://www.instagram.com/cafemisterio/"
+    },
+    {
       "url": "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--Open-Park/35314/",
       "date": "2027-01-07T22:00",
       "name": "El Club de la Cumbia",
@@ -452,6 +477,18 @@ window.agenda={
       "price": "",
       "info": "Simon Vuarambon, Geovhan y Diego Acosta despiden el ciclo con una selección de electrónica progresiva.",
       "kind": "DJs"
+    },
+    {
+      "name": "Collage x ReSolute — Closing Party (Ricardo Villalobos, Kenny Larkin, Cassy)",
+      "venue": "Aguaverde Wine Lodge",
+      "zone": "La Barra",
+      "date": "2027-01-08T20:00",
+      "price": "",
+      "kind": "DJs",
+      "info": "Ricardo Villalobos, Kenny Larkin y Cassy se reúnen en el cierre de Collage y ReSolute.",
+      "image": "https://plandeleste.com/x/5Chc70b9bDTk/opengraph-image",
+      "url": "https://plandeleste.com/evento/collage-x-resolute-closing-party-ricardo-villalobos-kenny-larkin-cassy-5Chc70b9bDTk",
+      "instagram": "https://www.instagram.com/collage_universe_/"
     },
     {
       "url": "https://redtickets.uy/evento/K4OS--Open-Park/34772/",
@@ -488,6 +525,30 @@ window.agenda={
       "info": "La fiesta argentina mezcla pop, reguetón y clásicos de pista en el Centro de Convenciones.",
       "kind": "Fiestas",
       "rate": "General - Lote 2"
+    },
+    {
+      "name": "Candlelight: Las Cuatro Estaciones de Vivaldi",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-01-09T17:30",
+      "price": "$ 2000",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/SBoHg0rqxBum/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-las-cuatro-estaciones-de-vivaldi-SBoHg0rqxBum",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Ed Sheeran y Coldplay",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-01-09T21:30",
+      "price": "$ 4050",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/Mou6gGcywykP/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-Mou6gGcywykP",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
     },
     {
       "url": "https://ondapass.app/evento/key-presenta-chris-stassy-2d08",
@@ -569,6 +630,30 @@ window.agenda={
       "kind": "Fiestas"
     },
     {
+      "name": "Candlelight: Lo Mejor de Hans Zimmer",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-01-23T17:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/65GGyh9AtPZE/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-lo-mejor-de-hans-zimmer-65GGyh9AtPZE",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Tributo a Joan Manuel Serrat",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-01-23T19:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/ihm9LqUmzL9i/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-tributo-a-joan-manuel-serrat-ihm9LqUmzL9i",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
       "url": "https://ondapass.app/evento/blavicio-4st-chapter-at-open-park-b960",
       "date": "2027-01-23T23:59",
       "name": "BLAVICIO 4ST CHAPTER - AT OPEN PARK",
@@ -578,6 +663,30 @@ window.agenda={
       "price": "US$ 25 – US$ 60",
       "info": "Fiesta en Open Park. Consultá la programación y las condiciones de ingreso en Ondapass.",
       "kind": "Fiestas"
+    },
+    {
+      "name": "Candlelight: Ed Sheeran y Coldplay",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-01-24T16:30",
+      "price": "$ 1645",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/wHxR65tndGId/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-wHxR65tndGId",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Homenaje a Charly García",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-01-24T18:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/DKSnWSdLNW8g/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-homenaje-a-charly-garcia-DKSnWSdLNW8g",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
     },
     {
       "url": "https://redtickets.uy/evento/Ha-Duo-Fattoruso--Barrocas-I-Punta-del-Este-I-26-de-enero/35550/",
@@ -615,6 +724,30 @@ window.agenda={
       "rate": "Taburete en Barra o Silla en Mesa Compartida"
     },
     {
+      "name": "Candlelight: Ed Sheeran y Coldplay",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-02-06T17:30",
+      "price": "$ 1700",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/lAeov620WC3E/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-lAeov620WC3E",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Queen vs. ABBA",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-02-06T19:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/l3Qj2kL4O1bK/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-queen-vs-abba-l3Qj2kL4O1bK",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
       "url": "https://redtickets.uy/evento/Placido-Domingo-en-el-MACA/35644/",
       "date": "2027-02-06T20:30",
       "name": "Plácido Domingo",
@@ -650,6 +783,54 @@ window.agenda={
       "rate": "Taburete en Barra o Silla en Mesa Compartida"
     },
     {
+      "name": "Candlelight: Las Cuatro Estaciones de Vivaldi",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-02-20T17:30",
+      "price": "$ 1645",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/ll79wZKet3QZ/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-las-cuatro-estaciones-de-vivaldi-ll79wZKet3QZ",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: De Música Ligera",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-02-20T21:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/ZzrO40nOAnxo/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-de-musica-ligera-ZzrO40nOAnxo",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Ed Sheeran y Coldplay",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-02-21T16:30",
+      "price": "$ 1645",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/YISM4jYfFo7d/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-YISM4jYfFo7d",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Tributo a Adele",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-02-21T20:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/SOMmSSzQmLHG/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-tributo-a-adele-SOMmSSzQmLHG",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
       "url": "https://redtickets.uy/evento/Nito-Mestre-I-Punta-del-Este-I-26-de-Febrero/35515/",
       "date": "2027-02-26T22:00",
       "name": "Nito Mestre",
@@ -660,6 +841,30 @@ window.agenda={
       "info": "La voz y flauta de Sui Generis recorre la canción y el rock acústico argentino.",
       "kind": "En vivo",
       "rate": "Taburete en Barra o Silla en Mesa Compartida"
+    },
+    {
+      "name": "Candlelight: Tributo a Joan Manuel Serrat",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-03-06T17:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/hTSBZCpWGsdS/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-tributo-a-joan-manuel-serrat-hTSBZCpWGsdS",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
+    },
+    {
+      "name": "Candlelight: Tributo a Taylor Swift",
+      "venue": "Jean Clevers Parque Hotel (Ballroom)",
+      "zone": "Punta del Este",
+      "date": "2027-03-06T21:30",
+      "price": "$ 1650",
+      "kind": "En vivo",
+      "info": "Un concierto a la luz de las velas con arreglos instrumentales en el salón del Jean Clevers.",
+      "image": "https://plandeleste.com/x/zOKbWutgkDTA/opengraph-image",
+      "url": "https://plandeleste.com/evento/candlelight-tributo-a-taylor-swift-zOKbWutgkDTA",
+      "instagram": "https://www.instagram.com/candlelight.concerts/"
     }
   ]
 }
