@@ -1,8 +1,49 @@
 const $=s=>document.querySelector(s), modal=$('dialog'), zone=$('#zone'), day=$('#day'), query=$('input')
-for(let r=65;r<170;r+=5){
- const c=document.createElementNS('http://www.w3.org/2000/svg','circle')
- for(const [k,v] of Object.entries({cx:250,cy:179,r,fill:'none',stroke:'#ff865b','stroke-width':r%25?1:2})) c.setAttribute(k,v)
- $('#grooves').append(c)
+let savedOnly=false, saved=new Set()
+try{saved=new Set(JSON.parse(localStorage.getItem('pm-favs')||'[]'))}catch{}
+function idFor(e){return e.url+'|'+e.date.slice(0,10)}
+function updateSaves(){
+ const total=events.filter(e=>saved.has(idFor(e))).length
+ $('#total').textContent=total
+ $('#saved').setAttribute('aria-pressed',savedOnly)
+}
+function saveButton(parent,e){
+ const b=add(parent,'button','','save')
+ const key=idFor(e)
+ function paint(){
+  const yes=saved.has(key)
+  b.replaceChildren($('.heart').cloneNode(true))
+  b.setAttribute('aria-pressed',yes)
+  b.setAttribute('aria-label',(yes?'Quitar de guardados: ':'Guardar: ')+e.name)
+ }
+ paint()
+ b.onclick=()=>{
+  if(saved.has(key))saved.delete(key)
+  else saved.add(key)
+  try{localStorage.setItem('pm-favs',JSON.stringify([...saved]))}catch{}
+  paint()
+  render()
+ }
+}
+function jump(){
+ $('#agenda').scrollIntoView({block:'start'})
+}
+$('#saved').onclick=()=>{
+ savedOnly=!savedOnly
+ resetFilters()
+ selectView('cards')
+ jump()
+}
+$('#home').onclick=()=>{
+ savedOnly=false
+ selectView('cards')
+ jump()
+}
+$('#tonight').onclick=()=>{
+ savedOnly=false
+ resetFilters()
+ selectView('day',today)
+ jump()
 }
 const local=d=>d.toLocaleDateString('sv-SE',{timeZone:'America/Montevideo'})
 const date=d=>new Date(d+'T12:00:00-03:00').toLocaleDateString('es-UY',{weekday:'short',day:'numeric',month:'short',timeZone:'America/Montevideo'}).replaceAll('.','')
@@ -41,6 +82,7 @@ function poster(parent,e){
 function show(e){
  const a=$('article')
  a.replaceChildren()
+ saveButton(a,e)
  poster(a,e)
  add(a,'time',when(e)+' · '+e.kind)
  if(e.end)add(a,'div','Finaliza a las '+e.end.slice(11)+(e.end.slice(0,10)!==e.date.slice(0,10)?' del día siguiente':''),'address')
@@ -92,6 +134,7 @@ function show(e){
 }
 function when(e){return date(e.date.slice(0,10))+' · '+e.date.slice(11)+' h'}
 function render(){
+ updateSaves()
  const list=$('#list')
  list.replaceChildren()
  for(const tab of document.querySelectorAll('#tabs button')){
@@ -99,20 +142,24 @@ function render(){
   tab.setAttribute('aria-pressed',tab.textContent===kind)
   tab.onclick=()=>{kind=tab.textContent;render()}
  }
- const all=events.filter(e=>(!venue.value||venue.value===e.venue)&&(!$('#free').checked||e.price==='Gratis')&&(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&match(e))
+ const all=events.filter(e=>(!savedOnly||saved.has(idFor(e)))&&(!venue.value||venue.value===e.venue)&&(!$('#free').checked||e.price==='Gratis')&&(!$("#ig").checked||e.instagram)&&(kind==='Todos'||kind===e.kind)&&(!zone.value||zone.value===e.zone)&&match(e))
  if(calendar(all))return
  const matches=all.filter(e=>e.date.startsWith(day.value))
  $('#count').textContent=matches.length
  if(!matches.length){
-  add(list,'p','No hay fechas para esta selección.')
-  add(list,'button','Ver toda la agenda').onclick=resetFilters
+  add(list,'p',savedOnly&&!Number($('#total').textContent)?'Tocá el corazón de un evento para guardarlo en este dispositivo.':'No hay fechas para esta selección.')
+  add(list,'button','Ver toda la cartelera').onclick=()=>{savedOnly=false;resetFilters()}
  }
  for(const e of matches){
-  const card=add(list,'button','','card'),cover=add(card,'div','','cover')
+  const container=add(list,'div','','event'),card=add(container,'button','','card'),cover=add(card,'div','','cover')
+  saveButton(container,e)
   poster(cover,e)
   add(cover,'strong',e.kind)
+  const flag=add(cover,'div','','flag')
+  add(flag,'span',e.date.slice(8,10))
+  add(flag,'div',labelDate(e.date.slice(0,10),{month:'short'}).replace('.',''))
   const body=add(card,'div','','details')
-  add(body,'time',when(e))
+  add(body,'time',labelDate(e.date.slice(0,10),{weekday:'long'})+'  /  '+e.date.slice(11)+' h')
   add(body,'h3',e.name)
   add(body,'p',e.venue+' · '+e.zone)
   add(add(body,'aside',e.price||'Consultar precio'),'span','↗')

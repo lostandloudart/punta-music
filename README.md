@@ -25,3 +25,7 @@ El botón «Sugerir un evento» abre un formulario público de GitHub. Para acep
 Para reproducir la actualización completa, copiá docs/events.js a previous.js antes de arrancar. Después de instagram.py ejecutá en orden tickets.py, local.py y editorial.py. El orden exacto figura en .github/workflows/agenda.yml.
 
 Entraste y Venti aportan horarios convertidos a Uruguay, y Entraste aporta lotes disponibles. Uruguay en Vacaciones y Punta Vibe complementan la agenda por localidad, sala y selección de eventos musicales. Se descartan fichas sin horario preciso o lugar definido. Las notas de prensa y reseñas en editorial.py son selecciones manuales de la temporada. Los enlaces de Google Maps usan el nombre del lugar o su dirección y, para Open Park, las coordenadas de Entraste. En embarcaciones hay que confirmar el muelle.
+
+## Diseño
+
+La portada usa una [fotografía de concierto de Unsplash](https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3) como ambientación. Las tipografías Anton y DM Sans se sirven localmente, con sus licencias en docs. Guardados usa localStorage en cada navegador, sin cuentas ni sincronización entre dispositivos.

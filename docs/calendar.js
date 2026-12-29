@@ -29,11 +29,13 @@ function within(d){
 function calendar(all){
  const cards=mode==='cards'
  $('#views').hidden=false
- $('#heading').textContent=cards?'Cartelera':'Agenda'
- $('#switch').textContent=cards?'Agenda ↓':'Cartelera ↑'
+ $('#heading').textContent=savedOnly?'Guardados':cards?'Cartelera':'Agenda'
+ $('#home').classList.toggle('chosen',cards&&!savedOnly)
+ $('#switch').classList.toggle('chosen',!cards&&!savedOnly)
  $('#switch').onclick=()=>{
-  selectView(cards?'week':'cards')
-  $('#agenda').scrollIntoView()
+  savedOnly=false
+  selectView('week')
+  jump()
  }
  const cal=$('#calendar')
  cal.replaceChildren()

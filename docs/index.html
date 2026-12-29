@@ -1,14 +1,19 @@
 <!doctype html><html lang="es-UY"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Punta Music · Agenda musical del Este</title>
-<link rel="icon" type="image/png" sizes="32x32" href="favicon.png"><link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=guide">
-<header><a href="./"><b>•ıIı•</b> Punta Music<span>.</span></a><button id="switch">Agenda ↓</button></header>
-<main><section><small>● &nbsp; URUGUAY &nbsp; / &nbsp; VERANO 26–27</small><h1>Así suena<br><em>el Este.</em></h1>
-<p>Bandas, DJs y fiestas de Punta del Este a José Ignacio.</p>
-<svg viewBox="0 0 500 330" aria-hidden="true"><defs><pattern id="lines" width="500" height="15" patternUnits="userSpaceOnUse"><path d="M0 8 Q25 -4 50 8 T100 8 T150 8 T200 8 T250 8 T300 8 T350 8 T400 8 T450 8 T500 8" fill="none" stroke="#ff865b" stroke-width="5"/></pattern><clipPath id="top"><path d="M0 0H500V210H0Z"/></clipPath></defs><g clip-path="url(#top)"><circle cx="250" cy="179" r="174" fill="#ff865b"/><circle cx="250" cy="179" r="114" stroke="#191713" fill="none" stroke-width="109" stroke-dasharray="1 0" id="ring"/><g id="grooves"></g><circle cx="250" cy="179" r="10" fill="#171612"/></g><path d="M42 215H458L415 249H85ZM116 257H384L355 286H145ZM192 293H308V311H192Z" fill="url(#lines)"/><path fill="currentColor" d="M88 28q0 37 34 37-34 0-34 37 0-37-34-37 34 0 34-37M425 90q0 27 26 27-26 0-26 27 0-27-26-27 26 0 26-27"/></svg></section>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png?v=festival"><link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg?v=festival"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=festival">
+<body><header><div class="wrap top"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"><path d="M4 17V23M12 10V30M20 4V36M28 10V30M36 17V23"/></g></svg>PUNTA MUSIC</a>
+<div class="links"><button id="home">Cartelera</button><button id="switch">Agenda</button></div>
+<button id="saved"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.7 13C-3 5.7 6.5-1 12 6c5.5-7 15-.3 8.3 7Z"/></svg>Guardados <span id="total">0</span></button></div></header>
+<section class="hero"><div class="wrap scene"><div class="kicker"><i></i> COSTA DE MALDONADO &nbsp; / &nbsp; URUGUAY</div>
+<h1>ASÍ SUENA<br><em>EL ESTE.</em></h1>
+<button id="tonight">Ver eventos de hoy <span>↘</span></button>
+<div class="stamp" aria-hidden="true"><img src="favicon.svg" alt=""><span>VERANO 26/27</span></div>
+</div></section>
+<main class="wrap">
 <div id="agenda">
 <h2><span id="heading">Cartelera</span> <sup id="count"></sup></h2>
 <div id="views" role="group" aria-label="Vista de agenda"><button data-view="cards">Cartelera</button><button data-view="day">Día</button><button data-view="week">Semana</button><button data-view="month">Mes</button></div>
-<input type="search" placeholder="Buscar artista o lugar" aria-label="Buscar artista o lugar">
+<div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Buscar artista o lugar" aria-label="Buscar artista o lugar"></div>
 </div>
 <nav aria-label="Filtros">
 <div class="types"><label id="typelabel">Tipo de evento</label><div id="tabs" role="group" aria-labelledby="typelabel"><button>Todos</button><button>En vivo</button><button>DJs</button><button>Fiestas</button></div></div>
@@ -16,6 +21,6 @@
 <label>Lugar<select id="venue"><option value="">Todos los lugares</option></select></label>
 <label>Fecha<select id="day"><option value="">Todas las fechas</option></select></label>
 </nav>
-<div class="social"><label><input type="checkbox" id="ig"> Con Instagram</label><label><input type="checkbox" id="free"> Gratis</label><button id="clear">Limpiar filtros</button><a href="https://github.com/lostandloudart/punta-music/issues/new?template=instagram.yml" target="_blank" rel="noopener">Sugerir un evento ↗</a></div><div id="calendar"></div><div id="list"></div></main><footer></footer>
+<div class="social"><label><input type="checkbox" id="ig"> Con Instagram</label><label><input type="checkbox" id="free"> Gratis</label><button id="clear">Limpiar filtros</button><a href="https://github.com/lostandloudart/punta-music/issues/new?template=instagram.yml" target="_blank" rel="noopener">Sugerir un evento ↗</a></div><div id="calendar"></div><div id="list"></div></main><footer class="wrap"></footer>
 <dialog><button aria-label="Cerrar">×</button><article></article></dialog>
-<script src="events.js?v=guide"></script><script src="app.js?v=guide"></script><script src="calendar.js?v=guide"></script></html>
+<script src="events.js?v=festival"></script><script src="app.js?v=festival"></script><script src="calendar.js?v=festival"></script></html>
