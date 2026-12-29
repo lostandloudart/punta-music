@@ -1,5 +1,5 @@
 window.agenda={
-  "updated": "2026-12-29T08:31-03:00",
+  "updated": "2026-12-29T08:33-03:00",
   "events": [
     {
       "url": "https://ondapass.app/evento/29-12-my-tribe-pasan-cosas-a373",
@@ -460,10 +460,10 @@ window.agenda={
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/6fd7a1d3-4cf5-4c0c-80fa-12df38e255a9_Event_34772.jpg",
-      "price": "Desde $ 2.120",
+      "price": "Desde $ 2.620",
       "info": "El grupo argentino de pop combina armonías vocales, coreografías y producción electrónica.",
       "kind": "En vivo",
-      "rate": "Amigos PianoPiano 20% off - Campo General"
+      "rate": "Campo general Tanda 1"
     },
     {
       "url": "https://redtickets.uy/evento/Loli-Molina-I-Punta-del-Este-I-08-de-Enero/35547/",
