@@ -134,3 +134,12 @@ function resetFilters(){
  render()
 }
 render()
+function openShared(){
+ if(!location.hash.startsWith('#evento='))return
+ const e=[...coast,...capital].find(item=>eventURL(item)===location.href)
+ if(!e)return
+ if(e.zone==='Montevideo'&&!include.checked){include.checked=true;region();render()}
+ show(e)
+}
+window.addEventListener('hashchange',openShared)
+openShared()

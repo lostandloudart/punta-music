@@ -29,3 +29,9 @@ Entraste y Venti aportan horarios convertidos a Uruguay, y Entraste aporta lotes
 ## Diseño
 
 La portada usa una [fotografía de concierto de Unsplash](https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3) como ambientación. Las tipografías Anton y DM Sans se sirven localmente, con sus licencias en docs. Guardados usa localStorage en cada navegador, sin cuentas ni sincronización entre dispositivos.
+
+## Montevideo y fichas
+
+El interruptor Sumar Montevideo se recuerda en este navegador. La selección inicial conserva la costa. Para actualizar manualmente las fechas adicionales ejecutá `python3 montevideo.py` y `node prices.mjs --montevideo`. La fuente secundaria es Uruguay en Vacaciones y la agenda del Antel Arena se consulta directamente. Se muestran eventos con fecha, horario y sala hasta el 31 de marzo de 2027. Las reseñas se editan en capital_notes.json. Ante una caída brusca de resultados se conserva la agenda previa de la capital.
+
+Compartir genera una URL con el identificador de la fecha y Calendario exporta un archivo ICS. Cuando la organización no publicó el final se exporta únicamente el inicio.

@@ -64,6 +64,15 @@ def apply(e):
     if 'fronteo' in norm(e['name']):e.pop('end',None)
     if '29-12-my-tribe' in e['url']:
         e.update(name='My Tribe · Pasan Cosas',detail='Mayores de 21 años. Venti muestra las 19:00 en su calendario y las 18:00 en el anuncio. Confirmá la apertura antes de salir.')
+    if 'cipriani-nye-04-01-whomadewho' in e['url']:
+        e.update(venue='Casablanca by Cipriani',zone='La Barra',
+            destination='Casablanca Beach Club, Ruta 10, parada 49, La Barra, Uruguay',
+            end='2027-01-05T02:00',provider='GETIN',ticket='https://get-in.com/event/41637',
+            format='Hybrid DJ Set',genre='Electrónica · Indie dance',
+            info='WhoMadeWho nació en Copenhague en 2003. Tomas Høffding, Jeppe Kjellberg y Tomas Barfod combinan la estructura de una banda de indie rock con bajos de house, voces melódicas y sintetizadores.',
+            detail='En Casablanca presentan su formato híbrido. Es una sesión de DJ que incorpora interpretación en vivo sobre la mezcla, distinta del concierto de la banda completa. La fiesta empieza de tarde frente al mar y sigue después de medianoche.',
+            practical=['Ingreso para mayores de 18 años con documento de identidad físico.','Vestimenta smart casual (informal elegante).','Comida y bebidas se venden por separado.','Las 14:00 marcan el inicio de la fiesta. El horario de WhoMadeWho no está publicado.'],
+            press=['Garita · ubicación y accesos','https://garita.uy/verano/eventos/whomadewho-casablanca-cipriani'])
     title=norm(e['name'])
     for key,text in notes.items():
         if norm(key) in title:

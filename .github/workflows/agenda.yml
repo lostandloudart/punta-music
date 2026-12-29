@@ -39,10 +39,16 @@ jobs:
           python3 local.py
           python3 editorial.py
       - if: github.event_name != 'push'
+        name: Cartelera opcional de Montevideo
+        continue-on-error: true
+        run: |
+          python3 montevideo.py
+          node prices.mjs --montevideo
+      - if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/events.js
+          git add docs/events.js docs/montevideo.js
           if ! git diff --cached --quiet; then
             git commit -m "Actualizar agenda musical"
             git push

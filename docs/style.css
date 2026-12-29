@@ -11,7 +11,7 @@ header{background:var(--ink);color:white;border-bottom:1px solid #30312f}
 .top,.brand,.links,#saved,.kicker,#tonight,#views,#tabs,.social,.social label,.period,.period>div,.slot,.empty,aside{display:flex;align-items:center}
 .top{height:74px;justify-content:space-between;position:relative}
 .brand{font:26px var(--type);letter-spacing:-.7px;gap:10px}
-.brand svg{width:35px;color:var(--lime);transform:skewX(-11deg)}
+.brand img{width:35px;color:var(--lime);transform:rotate(12deg)}
 .links{gap:34px;position:absolute;left:50%;transform:translateX(-50%);height:100%}
 .links button{height:100%;border-bottom:3px solid transparent;padding-top:3px;font-size:15px}
 .links .chosen{color:var(--lime);border-color:var(--lime)}
@@ -141,7 +141,7 @@ h1{font-size:11vw}
 @media(max-width:700px){
 .wrap{width:91%}
 .top{height:60px}
-.brand{font-size:21px;gap:7px}.brand svg{width:27px}
+.brand{font-size:21px;gap:7px}.brand img{width:27px}
 .links{position:static;transform:none;margin-left:auto;margin-right:18px}
 .links button,#saved{font-size:13px}#home{display:none}
 #saved{gap:5px}.heart{width:18px}
@@ -180,7 +180,45 @@ nav select{padding-left:9px;font-size:13px}
 aside{font-size:12px}time{font-size:10px;letter-spacing:.8px}
 .period{font-size:16px;letter-spacing:-.3px}.period button{padding:0 10px}.period>div{gap:4px}.month,.strip{gap:4px}.cell{flex-direction:column;justify-content:start;padding:7px 0;min-height:63px;gap:4px;font-size:15px}.busy span{font-size:12px;padding:2px 6px}.strip .chip{font-size:11px;padding:6px 3px;min-height:64px}.slot{display:grid;grid-template-columns:50px 1fr;gap:6px 12px;padding:13px}.slot span{grid-column:2;margin:0}.slot time{font-size:15px}.empty{font-size:13px}
 }
-@media(max-width:370px){.links{margin-right:9px}.brand{font-size:17px}.brand svg{width:22px}#saved,.links button{font-size:12px}#agenda h2{font-size:25px}}
+@media(max-width:370px){.links{margin-right:9px}.brand{font-size:17px}.brand img{width:22px}#saved,.links button{font-size:12px}#agenda h2{font-size:25px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 @media(max-width:700px){.hero:after{background:linear-gradient(90deg,#10110f 6%,#10110fa6 48%,#10110f88 61%,transparent 82%),linear-gradient(0deg,#10110f80,transparent)}}
 article:not(:has(img)){padding-top:66px}article:not(:has(img)) .save{margin-top:-54px}
+.social .capital{position:relative;gap:9px;font-weight:800;padding-right:20px;border-right:1px solid var(--line)}
+.capital input{position:absolute;opacity:0;inset:0;width:100%;height:100%}
+.capital span{width:36px;height:21px;border-radius:16px;background:#d9dbd1;padding:3px;transition:background .2s}
+.capital span:before{content:'';display:block;width:15px;height:15px;border-radius:50%;background:#22241e;transition:transform .2s}
+.capital input:checked+span{background:var(--lime);box-shadow:inset 0 0 0 1px #91ac41}
+.capital input:checked+span:before{transform:translateX(15px)}
+.capital input:focus-visible+span{outline:3px solid #7964fa;outline-offset:3px}
+.capital strong{font-size:12px;background:#e5e6de;border-radius:5px;padding:3px 6px}
+.capital input:checked~strong{background:var(--lime)}
+@media(max-width:850px){.social{flex-wrap:wrap}.social .capital{flex-basis:100%;padding:3px 0 12px;border-right:none;border-bottom:1px solid var(--line);font-size:14px}.capital strong{margin-left:auto}.social a{margin-left:auto}}
+dialog{width:min(94%,945px);max-height:91dvh;overscroll-behavior:contain}
+body:has(dialog[open]){overflow:hidden}
+dialog article,dialog article:not(:has(img)){padding:0}
+dialog article .save,dialog article:not(:has(img)) .save{top:14px;margin:14px -56px -56px 14px}
+dialog>button{margin:14px 14px -56px -56px}
+.sheet{display:grid;grid-template-columns:42% 1fr;align-items:start}
+.visual{position:sticky;top:0;display:grid;place-items:center;min-height:340px;background:#171815;padding:68px 20px 20px}
+.visual:has(img){background:#e7e7df}
+.visual:not(:has(img)):before{content:'';width:55%;aspect-ratio:1;background:url(favicon.svg) center/contain no-repeat}
+.visual img{height:auto;max-height:72dvh;margin:0;border-radius:8px}
+.copy{padding:35px 32px 36px;min-width:0}
+.copy time{display:block;padding-right:34px}
+.copy h3{font:clamp(32px,3.2vw,47px)/1.09 var(--type);letter-spacing:-.015em;margin:10px 0;text-transform:uppercase}
+.muted{font-size:14px;color:var(--muted)}
+.facts{margin:20px 0 16px;border-top:1px solid var(--line)}
+.facts>div{padding:10px 0;border-bottom:1px solid var(--line)}
+.facts strong,.copy small{display:block}.facts strong:first-letter{text-transform:uppercase}
+.copy small{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;font-weight:800;color:var(--muted)}
+.actions,.extras{display:flex;gap:8px}
+.actions a,.extras button{flex:1;text-align:center;font-size:14px;margin:0;padding:12px 3px;white-space:nowrap}
+.extras button{font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.copy h4{font-size:19px;letter-spacing:-.5px;margin:20px 0 6px}
+.copy p{line-height:1.55;margin:0 0 10px}
+.tips{background:#e8ecd9;padding:15px 18px;border-radius:10px;margin:22px 0}
+.tips h4,.tips ul{margin:0}.tips ul{padding-left:17px;font-size:15px}.tips li{margin-top:7px}
+.sources{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+.sources a{background:none;font-size:13px;margin:6px 12px 0 0;padding:0;text-decoration:underline}
+@media(max-width:730px){.sheet{grid-template-columns:1fr}.visual{position:static;min-height:0;padding:14px}.visual img{height:26dvh;max-width:85%;margin:auto}.visual:not(:has(img)):before{width:22%}.copy{padding:22px 18px}.actions a{font-size:13px}.copy h3{font-size:32px}.copy time{padding:0}.copy p{font-size:15px}dialog article .save,dialog article:not(:has(img)) .save{margin:9px -50px -52px 9px}dialog>button{margin:9px 9px -52px -52px}}

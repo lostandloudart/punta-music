@@ -826,12 +826,29 @@ window.agenda={
       "url": "https://ondapass.app/evento/cipriani-nye-04-01-whomadewho-3604",
       "date": "2027-01-04T14:00",
       "name": "WhoMadeWho",
-      "venue": "Cipriani",
-      "zone": "Punta del Este",
+      "venue": "Casablanca by Cipriani",
+      "zone": "La Barra",
       "image": "https://get-in.com/_next/image?url=https%3A%2F%2Fstatic.getin.xyz%2Fgallery%2Fdesktop_cover_20261203_152121_41637.png&w=640&q=90",
       "price": "Desde US$ 150",
-      "info": "El trío de Copenhague cruza electrónica, rock independiente y voces melódicas.",
-      "kind": "DJs"
+      "info": "WhoMadeWho nació en Copenhague en 2003. Tomas Høffding, Jeppe Kjellberg y Tomas Barfod combinan la estructura de una banda de indie rock con bajos de house, voces melódicas y sintetizadores.",
+      "kind": "DJs",
+      "destination": "Casablanca Beach Club, Ruta 10, parada 49, La Barra, Uruguay",
+      "end": "2027-01-05T02:00",
+      "provider": "GETIN",
+      "ticket": "https://get-in.com/event/41637",
+      "format": "Hybrid DJ Set",
+      "genre": "Electrónica · Indie dance",
+      "detail": "En Casablanca presentan su formato híbrido. Es una sesión de DJ que incorpora interpretación en vivo sobre la mezcla, distinta del concierto de la banda completa. La fiesta empieza de tarde frente al mar y sigue después de medianoche.",
+      "practical": [
+        "Ingreso para mayores de 18 años con documento de identidad físico.",
+        "Vestimenta smart casual (informal elegante).",
+        "Comida y bebidas se venden por separado.",
+        "Las 14:00 marcan el inicio de la fiesta. El horario de WhoMadeWho no está publicado."
+      ],
+      "press": [
+        "Garita · ubicación y accesos",
+        "https://garita.uy/verano/eventos/whomadewho-casablanca-cipriani"
+      ]
     },
     {
       "name": "Guy Gerber en HUMA (sunset)",
