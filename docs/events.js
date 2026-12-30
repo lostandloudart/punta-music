@@ -1,157 +1,6 @@
 window.agenda={
-  "updated": "2026-12-29T08:51-03:00",
+  "updated": "2026-12-30T14:43-03:00",
   "events": [
-    {
-      "url": "https://puntavibe.com/eventos/deep-house-bible-dhb-sunset-punta-del-este-2026-12-29",
-      "name": "Deep House Bible · DHB Sunset Punta del Este",
-      "venue": "MACA · Fundación Atchugarry",
-      "zone": "Manantiales",
-      "date": "2026-12-29T15:00",
-      "image": "https://kraken.ingresse.com/event/posters/110071/large/1792451361.7006614.jpg",
-      "kind": "DJs",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "El atardecer en el parque del MACA reúne a Carlita, Jimi Jules, Ahmed Spins, Ankhoï, Badaró y Enrico. La fecha integra el ciclo Réveillon Punta. Revisá si el pase incluye una fecha o el ciclo completo.",
-      "ticket": "https://www.ingresse.com/reveillon-punta-del-este-26-27-usd/",
-      "provider": "Ingresse",
-      "genre": "House · Afro house",
-      "practical": [
-        "La venta anuncia pases para el ciclo Réveillon Punta. Comprobá que tu pase incluya el 29 de diciembre."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/29-12-my-tribe-pasan-cosas-a373",
-      "date": "2026-12-29T19:00",
-      "name": "My Tribe · Pasan Cosas",
-      "venue": "Narbona",
-      "zone": "Manantiales",
-      "image": "https://images.venti.live/user-images/1788483147021-lg.jpg",
-      "price": "",
-      "info": "Roy Rosenfeld comparte la fecha con Calu Rivero junto a La Bomba de Tiempo. El cruce entre electrónica y percusión en vivo se completa con Landikhan, Pic Schmitz, Matías Carreño y Reem.",
-      "kind": "DJs",
-      "ticket": "https://venti.live/evento/MY-TRIBE-Pasan-Cosas",
-      "provider": "Venti",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
-      "end": "2026-12-30T03:00",
-      "detail": "Mayores de 21 años. Venti muestra las 19:00 en su calendario y las 18:00 en el anuncio. Confirmá la apertura antes de salir.",
-      "genre": "House progresivo · Percusión",
-      "practical": [
-        "Mayores de 21 años. El anuncio y el calendario de Venti difieren en la apertura (18:00 o 19:00)."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/daltonica-0c4e",
-      "date": "2026-12-29T21:00",
-      "name": "Daltonica",
-      "venue": "Ferona La Juanita",
-      "zone": "José Ignacio",
-      "image": "https://images.venti.live/user-images/1797673526035-lg.jpg",
-      "price": "Desde US$ 20",
-      "info": "Daltonica abre la noche en Ferona, en la zona de La Juanita. Es una fecha de cuatro horas, desde las nueve hasta la una, más temprana que las fiestas que arrancan a medianoche.",
-      "kind": "Fiestas",
-      "ticket": "https://venti.live/evento/daltonica",
-      "provider": "Venti",
-      "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2026-12-30T01:00",
-      "genre": "Fiesta · La Juanita",
-      "practical": [
-        "La entrada se ofrece por Venti. La grilla individual de artistas no figura en la ficha de venta."
-      ]
-    },
-    {
-      "url": "https://redtickets.uy/evento/Pablo-Vares-y-Valeria-Galan-I-Flamenco-y-Handpan/35355/",
-      "date": "2026-12-29T22:00",
-      "name": "Pablo Vares y Valeria Galán I Flamenco y Handpan",
-      "venue": "Pueblo Narakan",
-      "zone": "Punta del Este",
-      "image": "https://files.redtickets.uy/imagenes/50c08592-82a7-4f22-9e8d-b3858c50afe2_Event_35355.jpg",
-      "price": "Desde $ 550",
-      "info": "Pablo Vares y Valeria Galán ponen en diálogo la tradición flamenca y la resonancia metálica del handpan. El formato de Narakan permite seguir el intercambio entre los dos intérpretes de cerca.",
-      "kind": "En vivo",
-      "rate": "Silla o taburete en mesa comartida o barra",
-      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "detail": "La tarifa depende de la ubicación. Revisá si el precio corresponde a una plaza individual o a una mesa completa.",
-      "genre": "Flamenco · Handpan",
-      "practical": [
-        "La entrada más económica corresponde a una ubicación compartida, no a una mesa privada."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/solomun-pde-2026-d5a6",
-      "date": "2026-12-29T22:00",
-      "name": "Solomun",
-      "venue": "Open Park",
-      "zone": "La Barra",
-      "image": "https://storage.googleapis.com/entraste-media/1791833462_18e9eac148f0af0d.webp",
-      "price": "Desde US$ 130",
-      "info": "El DJ y productor criado en Hamburgo es cofundador del sello Diynamic. Sus sesiones recorren el house melódico, los bajos profundos y los pasajes vocales. Esta fecha abre el ciclo de verano de Key en Open Park.",
-      "kind": "DJs",
-      "ticket": "https://app.entraste.com/events/solomun-pde-2026",
-      "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "end": "2026-12-30T06:00",
-      "rate": "Lote 6",
-      "press": [
-        "Electronic Groove",
-        "https://ege.electronicgroove.com/key-producciones-anuncia-su-calendario-para-punta-del-este-2027/"
-      ],
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
-      "genre": "House · Electrónica",
-      "practical": [
-        "El cierre corresponde a la fiesta completa. La entrada general y el campo VIP son sectores distintos."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/custom-by-coco-club-pde-6086",
-      "date": "2026-12-29T23:55",
-      "name": "Custom by Coco Club",
-      "venue": "Centro de Convenciones",
-      "zone": "Punta del Este",
-      "image": "https://files.redtickets.uy/imagenes/e6bf8b1f-34af-48b6-8d01-4bd2695c4769_Event_34409.jpg",
-      "price": "US$ 70 – US$ 150",
-      "info": "Custom es la propuesta de Coco Club para el Centro de Convenciones. Es una de las fiestas de gran formato del 29 de diciembre y arranca a pocos minutos de la medianoche.",
-      "kind": "Fiestas",
-      "destination": "Centro de Convenciones de Punta del Este, Av. Pedragosa Sierra y Aparicio Saravia, Uruguay",
-      "genre": "Fiesta · Club",
-      "practical": [
-        "El acceso es por el Centro de Convenciones, en la zona del parque El Jagüel."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/oak-point-lima-by-infinit-b9ba",
-      "date": "2026-12-29T23:59",
-      "name": "Oak Point & Lima",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "image": "https://img.cobraticket.uy/CjkVI7SqT71yEX1RSSSAd.jpg",
-      "price": "Desde US$ 20",
-      "info": "Oak Point y Lima comparten la fecha de Infinit en Lotus Club. La venta corresponde a una misma noche en La Barra, con inicio al final del día 29.",
-      "kind": "Fiestas",
-      "genre": "Fiesta · Club",
-      "end": "2026-12-30T06:00",
-      "practical": [
-        "Verificá el nombre de la fiesta en el acceso. En la zona se anuncian fechas bajo las marcas OAK y Lotus."
-      ]
-    },
-    {
-      "url": "https://app.entraste.com/events/palito-bombon",
-      "provider": "Entraste",
-      "date": "2026-12-29T23:59",
-      "name": "Palito Bombón",
-      "venue": "La 104",
-      "zone": "Manantiales",
-      "kind": "Fiestas",
-      "price": "Desde US$ 50",
-      "image": "https://storage.googleapis.com/entraste-media/1791986371_14257ee2db523478.webp",
-      "info": "Palito Bombón llega al predio de La 104 con una fiesta de cachengue y pop. La convocatoria es para la noche del martes 29, en el corredor de Manantiales.",
-      "rate": "Preventa 5 +23",
-      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay",
-      "genre": "Cachengue · Pop",
-      "practical": [
-        "Las carteleras difieren sobre la disponibilidad. Consultá el lote activo en Entraste antes de salir."
-      ]
-    },
     {
       "url": "https://ondapass.app/evento/punta-verano-2027-hedkandi-albarino-y-mar-353b",
       "date": "2026-12-30T16:00",
@@ -197,9 +46,9 @@ window.agenda={
       "kind": "En vivo",
       "ticket": "https://venti.live/evento/cuarteto-nelson-cedres-y-yamile-burich",
       "provider": "Venti",
+      "end": "2026-12-31T01:00",
       "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2026-12-31T01:00",
       "genre": "Jazz · Cuarteto"
     },
     {
@@ -216,27 +65,6 @@ window.agenda={
       "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
       "rate": "Precio de referencia de Uruguay en Vacaciones",
       "genre": "Rock de raíces · Tributo"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/yacht-party-bye-bye-2026-2026-12-30",
-      "name": "YACHT PARTY | BYE BYE 2026",
-      "venue": "Puerto de Punta del Este",
-      "zone": "Punta del Este",
-      "date": "2026-12-30T23:30",
-      "image": "https://www.passline.com/imagenes/eventos/-845517-rec.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "Despedida del año a bordo, con DJs y vista a los fuegos artificiales desde el agua. La organización también anuncia mesas VIP.",
-      "end": "2026-12-31T06:00",
-      "ticket": "https://www.passline.com/eventos/yacht-party-bye-bye-2026",
-      "provider": "Passline",
-      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
-      "genre": "DJs · Fiesta a bordo",
-      "practical": [
-        "La salida es la noche del 30 de diciembre, no la del 31. Las mesas VIP se consultan aparte."
-      ]
     },
     {
       "url": "https://ondapass.app/evento/imanol-theic-30-12-383a",
@@ -294,6 +122,21 @@ window.agenda={
       ]
     },
     {
+      "url": "https://ondapass.app/evento/punta-verano-2027-reveillon-unique-3b1a",
+      "date": "2026-12-31T23:00",
+      "name": "PUNTA VERANO 2027 | REVEILLON UNIQUE",
+      "venue": "Serena Hotel, Mansa Beach",
+      "zone": "Punta del Este",
+      "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/30351_banner6.png",
+      "price": "Desde $ 18.300",
+      "info": "Réveillon Unique es la celebración de medianoche de Punta Verano frente a la Mansa. El encuentro comienza en Serena Hotel una hora antes del cambio de año.",
+      "kind": "Fiestas",
+      "genre": "Fiesta · Réveillon",
+      "practical": [
+        "Revisá las condiciones de consumo del pase elegido. Las otras fechas de Punta Verano tienen servicios diferentes."
+      ]
+    },
+    {
       "url": "https://ondapass.app/evento/cipriani-nye-31-12-black-coffee-ec04",
       "date": "2026-12-31T23:00",
       "name": "Black Coffee",
@@ -307,21 +150,6 @@ window.agenda={
       "end": "2027-01-01T06:00",
       "practical": [
         "Verificá el acceso asignado en tu entrada. La programación de Cipriani utiliza más de un espacio."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/punta-verano-2027-reveillon-unique-3b1a",
-      "date": "2026-12-31T23:00",
-      "name": "PUNTA VERANO 2027 | REVEILLON UNIQUE",
-      "venue": "Serena Hotel, Mansa Beach",
-      "zone": "Punta del Este",
-      "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/30351_banner6.png",
-      "price": "Desde $ 18.300",
-      "info": "Réveillon Unique es la celebración de medianoche de Punta Verano frente a la Mansa. El encuentro comienza en Serena Hotel una hora antes del cambio de año.",
-      "kind": "Fiestas",
-      "genre": "Fiesta · Réveillon",
-      "practical": [
-        "Revisá las condiciones de consumo del pase elegido. Las otras fechas de Punta Verano tienen servicios diferentes."
       ]
     },
     {
@@ -359,48 +187,6 @@ window.agenda={
       ]
     },
     {
-      "url": "https://puntavibe.com/eventos/spoy-nye-en-oak-2026-12-31",
-      "name": "SPOY NYE en OAK",
-      "venue": "OAK",
-      "zone": "La Barra",
-      "date": "2026-12-31T23:55",
-      "image": "https://cdn.flashpass.com.ar/events/portadas/Ta4xYJceU0K6.webp",
-      "kind": "Fiestas",
-      "price": "US$ 60",
-      "source": "Punta Vibe",
-      "info": "La celebración de Año Nuevo de OAK comienza poco antes de medianoche en La Barra. En Flashpass se pueden consultar los sectores de la fiesta.",
-      "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-01T07:00",
-      "genre": "Fiesta · Año Nuevo",
-      "ticket": "https://events.flashpass.com.ar/eventos/ano-nuevo-oak-5899",
-      "provider": "Flashpass"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/primero-sol-huma-2026-12-31",
-      "name": "Primero Sol @ HUMA",
-      "venue": "HUMA · The Grand Hotel",
-      "zone": "Punta del Este",
-      "date": "2026-12-31T23:55",
-      "image": "https://www.passline.com/imagenes/eventos/-833179-rec.jpg",
-      "kind": "DJs",
-      "price": "$ 10400",
-      "source": "Punta Vibe",
-      "info": "Peces Raros lleva su formato de electrónica en vivo al piso 9 de The Grand Hotel. El dúo argentino combina sintetizadores y canciones de raíz rockera. La fiesta anuncia barra libre de 23:59 a 06:00.",
-      "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-01T06:00",
-      "ticket": "https://www.passline.com/eventos/primero-sol-huma",
-      "provider": "Passline",
-      "press": [
-        "Jodify",
-        "https://jodify.com.ar/event/3ff4f293-5626-4c22-880d-dffc27816f2d"
-      ],
-      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
-      "genre": "Electrónica en vivo · Indie",
-      "practical": [
-        "El acceso es por The Grand Hotel, piso 9. La barra libre anunciada va de 23:59 a 06:00."
-      ]
-    },
-    {
       "url": "https://ondapass.app/evento/hot-since-82-nye-la-finca-fragment-1ef6",
       "date": "2026-12-31T23:59",
       "name": "Hot Since 82",
@@ -412,32 +198,13 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://venti.live/evento/hot-since-82-NYE-la-finca-&-fragment",
       "provider": "Venti",
+      "end": "2027-01-01T06:00",
       "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
       "destination": "Medellín Polo Club, Ruta 10 km 176, Maldonado, Uruguay",
-      "end": "2027-01-01T06:00",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Deep house · Tech house",
       "practical": [
         "Programá la vuelta desde la ruta 10. El predio está en el km 176, fuera de la península."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/fantasy-nye-2027-5bb2",
-      "date": "2026-12-31T23:59",
-      "name": "FANTASY NYE - 2027",
-      "venue": "Open Park",
-      "zone": "La Barra",
-      "image": "https://storage.googleapis.com/entraste-media/1790265566_f6e68dd2868597e5.webp",
-      "price": "Desde US$ 140",
-      "info": "Fantasy recibe el año con una fiesta de cachengue en Open Park, junto al puente de La Barra. La propuesta está orientada a la pista y al repertorio popular de fiesta.",
-      "kind": "Fiestas",
-      "ticket": "https://app.entraste.com/events/fantasy-nye-2027",
-      "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "rate": "Lote general 7",
-      "genre": "Cachengue · Año Nuevo",
-      "practical": [
-        "La entrada es para Fantasy en Open Park. Confirmá el predio, ya que hay otros eventos con nombres similares."
       ]
     },
     {
@@ -452,48 +219,12 @@ window.agenda={
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/el-templo-nye-2027",
       "provider": "Entraste",
-      "destination": "Ruta 10 km 169, Maldonado, Uruguay",
       "rate": "PREVENTA 10 +30",
+      "destination": "Ruta 10 km 169, Maldonado, Uruguay",
       "genre": "Fiesta · Año Nuevo",
       "practical": [
         "La referencia de acceso es el km 169 de la ruta 10. Revisá la categoría de tu pase antes de comprar."
       ]
-    },
-    {
-      "url": "https://ondapass.app/evento/montoya-nye-7d3a",
-      "date": "2026-12-31T23:59",
-      "name": "MONTOYA NYE",
-      "venue": "Montoya",
-      "zone": "La Barra",
-      "image": "https://images.venti.live/user-images/1791748721281-lg.jpg",
-      "price": "Desde US$ 180",
-      "info": "La Chacra Productions, Puzzle, Envuelto Group, OP y Be Blackout organizan la celebración frente al mar en Montoya Beach. La propuesta incluye barra libre y tiene tres sectores.",
-      "kind": "Fiestas",
-      "ticket": "https://venti.live/evento/montoya-nye-2027",
-      "provider": "Venti",
-      "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
-      "destination": "Playa Montoya, La Barra, Maldonado, Uruguay",
-      "end": "2027-01-01T06:00",
-      "genre": "Fiesta de playa · Año Nuevo",
-      "practical": [
-        "General +21, VIP +24 y backstage +27. Elegí el sector según el requisito de ingreso."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/ano-nuevo-en-ferona-5ad2",
-      "date": "2026-12-31T23:59",
-      "name": "Año Nuevo en Ferona",
-      "venue": "Ferona La Juanita",
-      "zone": "José Ignacio",
-      "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
-      "price": "",
-      "info": "Ferona celebra el cambio de año en La Juanita. La fecha de medianoche forma parte de la programación de verano del espacio, que también recibe bandas y ciclos de DJs durante enero.",
-      "kind": "Fiestas",
-      "ticket": "https://venti.live/evento/a-o-nuevo-en-ferona",
-      "provider": "Venti",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "end": "2027-01-01T05:00",
-      "genre": "Fiesta · Año Nuevo"
     },
     {
       "url": "https://ondapass.app/evento/nye-en-soho-9ed0",
@@ -509,6 +240,61 @@ window.agenda={
       "provider": "Entraste",
       "rate": "segunda tanda",
       "genre": "Fiesta · Año Nuevo"
+    },
+    {
+      "url": "https://ondapass.app/evento/ano-nuevo-en-ferona-5ad2",
+      "date": "2026-12-31T23:59",
+      "name": "Año Nuevo en Ferona",
+      "venue": "Ferona La Juanita",
+      "zone": "José Ignacio",
+      "image": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
+      "price": "",
+      "info": "Ferona celebra el cambio de año en La Juanita. La fecha de medianoche forma parte de la programación de verano del espacio, que también recibe bandas y ciclos de DJs durante enero.",
+      "kind": "Fiestas",
+      "ticket": "https://venti.live/evento/a-o-nuevo-en-ferona",
+      "provider": "Venti",
+      "end": "2027-01-01T05:00",
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
+      "genre": "Fiesta · Año Nuevo"
+    },
+    {
+      "url": "https://ondapass.app/evento/montoya-nye-7d3a",
+      "date": "2026-12-31T23:59",
+      "name": "MONTOYA NYE",
+      "venue": "Montoya",
+      "zone": "La Barra",
+      "image": "https://images.venti.live/user-images/1791748721281-lg.jpg",
+      "price": "Desde US$ 180",
+      "info": "La Chacra Productions, Puzzle, Envuelto Group, OP y Be Blackout organizan la celebración frente al mar en Montoya Beach. La propuesta incluye barra libre y tiene tres sectores.",
+      "kind": "Fiestas",
+      "ticket": "https://venti.live/evento/montoya-nye-2027",
+      "provider": "Venti",
+      "end": "2027-01-01T06:00",
+      "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
+      "destination": "Playa Montoya, La Barra, Maldonado, Uruguay",
+      "genre": "Fiesta de playa · Año Nuevo",
+      "practical": [
+        "General +21, VIP +24 y backstage +27. Elegí el sector según el requisito de ingreso."
+      ]
+    },
+    {
+      "url": "https://ondapass.app/evento/fantasy-nye-2027-5bb2",
+      "date": "2026-12-31T23:59",
+      "name": "FANTASY NYE - 2027",
+      "venue": "Open Park",
+      "zone": "La Barra",
+      "image": "https://storage.googleapis.com/entraste-media/1790265566_f6e68dd2868597e5.webp",
+      "price": "Desde US$ 140",
+      "info": "Fantasy recibe el año con una fiesta de cachengue en Open Park, junto al puente de La Barra. La propuesta está orientada a la pista y al repertorio popular de fiesta.",
+      "kind": "Fiestas",
+      "ticket": "https://app.entraste.com/events/fantasy-nye-2027",
+      "provider": "Entraste",
+      "rate": "Lote general 7",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
+      "genre": "Cachengue · Año Nuevo",
+      "practical": [
+        "La entrada es para Fantasy en Open Park. Confirmá el predio, ya que hay otros eventos con nombres similares."
+      ]
     },
     {
       "url": "https://app.entraste.com/events/sensation-new-years-eve",
@@ -561,28 +347,6 @@ window.agenda={
       ]
     },
     {
-      "url": "https://puntavibe.com/eventos/after-hour-power-boat-edition-ano-nuevo-en-el-mar-2027-01-01",
-      "name": "AFTER HOUR POWER BOAT EDITION - AÑO NUEVO EN EL MAR",
-      "venue": "Puerto de Punta del Este",
-      "zone": "Punta del Este",
-      "date": "2027-01-01T06:00",
-      "image": "https://www.passline.com/imagenes/eventos/-846003-rec.jpg",
-      "kind": "Fiestas",
-      "price": "$ 2440",
-      "source": "Punta Vibe",
-      "info": "Carlos Díaz, Matteo Americola, Böer, Lela y Magia comparten la cabina del Oceanía. La fiesta empieza al amanecer y sigue a bordo hasta el mediodía.",
-      "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-01T13:00",
-      "ticket": "https://www.passline.com/eventos/after-hour-power-boat-edition-ano-nuevo-en-el-mar",
-      "provider": "Passline",
-      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, amarra 42, entrada por Ártico, Uruguay",
-      "genre": "Electrónica · After a bordo",
-      "practical": [
-        "De 06:00 a 13:00. Amarra 42, entrada por Ártico. La salida puede reprogramarse por lluvia."
-      ]
-    },
-    {
       "url": "https://ondapass.app/evento/first-sunset-2027-e581",
       "date": "2027-01-01T16:00",
       "name": "First Sunset 2027",
@@ -612,63 +376,6 @@ window.agenda={
       "kind": "Fiestas",
       "genre": "Fiesta · Club",
       "end": "2027-01-02T05:00"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/close-x-festa-plus15-en-open-park-2027-01-01",
-      "name": "Close x Festa — Plus15 en Open Park",
-      "venue": "Open Park",
-      "zone": "Punta del Este",
-      "date": "2027-01-01T23:59",
-      "image": "",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "Close y Festa llevan su edición Plus15 a Open Park. La fecha corresponde a la noche del viernes 1 de enero, en el predio junto al puente de La Barra.",
-      "ticket": "https://redtickets.uy/evento/CLOSE-x-FESTA--Open-Park/35476/",
-      "provider": "Redtickets",
-      "genre": "Fiesta · Plus15",
-      "practical": [
-        "Antes de comprar en RedTickets, revisá la edad de ingreso y la autorización requerida para menores."
-      ]
-    },
-    {
-      "url": "https://puntavibe.com/eventos/club-house-pde-2027-01-01",
-      "name": "CLUB HOUSE PDE",
-      "venue": "Montoya, PDE",
-      "zone": "La Barra",
-      "date": "2027-01-01T23:59",
-      "image": "https://img.cobraticket.uy/nO9zSRSgGnN9qg18jNHnR.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "Fiesta de Año Nuevo en formato de encuentro en una casa de Montoya. Confirmá el punto de ingreso con la organización antes de ir.",
-      "end": "2027-01-02T05:00",
-      "genre": "Fiesta · Montoya",
-      "ticket": "https://cobraticket.uy/e/club-house-pde-458596",
-      "provider": "CobraTicket",
-      "practical": [
-        "El mapa indica la zona de Montoya, no una dirección de acceso confirmada."
-      ]
-    },
-    {
-      "url": "https://puntavibe.com/eventos/fronteo-yacht-party-open-summer-2027-01-02",
-      "name": "FRONTEO YACHT PARTY OPEN SUMMER",
-      "venue": "Isla Gorriti",
-      "zone": "Punta del Este",
-      "date": "2027-01-02T16:00",
-      "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/31026_banner6.png",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "Fronteo abre su temporada con una salida de tarde vinculada a Isla Gorriti. La entrada se vende por Mi Entrada y corresponde a una experiencia sobre el agua.",
-      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
-      "genre": "Fiesta a bordo",
-      "ticket": "https://www.mientrada.com.uy/evento/fronteo-yacht-party-open-summer-31026",
-      "provider": "Mi Entrada",
-      "practical": [
-        "Isla Gorriti es la referencia de la actividad. Consultá el punto de embarque y la hora límite antes de ir."
-      ]
     },
     {
       "url": "https://ondapass.app/evento/sabado-2-01-michael-bibi-18-10b6",
@@ -730,8 +437,8 @@ window.agenda={
       "kind": "En vivo",
       "ticket": "https://venti.live/evento/zorrito-von-y-los-gustocks",
       "provider": "Venti",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
       "end": "2027-01-03T01:00",
+      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
       "genre": "Rock · Funk"
     },
     {
@@ -763,9 +470,9 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/music-on-pde-2027",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-03T06:00",
       "rate": "Lote 4 - Acceso hasta las 00:00 hs ",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "press": [
         "Resident Advisor",
         "https://es.ra.co/events/2489895"
@@ -819,8 +526,8 @@ window.agenda={
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/volve-mi-negra-pde-0201",
       "provider": "Entraste",
-      "destination": "Ruta 10 km 169, Maldonado, Uruguay",
       "rate": "PREVENTA 4 H+25 M+23",
+      "destination": "Ruta 10 km 169, Maldonado, Uruguay",
       "genre": "Cachengue"
     },
     {
@@ -853,45 +560,6 @@ window.agenda={
       "genre": "Reguetón · Pop"
     },
     {
-      "url": "https://puntavibe.com/eventos/picheo-808-2027-01-02",
-      "name": "PICHEO 808",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "date": "2027-01-02T23:59",
-      "image": "https://img.cobraticket.uy/_GkzSzQjahN1nbn1PUyXL.jpg",
-      "kind": "Fiestas",
-      "price": "US$ 20",
-      "source": "Punta Vibe",
-      "info": "Picheo tiene dos noches anunciadas en La Barra, el 2 y el 8 de enero. Verificá la fecha en Cobraticket antes de elegir tu entrada.",
-      "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-03T06:00",
-      "genre": "Fiesta · Club",
-      "ticket": "https://cobraticket.uy/e/picheo-808-994585",
-      "provider": "CobraTicket"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este-2027-01-03",
-      "name": "AFTER HOUR POWER BOAT EDITION - IBIZA EN PUNTA DEL ESTE",
-      "venue": "Puerto de Punta del Este",
-      "zone": "Punta del Este",
-      "date": "2027-01-03T06:00",
-      "image": "https://www.passline.com/imagenes/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este-585281-rec.jpg",
-      "kind": "Fiestas",
-      "price": "$ 2440",
-      "source": "Punta Vibe",
-      "info": "La edición Ibiza en Punta del Este lleva a Carlos Díaz, Matteo Americola, Böer, Lela y Magia al Oceanía. Es una salida de mañana, con DJs a bordo y regreso a primera hora de la tarde.",
-      "rate": "Precio de referencia de Punta Vibe",
-      "end": "2027-01-03T13:00",
-      "ticket": "https://www.passline.com/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este",
-      "provider": "Passline",
-      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
-      "destination": "Puerto de Punta del Este, amarra 42, entrada por Ártico, Uruguay",
-      "genre": "Electrónica · After a bordo",
-      "practical": [
-        "De 06:00 a 13:00. Amarra 42, entrada por Ártico. Sujeto a reprogramación si llueve."
-      ]
-    },
-    {
       "url": "https://ondapass.app/evento/yacht-party-20c6",
       "date": "2027-01-03T16:00",
       "name": "Yacht Party",
@@ -917,8 +585,8 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://venti.live/evento/arcana-experience-3-de-enero-en-punta-del-este",
       "provider": "Venti",
-      "destination": "Museo de Arte Contemporáneo Atchugarry, Ruta 104 km 4,5, Manantiales, Uruguay",
       "end": "2027-01-03T23:59",
+      "destination": "Museo de Arte Contemporáneo Atchugarry, Ruta 104 km 4,5, Manantiales, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Electrónica · Festival",
       "practical": [
@@ -937,8 +605,8 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://venti.live/evento/artbat-mind-against-mariano-mellino-plastik-funk-descoqueo",
       "provider": "Venti",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "end": "2027-01-04T01:00",
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Techno melódico"
     },
@@ -985,8 +653,8 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://venti.live/evento/PM-Pres-LISTEN-TO-FLOW-FRANKY-RIZARDO",
       "provider": "Venti",
-      "destination": "Medellín Polo Club, Ruta 10 km 176, Maldonado, Uruguay",
       "end": "2027-01-04T06:00",
+      "destination": "Medellín Polo Club, Ruta 10 km 176, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "House · Tech house",
       "practical": [
@@ -1005,8 +673,8 @@ window.agenda={
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/arde-by-jw-2027",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "rate": "Lote 9",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "genre": "Fiesta · Open Park"
     },
     {
@@ -1054,6 +722,20 @@ window.agenda={
       "provider": "Passline"
     },
     {
+      "url": "https://app.entraste.com/events/corona-sunset",
+      "provider": "Entraste",
+      "date": "2027-01-04T18:00",
+      "name": "Corona Sunset 04/01",
+      "venue": "La 104",
+      "zone": "Manantiales",
+      "kind": "Fiestas",
+      "price": "Desde US$ 60",
+      "image": "https://storage.googleapis.com/entraste-media/1798559310_fea582188b834b3c.webp",
+      "info": "Consultá la programación y las condiciones de ingreso en Entraste.",
+      "rate": "Preventa 3",
+      "destination": "Ruta 104 km 3,5, Manantiales, Uruguay"
+    },
+    {
       "url": "https://venti.live/evento/colectivo-obligado",
       "provider": "Venti",
       "date": "2027-01-04T21:00",
@@ -1080,9 +762,9 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/miss-monique-pde-2027",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-05T06:00",
       "rate": "Lote 4 - Acceso hasta las 00:00 hs",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Progressive house"
     },
@@ -1142,9 +824,9 @@ window.agenda={
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/blavicio-5-de-enero",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-06T06:00",
       "rate": "GENERAL #9",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "genre": "Fiesta · Club"
     },
     {
@@ -1192,8 +874,8 @@ window.agenda={
       "instagram": "https://www.instagram.com/cafemisterio/",
       "ticket": "https://app.entraste.com/events/cafe-misterio-2027",
       "provider": "Entraste",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "rate": "Lote 2 ",
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "genre": "DJs · Fiesta de verano"
     },
     {
@@ -1243,20 +925,6 @@ window.agenda={
       "genre": "Pop · Reguetón · Fiesta"
     },
     {
-      "url": "https://redtickets.uy/evento/EL-CLUB-DE-LA-CUMBIA--Open-Park/35314/",
-      "date": "2027-01-07T22:00",
-      "name": "El Club de la Cumbia",
-      "venue": "Open Park",
-      "zone": "La Barra",
-      "image": "https://files.redtickets.uy/imagenes/f7f07897-21cc-4369-b7a4-dee375e9d217_Event_35314.jpg",
-      "price": "Desde $ 2.290",
-      "info": "El ciclo de Montevideo se traslada a la costa para una edición al aire libre. El público puede elegir entre campo y mesas VIP según la disponibilidad de la fecha.",
-      "kind": "En vivo",
-      "rate": "Campo Tanda 4",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
-      "genre": "Cumbia · Baile"
-    },
-    {
       "url": "https://ondapass.app/evento/8-01-my-tribe-closing-you-are-my-tribe-42ed",
       "date": "2027-01-08T19:00",
       "name": "My Tribe · Simon Vuarambon",
@@ -1268,8 +936,8 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://venti.live/evento/MY-TRIBE-Closing-you-are-my-tribe-closing",
       "provider": "Venti",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "end": "2027-01-09T03:00",
+      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Progressive house"
     },
@@ -1286,8 +954,8 @@ window.agenda={
       "instagram": "https://www.instagram.com/collage_universe_/",
       "ticket": "https://venti.live/evento/s08-01-2027-collage-meets-resolute",
       "provider": "Venti",
-      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay",
       "end": "2027-01-09T07:00",
+      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay",
       "press": [
         "Resident Advisor",
         "https://ra.co/events/2601417"
@@ -1357,37 +1025,6 @@ window.agenda={
       ]
     },
     {
-      "url": "https://puntavibe.com/eventos/festival-branca-2027-01-08",
-      "name": "Festival Fernet Branca",
-      "venue": "Open Park",
-      "zone": "Punta del Este",
-      "date": "2027-01-08T23:59",
-      "image": "https://app.entraste.com/events/festival-0801/opengraph-image?f30f232fc873918e",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "La edición de verano del Festival Fernet Branca se realiza en Open Park, junto al puente de La Barra. Entraste gestiona las entradas y los sectores.",
-      "ticket": "https://app.entraste.com/events/festival-0801",
-      "provider": "Entraste",
-      "genre": "Festival · Fiesta"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/picheo-808-2027-01-08",
-      "name": "PICHEO 808",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "date": "2027-01-08T23:59",
-      "image": "https://img.cobraticket.uy/qRkIsBFmwytp0-zX-gJ9K.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "Picheo tiene dos noches anunciadas en La Barra, el 2 y el 8 de enero. Verificá la fecha en Cobraticket antes de elegir tu entrada.",
-      "end": "2027-01-09T02:00",
-      "genre": "Fiesta · Club",
-      "ticket": "https://cobraticket.uy/e/picheo-808-371046",
-      "provider": "CobraTicket"
-    },
-    {
       "name": "Candlelight: Las Cuatro Estaciones de Vivaldi",
       "venue": "Jean Clevers Parque Hotel (Ballroom)",
       "zone": "Punta del Este",
@@ -1453,6 +1090,20 @@ window.agenda={
       "provider": "Fever"
     },
     {
+      "url": "https://uruguayenvacaciones.com/cartelera/evento/1185-arquero-y-el-leon-verde",
+      "name": "Arquero y El León verde",
+      "venue": "El Viejo Almacén",
+      "zone": "Punta del Este",
+      "date": "2027-01-09T21:30",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/arquero-y-el-leon-verde.jpg",
+      "kind": "En vivo",
+      "price": "",
+      "source": "Uruguay en Vacaciones",
+      "info": "",
+      "ticket": "https://redtickets.uy/evento/Arquero-y-El-Leon-verde/35805/",
+      "provider": "Redtickets"
+    },
+    {
       "url": "https://redtickets.uy/evento/La-Triple-Nelson-l-Punta-del-Este-l-9-de-Enero/35318/",
       "date": "2027-01-09T22:00",
       "name": "La Triple Nelson",
@@ -1479,9 +1130,9 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-presenta-chris-stassy",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-10T06:00",
       "rate": "Lote 3 - Acceso hasta las 00:00hs",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "House · DJ set"
     },
@@ -1602,22 +1253,6 @@ window.agenda={
       "genre": "Funk"
     },
     {
-      "url": "https://puntavibe.com/eventos/club-jueves-2027-01-14",
-      "name": "CLUB JUEVES",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "date": "2027-01-14T23:59",
-      "image": "https://img.cobraticket.uy/RBR_5z6DuwpEmxQG3VHKS.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
-      "end": "2027-01-15T06:00",
-      "genre": "Fiesta semanal",
-      "ticket": "https://cobraticket.uy/e/club-jueves-266458",
-      "provider": "CobraTicket"
-    },
-    {
       "url": "https://venti.live/evento/mr-koolt-y-melina-serser",
       "provider": "Venti",
       "date": "2027-01-15T19:00",
@@ -1734,31 +1369,15 @@ window.agenda={
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1793639212_fb4409a515b517a5.webp",
-      "price": "Desde US$ 40",
+      "price": "Desde US$ 35",
       "info": "El ciclo de fiestas de Open Park tiene fechas el 5, el 16 y el 23 de enero. Cada noche se vende por separado y los lotes de entradas pueden cambiar de precio.",
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/blavicio-3rd-chapter-at-open-park",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-17T06:00",
-      "rate": "GENERAL #4 ",
+      "rate": "GENERAL #1",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "genre": "Fiesta · Club"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/club-jueves-2027-01-21",
-      "name": "CLUB JUEVES",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "date": "2027-01-21T23:59",
-      "image": "https://img.cobraticket.uy/7SutUZDUcvUD-kVsywz-E.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
-      "end": "2027-01-22T06:00",
-      "genre": "Fiesta semanal",
-      "ticket": "https://cobraticket.uy/e/club-jueves-201616",
-      "provider": "CobraTicket"
     },
     {
       "url": "https://venti.live/evento/palta-and-the-moods",
@@ -1844,53 +1463,6 @@ window.agenda={
       "provider": "Fever"
     },
     {
-      "url": "https://puntavibe.com/eventos/playme-summer-2027-12-anos-2027-01-23",
-      "name": "PlayMe Summer 2027 — 12 años",
-      "venue": "Roll & Rock Beach House",
-      "zone": "Punta del Este",
-      "date": "2027-01-23T20:00",
-      "image": "",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "PlayMe celebra sus doce años en Roll & Rock Beach House. La fiesta comienza a las ocho de la noche frente a Playa Brava, antes de la franja habitual de medianoche.",
-      "ticket": "https://redtickets.uy/evento/PlayMe-Summer-2027/35545/",
-      "provider": "Redtickets",
-      "genre": "Fiesta de playa · Aniversario"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/latm-2027-01-23",
-      "name": "LATM",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "date": "2027-01-23T22:00",
-      "image": "https://img.cobraticket.uy/27Se5QLi5anexxCKeQ6CW.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "La convocatoria de La TM comienza a las diez en La Barra. La organización también anuncia una edición +35 más tarde esa noche. Revisá cuál de las dos aparece en tu pase.",
-      "end": "2027-01-24T05:00",
-      "genre": "Fiesta · Club"
-    },
-    {
-      "url": "https://puntavibe.com/eventos/latm-35-2027-01-23",
-      "name": "LATM +35",
-      "venue": "OAK",
-      "zone": "La Barra",
-      "date": "2027-01-23T23:00",
-      "image": "https://img.cobraticket.uy/dPYGF0Z89Dhu409YC_mZw.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "La edición para mayores de 35 años se realiza en OAK a las 23:00. La otra fecha de La TM de esa misma noche figura con un horario diferente.",
-      "genre": "Fiesta · Mayores de 35",
-      "ticket": "https://cobraticket.uy/e/latm-35-885311",
-      "provider": "CobraTicket",
-      "practical": [
-        "El anuncio identifica esta fecha como +35."
-      ]
-    },
-    {
       "url": "https://ondapass.app/evento/blavicio-4st-chapter-at-open-park-b960",
       "date": "2027-01-23T23:59",
       "name": "BLAVICIO 4ST CHAPTER - AT OPEN PARK",
@@ -1902,8 +1474,8 @@ window.agenda={
       "kind": "Fiestas",
       "ticket": "https://app.entraste.com/events/blavicio-4st-chapter-at-open-park",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "rate": "GENERAL TANDA 4",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "genre": "Fiesta · Club"
     },
     {
@@ -1934,7 +1506,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/DKSnWSdLNW8g/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-homenaje-a-charly-garcia-DKSnWSdLNW8g",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Rock argentino · Homenaje",
@@ -1985,22 +1556,6 @@ window.agenda={
       "genre": "Soul · Rock · Septeto"
     },
     {
-      "url": "https://puntavibe.com/eventos/club-jueves-2027-01-28",
-      "name": "CLUB JUEVES",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "date": "2027-01-28T23:59",
-      "image": "https://img.cobraticket.uy/VJ4mO3qwqif9UzboT2gal.jpg",
-      "kind": "Fiestas",
-      "price": "",
-      "source": "Punta Vibe",
-      "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
-      "end": "2027-01-29T06:00",
-      "genre": "Fiesta semanal",
-      "ticket": "https://cobraticket.uy/e/club-jueves-767510",
-      "provider": "CobraTicket"
-    },
-    {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/287-flamenco-handpan",
       "name": "Flamenco & Handpan",
       "venue": "Pueblo Narakan",
@@ -2026,9 +1581,9 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-mood-wmassano-more",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-01-31T06:00",
       "rate": "Lote 3 - Acceso hasta las 00:00 hs ",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Techno melódico"
     },
@@ -2090,7 +1645,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/lAeov620WC3E/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-lAeov620WC3E",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Pop instrumental · Homenaje",
@@ -2102,13 +1656,12 @@ window.agenda={
       "venue": "Jean Clevers Parque Hotel (Ballroom)",
       "zone": "Punta del Este",
       "date": "2027-02-06T19:30",
-      "price": "$ 1650",
+      "price": "$ 1700",
       "kind": "En vivo",
       "info": "Los arreglos instrumentales reúnen el rock de Queen y el pop de ABBA en un mismo programa. Las cuerdas recrean tanto las armonías vocales como los motivos de piano y guitarra.",
       "image": "https://plandeleste.com/x/l3Qj2kL4O1bK/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-queen-vs-abba-l3Qj2kL4O1bK",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Pop y rock · Homenaje",
@@ -2121,7 +1674,7 @@ window.agenda={
       "name": "Plácido Domingo",
       "venue": "MACA · Fundación Atchugarry",
       "zone": "Manantiales",
-      "image": "https://files.redtickets.uy/imagenes/2f7d1d58-b05f-400f-9bfd-4b35d36effb8_Event_35644.jpg",
+      "image": "https://files.redtickets.uy/imagenes/22500b3d-780e-49cb-a55e-85b78e7cdcd8_Event_35644.jpg",
       "price": "Desde $ 5.090",
       "info": "El cantante español visita el MACA para un concierto de repertorio lírico. La cita es en el complejo cultural de la ruta 104, a unos kilómetros de la costa de Manantiales.",
       "kind": "En vivo",
@@ -2141,9 +1694,9 @@ window.agenda={
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-presenta-the-martinez-brothers-seth-troxler",
       "provider": "Entraste",
-      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "end": "2027-02-07T06:00",
       "rate": "Lote 3 - Acceso hasta las 00:00hs",
+      "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "House · Techno"
     },
@@ -2223,7 +1776,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/ll79wZKet3QZ/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-las-cuatro-estaciones-de-vivaldi-ll79wZKet3QZ",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación.",
       "genre": "Clásica · Vivaldi",
@@ -2241,7 +1793,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/ZzrO40nOAnxo/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-de-musica-ligera-ZzrO40nOAnxo",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El repertorio se interpreta en vivo en el salón del hotel. Revisá el sector de la entrada para elegir la ubicación.",
       "genre": "Rock en español · Cuarteto",
@@ -2259,7 +1810,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/YISM4jYfFo7d/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-ed-sheeran-y-coldplay-YISM4jYfFo7d",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Pop instrumental · Homenaje",
@@ -2277,7 +1827,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/SOMmSSzQmLHG/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-adele-SOMmSSzQmLHG",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Pop · Homenaje",
@@ -2324,7 +1873,6 @@ window.agenda={
       "image": "https://plandeleste.com/x/hTSBZCpWGsdS/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-joan-manuel-serrat-hTSBZCpWGsdS",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Canción de autor · Homenaje",
@@ -2342,12 +1890,25 @@ window.agenda={
       "image": "https://plandeleste.com/x/zOKbWutgkDTA/opengraph-image",
       "url": "https://plandeleste.com/evento/candlelight-tributo-a-taylor-swift-zOKbWutgkDTA",
       "instagram": "https://www.instagram.com/candlelight.concerts/",
-      "stale": "2026-12-29",
       "destination": "Parque Hotel Jean Clevers, Punta del Este, Uruguay",
       "detail": "El programa es un homenaje instrumental. Los artistas nombrados en el repertorio no se presentan en persona.",
       "genre": "Pop · Homenaje",
       "ticket": "https://feverup.com/m/838627",
       "provider": "Fever"
+    },
+    {
+      "url": "https://uruguayenvacaciones.com/cartelera/evento/1258-benja-torres-como-en-casa-punta-del-este",
+      "name": "Benja Torres: COMO EN CASA | Punta del Este",
+      "venue": "Cine Teatro Cantegril",
+      "zone": "Punta del Este",
+      "date": "2027-04-17T21:00",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/benja-torres-como-en-casa-punta-del-este.jpg",
+      "kind": "En vivo",
+      "price": "",
+      "source": "Uruguay en Vacaciones",
+      "info": "",
+      "ticket": "https://redtickets.uy/evento/Benja-Torres-COMO-EN-CASA--Punta-del-Este/34697/",
+      "provider": "Redtickets"
     }
   ]
 }
