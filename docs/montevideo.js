@@ -1,56 +1,6 @@
 window.montevideo={
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
-    {
-      "name": "OJNS - Gala de Año Nuevo",
-      "date": "2026-12-30T20:00",
-      "venue": "Auditorio Adela Reta",
-      "zone": "Montevideo",
-      "destination": "Auditorio Adela Reta, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/banner-ojns-gala.jpg",
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/796-ojns-gala-de-ano-nuevo",
-      "source": "Uruguay en Vacaciones",
-      "price": "Desde $ 170",
-      "kind": "En vivo",
-      "info": "La Orquesta Juvenil Nacional del Sodre despide el año con Identidad. El programa propone escuchar la música uruguaya desde el sonido de una orquesta sinfónica en la sala Eduardo Fabini.",
-      "rate": "Referencia publicada por Uruguay en Vacaciones",
-      "ticket": "https://tickantel.com.uy/ng/espectaculo/40020169/ojns-gala-de-ano-nuevo",
-      "provider": "Tickantel",
-      "genre": "Sinfónica"
-    },
-    {
-      "name": "FIN DE AÑO RIKOTERO (WALTER SIDOTTI - BARBAZUL - PLAGIO)",
-      "date": "2026-12-30T21:00",
-      "venue": "Live Era",
-      "zone": "Montevideo",
-      "destination": "Live Era, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/be9de011-4b64-4b8c-84c9-6750a5c7b58d-event-0.jpg",
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/503-fin-de-ano-rikotero-walter-sidotti-barbazul-plagio",
-      "source": "Uruguay en Vacaciones",
-      "price": "Desde $ 780",
-      "kind": "En vivo",
-      "info": "Walter Sidotti, baterista de Patricio Rey y sus Redonditos de Ricota, comparte la despedida del año con Barbazul y Plagio. Una noche dedicada al repertorio ricotero.",
-      "ticket": "https://redtickets.uy/evento/FIN-DE-ANO-RIKOTERO-WALTER-SIDOTTI--BARBAZUL--PLAGIO/35284/",
-      "provider": "RedTickets",
-      "rate": "Tanda 2",
-      "genre": "Rock argentino"
-    },
-    {
-      "name": "LA BODEGUITA DEL SUR | LA FIESTA FINAL",
-      "date": "2026-12-30T22:30",
-      "venue": "La Bodeguita del Sur",
-      "zone": "Montevideo",
-      "destination": "La Bodeguita del Sur, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/la-bodeguita-del-sur-la-fiesta-final.jpg",
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/1132-la-bodeguita-del-sur-la-fiesta-final",
-      "source": "Uruguay en Vacaciones",
-      "price": "Desde $ 165",
-      "kind": "Fiestas",
-      "info": "",
-      "ticket": "https://redtickets.uy/evento/LA-BODEGUITA-DEL-SUR--LA-FIESTA-FINAL/35851/",
-      "provider": "RedTickets",
-      "rate": "Anticipada"
-    },
     {
       "name": "Año nuevo!",
       "date": "2026-12-31T02:00",
@@ -75,12 +25,12 @@ window.montevideo={
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/c5e3685a-998e-43ed-97ad-9963aed7a1be-event-35648.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/504-el-mediodia-la-previa-del-ano-nuevo",
       "source": "Uruguay en Vacaciones",
-      "price": "Desde $ 400",
+      "price": "Desde $ 500",
       "kind": "Fiestas",
       "info": "El Club de El Viejo Oeste adelanta la celebración de fin de año al mediodía del 31. La entrada de esta previa es distinta de la fiesta de medianoche.",
       "ticket": "https://redtickets.uy/evento/EL-MEDIODIA--La-Previa-del-Ano-Nuevo/35648/",
       "provider": "RedTickets",
-      "rate": "Tercera Tanda",
+      "rate": "Última Tanda - Remanente",
       "genre": "Fiesta de mediodía"
     },
     {
@@ -155,12 +105,12 @@ window.montevideo={
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/4029b52f-2689-4096-b286-2ecfb890b98a-event-35704.png",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/507-ano-nuevo-en-el-club-de-el-viejo-oeste",
       "source": "Uruguay en Vacaciones",
-      "price": "Desde $ 380",
+      "price": "Desde $ 500",
       "kind": "Fiestas",
       "info": "El Club de El Viejo Oeste recibe el año con una fiesta nocturna. Esta fecha es la celebración de medianoche, separada de la previa del mediodía.",
       "ticket": "https://redtickets.uy/evento/ANO-NUEVO-en-El-Club-de-El-Viejo-Oeste/35704/",
       "provider": "RedTickets",
-      "rate": "Segunda tanda",
+      "rate": "Última Tanda (con consumición)",
       "genre": "Fiesta de Año Nuevo"
     },
     {
@@ -197,6 +147,19 @@ window.montevideo={
       "provider": "Passline"
     },
     {
+      "name": "Año Nuevo 2027 en Cafetería Urbana: Maxi del Puerto b2b Valentín G, Kime y Tomás B",
+      "date": "2027-01-01T01:30",
+      "venue": "Cafetería Urbana Café Restó",
+      "zone": "Montevideo",
+      "destination": "Cafetería Urbana Café Restó, Montevideo, Uruguay",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/whatsapp-image-2026-12-30-at-06-48-22-2.jpg",
+      "url": "https://uruguayenvacaciones.com/cartelera/evento/1328-ano-nuevo-2027-en-cafeteria-urbana-maxi-del-puerto-b2b-valentin-g-kime-y-tomas-b",
+      "source": "Uruguay en Vacaciones",
+      "price": "",
+      "kind": "Fiestas",
+      "info": ""
+    },
+    {
       "name": "HAPPY NEW YEAR BY NO SLEEP CLUB",
       "date": "2027-01-01T02:00",
       "venue": "The Cube",
@@ -205,12 +168,12 @@ window.montevideo={
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/370e3659-e26c-4151-be14-e75d20f85a42-event-35535.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/734-happy-new-year-by-no-sleep-club",
       "source": "Uruguay en Vacaciones",
-      "price": "Desde $ 520",
+      "price": "Desde $ 690",
       "kind": "DJs",
       "info": "No Sleep Club recibe el año en The Cube. La fecha corresponde a la madrugada del 1 de enero, después del brindis del 31.",
       "ticket": "https://redtickets.uy/evento/HAPPY-NEW-YEAR-BY-NO-SLEEP-CLUB/35535/",
       "provider": "RedTickets",
-      "rate": "GENERAL LOTE 1",
+      "rate": "GENERAL LOTE 2",
       "genre": "Electrónica"
     },
     {
@@ -228,6 +191,19 @@ window.montevideo={
       "ticket": "https://redtickets.uy/evento/LOST-IN-SOUND-at-Cafe-del-Mar-Sunset-01012027/35884/",
       "provider": "RedTickets",
       "rate": "Members Last Call (hasta las 18:00) c/consumición"
+    },
+    {
+      "name": "Milonga Al Dente: milonga bajo las estrellas",
+      "date": "2027-01-02T20:00",
+      "venue": "Rambla y Frugoni",
+      "zone": "Montevideo",
+      "destination": "Rambla y Frugoni, Montevideo, Uruguay",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/whatsapp-image-2026-12-30-at-07-30-32-2.jpg",
+      "url": "https://uruguayenvacaciones.com/cartelera/evento/1346-milonga-al-dente-milonga-bajo-las-estrellas",
+      "source": "Uruguay en Vacaciones",
+      "price": "",
+      "kind": "En vivo",
+      "info": ""
     },
     {
       "name": "Recibimos el 2027",
@@ -524,6 +500,22 @@ window.montevideo={
       "practical": [
         "Hasta los 12 años inclusive, la entrada es gratuita. La organización indica que no se realizan devoluciones."
       ]
+    },
+    {
+      "name": "Lanzamiento Carnaval 2027",
+      "date": "2027-01-19T19:30",
+      "venue": "Velódromo Municipal de Montevideo",
+      "zone": "Montevideo",
+      "destination": "Velódromo Municipal de Montevideo, Montevideo, Uruguay",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/lanzamiento-carnaval-2027.png",
+      "url": "https://uruguayenvacaciones.com/cartelera/evento/1367-lanzamiento-carnaval-2027",
+      "source": "Uruguay en Vacaciones",
+      "price": "Desde $ 270",
+      "kind": "Fiestas",
+      "info": "",
+      "ticket": "https://redtickets.uy/evento/Lanzamiento-Carnaval-2027/35899/",
+      "provider": "RedTickets",
+      "rate": "TRIBUNA"
     },
     {
       "name": "FOGÓN Y GUITARRA. Castillo Pittamiglio",
@@ -828,7 +820,7 @@ window.montevideo={
       "venue": "Sala Zitarrosa",
       "zone": "Montevideo",
       "destination": "Sala Zitarrosa, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-encanto-al-alma.jpg",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/encanto-al-alma.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1224-encanto-al-alma",
       "source": "Uruguay en Vacaciones",
       "price": "",
@@ -931,7 +923,7 @@ window.montevideo={
       "venue": "Sala Zitarrosa",
       "zone": "Montevideo",
       "destination": "Sala Zitarrosa, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-ruperto-rocanrol.jpg",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ruperto-rocanrol.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1227-ruperto-rocanrol",
       "source": "Uruguay en Vacaciones",
       "price": "",
@@ -994,7 +986,7 @@ window.montevideo={
       "venue": "Sala Zitarrosa",
       "zone": "Montevideo",
       "destination": "Sala Zitarrosa, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-letu-ruibal.jpg",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/letu-ruibal.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1228-letu-ruibal",
       "source": "Uruguay en Vacaciones",
       "price": "",
@@ -1027,14 +1019,15 @@ window.montevideo={
       "zone": "Montevideo",
       "destination": "Antel Arena, Montevideo, Uruguay",
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/grilla-web-tickantel.png",
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/828-reik",
-      "source": "Uruguay en Vacaciones",
+      "url": "https://www.antelarena.com.uy/events/detail/reik-2027",
+      "source": "Antel Arena",
       "price": "Desde $ 1900",
       "kind": "En vivo",
       "info": "El trío mexicano formado en Mexicali combina baladas de guitarra acústica con pop latino y ritmos urbanos. Jesús Navarro comparte el escenario con Julio Ramírez y Bibi Marín.",
+      "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40021115/AA",
+      "provider": "Tickantel",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
-      "ticket": "https://tickantel.com.uy/ng/espectaculo/40021115/reik",
-      "provider": "Tickantel"
+      "genre": "Pop latino"
     },
     {
       "name": "Bebés a la Zitarrosa",
@@ -1042,7 +1035,7 @@ window.montevideo={
       "venue": "Sala Zitarrosa",
       "zone": "Montevideo",
       "destination": "Sala Zitarrosa, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-bebes-a-la-zitarrosa.jpg",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/bebes-a-la-zitarrosa.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1231-bebes-a-la-zitarrosa",
       "source": "Uruguay en Vacaciones",
       "price": "",
@@ -1294,14 +1287,15 @@ window.montevideo={
       "zone": "Montevideo",
       "destination": "Antel Arena, Montevideo, Uruguay",
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/grilla-web-tickantel.jpg",
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/834-sin-bandera",
-      "source": "Uruguay en Vacaciones",
+      "url": "https://www.antelarena.com.uy/events/detail/sin-bandera-2027",
+      "source": "Antel Arena",
       "price": "Desde $ 2000",
       "kind": "En vivo",
       "info": "Leonel García y Noel Schajris vuelven a unir sus voces en un concierto de pop romántico con piano, guitarra y armonías vocales.",
+      "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40021451/AA",
+      "provider": "Tickantel",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
-      "ticket": "https://tickantel.com.uy/ng/espectaculo/40021451/sin-bandera",
-      "provider": "Tickantel"
+      "genre": "Balada pop"
     },
     {
       "name": "La madre",
@@ -1309,7 +1303,7 @@ window.montevideo={
       "venue": "Auditorio Adela Reta",
       "zone": "Montevideo",
       "destination": "Auditorio Adela Reta, Montevideo, Uruguay",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/ia-la-madre.jpg",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/la-madre.jpg",
       "url": "https://uruguayenvacaciones.com/cartelera/evento/1239-la-madre",
       "source": "Uruguay en Vacaciones",
       "price": "",
@@ -1319,20 +1313,21 @@ window.montevideo={
       "provider": "Tickantel"
     },
     {
-      "name": "Mocedades sinfónico",
+      "name": "Mocedades",
       "date": "2027-03-11T21:00",
       "venue": "Antel Arena",
       "zone": "Montevideo",
       "destination": "Antel Arena, Montevideo, Uruguay",
       "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/11-marzo-mocedades-2.jpg",
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/226-mocedades-sinfonico",
-      "source": "Uruguay en Vacaciones",
+      "url": "https://www.antelarena.com.uy/events/detail/mocedades-2027",
+      "source": "Antel Arena",
       "price": "Desde $ 2900",
       "kind": "En vivo",
       "info": "El conjunto vocal español presenta su repertorio en formato sinfónico. Los arreglos orquestales acompañan las armonías a varias voces que distinguen al grupo.",
+      "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40022058/AA",
+      "provider": "Tickantel",
       "rate": "Referencia publicada por Uruguay en Vacaciones",
-      "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40022058/mocedades",
-      "provider": "Tickantel"
+      "genre": "Pop sinfónico"
     },
     {
       "name": "Julieta Laso",
@@ -1400,6 +1395,22 @@ window.montevideo={
       "rate": "Referencia publicada por Uruguay en Vacaciones",
       "ticket": "https://tickantel.com.uy/ng/espectaculo/40021655/ha-ash",
       "provider": "Tickantel"
+    },
+    {
+      "name": "La oreja de Van Gogh",
+      "date": "2027-03-17T21:00",
+      "venue": "Antel Arena",
+      "zone": "Montevideo",
+      "destination": "Antel Arena, Montevideo, Uruguay",
+      "image": "https://www.antelarena.com.uy/assets/img/LOVG_WEB_AA_1600x540-18fafdb0c1.png",
+      "url": "https://www.antelarena.com.uy/events/detail/la-oreja-de-van-gogh-2027",
+      "source": "Antel Arena",
+      "price": "",
+      "kind": "En vivo",
+      "info": "El grupo de San Sebastián lleva a Montevideo su pop de guitarras y melodías vocales, con un repertorio que se remonta a finales de los noventa.",
+      "ticket": "https://tickantel.com.uy/AntelArena/espectaculo/40020981/AA",
+      "provider": "Tickantel",
+      "genre": "Pop español"
     },
     {
       "name": "NICK OLIVERI (Queen of the Stone Age/ Kyuss)",

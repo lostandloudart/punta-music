@@ -1,86 +1,6 @@
 window.agenda={
-  "updated": "2026-12-30T14:43-03:00",
+  "updated": "2026-12-31T14:56-03:00",
   "events": [
-    {
-      "url": "https://ondapass.app/evento/punta-verano-2027-hedkandi-albarino-y-mar-353b",
-      "date": "2026-12-30T16:00",
-      "name": "PUNTA VERANO 2027 | HEDKANDI & ALBARIÑO Y MAR",
-      "venue": "Narbona",
-      "zone": "Manantiales",
-      "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/30350_banner6.png",
-      "price": "Desde $ 7.245",
-      "info": "La fiesta de tarde de Hedkandi une música house, vinos y gastronomía de mar en Narbona. La edición con Albariño y Mar reúne a Punta Verano y Wine Locals.",
-      "kind": "Fiestas",
-      "destination": "Narbona, Camino de la Vid, Maldonado, Uruguay",
-      "genre": "House · Sunset",
-      "ticket": "https://mientrada.com.uy/PuntaVerano/evento/punta-verano-2027-hedkandi-ampamp-albarino-y-mar-30350",
-      "provider": "Mi Entrada",
-      "practical": [
-        "La organización anuncia servicio de comida y barra libre premium. Revisá la modalidad de tu entrada."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/mood-open-summer-2027-bee8",
-      "date": "2026-12-30T19:00",
-      "name": "MOOD",
-      "venue": "Lotus Club",
-      "zone": "La Barra",
-      "image": "https://files.redtickets.uy/imagenes/bc72804d-358b-48bd-a52b-7be693964e45_Event_35571.jpg",
-      "price": "$ 900 – $ 1.200",
-      "info": "MOOD abre su temporada con una matiné en Lotus Club. La música empieza a las siete de la tarde y la propuesta está dirigida a un público adolescente.",
-      "kind": "Fiestas",
-      "genre": "Matiné · Adolescentes",
-      "practical": [
-        "Ingreso de 12 a 15 años. La edición de Año Nuevo tiene entrada independiente."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/cuarteto-nelson-cedres-y-yamile-burich-9d51",
-      "date": "2026-12-30T21:00",
-      "name": "Cuarteto Nelson Cedrés y Yamile Burich",
-      "venue": "Ferona La Juanita",
-      "zone": "José Ignacio",
-      "image": "https://images.venti.live/user-images/1797677859819-lg.jpg",
-      "price": "Desde US$ 20",
-      "info": "La formación de Nelson Cedrés recibe a la saxofonista Yamile Burich. En este formato el saxo puede llevar la melodía y después ceder espacio a la improvisación de los demás músicos.",
-      "kind": "En vivo",
-      "ticket": "https://venti.live/evento/cuarteto-nelson-cedres-y-yamile-burich",
-      "provider": "Venti",
-      "end": "2026-12-31T01:00",
-      "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
-      "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
-      "genre": "Jazz · Cuarteto"
-    },
-    {
-      "url": "https://uruguayenvacaciones.com/cartelera/evento/1093-tributo-a-creedence-clearwater-revival",
-      "name": "Tributo a Creedence Clearwater Revival",
-      "venue": "Pueblo Narakan",
-      "zone": "Punta del Este",
-      "date": "2026-12-30T21:30",
-      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/whatsapp-image-2026-12-27-at-03-07-21.jpg",
-      "kind": "En vivo",
-      "price": "$ 400",
-      "source": "Uruguay en Vacaciones",
-      "info": "El Pantano Gris repasa el repertorio de Creedence Clearwater Revival, la banda californiana que mezcló rock, blues y country a fines de los sesenta.",
-      "destination": "Pueblo Narakan, Juan Díaz de Solís 678, Punta del Este, Uruguay",
-      "rate": "Precio de referencia de Uruguay en Vacaciones",
-      "genre": "Rock de raíces · Tributo"
-    },
-    {
-      "url": "https://ondapass.app/evento/imanol-theic-30-12-383a",
-      "date": "2026-12-30T23:59",
-      "name": "Imanol Theic 30.12",
-      "venue": "Soho, Punta del Este",
-      "zone": "Punta del Este",
-      "image": "https://storage.googleapis.com/entraste-media/1798117196_d0f2d5955173f079.webp",
-      "price": "Desde $ 500",
-      "info": "Imanol Theic encabeza la noche del miércoles en Soho, en la rambla del puerto. El inicio publicado corresponde al final del 30 de diciembre, la noche previa a Año Nuevo.",
-      "kind": "Fiestas",
-      "ticket": "https://app.entraste.com/events/imanol-theic-3012",
-      "provider": "Entraste",
-      "rate": "Primera tanda",
-      "genre": "Fiesta · Puerto"
-    },
     {
       "url": "https://ondapass.app/evento/ano-nuevo-en-el-mar-291f",
       "date": "2026-12-31T16:00",
@@ -143,7 +63,7 @@ window.agenda={
       "venue": "Cipriani",
       "zone": "Punta del Este",
       "image": "https://get-in.com/_next/image?url=https%3A%2F%2Fstatic.getin.xyz%2Fgallery%2Fdesktop_cover_20261028_152029_426089.png&w=640&q=90",
-      "price": "Desde US$ 400",
+      "price": "Desde US$ 550",
       "info": "El productor sudafricano mezcla percusiones africanas, voces y bases de deep house en la celebración de Año Nuevo de Cipriani.",
       "kind": "DJs",
       "genre": "Afro house · Deep house",
@@ -187,13 +107,54 @@ window.agenda={
       ]
     },
     {
+      "url": "https://puntavibe.com/eventos/spoy-nye-en-oak-2026-12-31",
+      "name": "SPOY NYE en OAK",
+      "venue": "OAK",
+      "zone": "La Barra",
+      "date": "2026-12-31T23:55",
+      "image": "https://cdn.flashpass.com.ar/events/portadas/Ta4xYJceU0K6.webp",
+      "kind": "Fiestas",
+      "price": "US$ 60",
+      "source": "Punta Vibe",
+      "info": "La celebración de Año Nuevo de OAK comienza poco antes de medianoche en La Barra. En Flashpass se pueden consultar los sectores de la fiesta.",
+      "rate": "Precio de referencia de Punta Vibe",
+      "end": "2027-01-01T07:00",
+      "genre": "Fiesta · Año Nuevo",
+      "ticket": "https://events.flashpass.com.ar/eventos/ano-nuevo-oak-5899",
+      "provider": "Flashpass"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/primero-sol-huma-2026-12-31",
+      "name": "Primero Sol @ HUMA",
+      "venue": "HUMA · The Grand Hotel",
+      "zone": "Punta del Este",
+      "date": "2026-12-31T23:55",
+      "image": "https://www.passline.com/imagenes/eventos/-833179-rec.jpg",
+      "kind": "DJs",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "Peces Raros lleva su formato de electrónica en vivo al piso 9 de The Grand Hotel. El dúo argentino combina sintetizadores y canciones de raíz rockera. La fiesta anuncia barra libre de 23:59 a 06:00.",
+      "end": "2027-01-01T06:00",
+      "ticket": "https://www.passline.com/eventos/primero-sol-huma",
+      "provider": "Passline",
+      "press": [
+        "Jodify",
+        "https://jodify.com.ar/event/3ff4f293-5626-4c22-880d-dffc27816f2d"
+      ],
+      "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
+      "genre": "Electrónica en vivo · Indie",
+      "practical": [
+        "El acceso es por The Grand Hotel, piso 9. La barra libre anunciada va de 23:59 a 06:00."
+      ]
+    },
+    {
       "url": "https://ondapass.app/evento/hot-since-82-nye-la-finca-fragment-1ef6",
       "date": "2026-12-31T23:59",
       "name": "Hot Since 82",
       "venue": "Medellin Polo Club & Cabalgatas",
       "zone": "Punta del Este",
       "image": "https://images.venti.live/user-images/1788868982992-lg.jpg",
-      "price": "US$ 100 – US$ 200",
+      "price": "US$ 120 – US$ 300",
       "info": "El británico Daley Padley, conocido como Hot Since 82, lleva su sonido de club a una celebración conjunta de La Finca y Fragment. El predio de esta fecha es Medellín Polo Club.",
       "kind": "DJs",
       "ticket": "https://venti.live/evento/hot-since-82-NYE-la-finca-&-fragment",
@@ -206,40 +167,6 @@ window.agenda={
       "practical": [
         "Programá la vuelta desde la ruta 10. El predio está en el km 176, fuera de la península."
       ]
-    },
-    {
-      "url": "https://ondapass.app/evento/el-templo-nye-2027-5095",
-      "date": "2026-12-31T23:59",
-      "name": "El Templo - NYE 2027",
-      "venue": "El bosque",
-      "zone": "Punta del Este",
-      "image": "https://storage.googleapis.com/entraste-media/1790701528_1c7b13eb4e397b08.webp",
-      "price": "Desde US$ 150",
-      "info": "El Templo instala su celebración en El Bosque, sobre la ruta 10. El horario de las 23:59 marca la noche del 31, aunque gran parte de la fiesta transcurre el 1 de enero.",
-      "kind": "Fiestas",
-      "ticket": "https://app.entraste.com/events/el-templo-nye-2027",
-      "provider": "Entraste",
-      "rate": "PREVENTA 10 +30",
-      "destination": "Ruta 10 km 169, Maldonado, Uruguay",
-      "genre": "Fiesta · Año Nuevo",
-      "practical": [
-        "La referencia de acceso es el km 169 de la ruta 10. Revisá la categoría de tu pase antes de comprar."
-      ]
-    },
-    {
-      "url": "https://ondapass.app/evento/nye-en-soho-9ed0",
-      "date": "2026-12-31T23:59",
-      "name": "NYE EN SOHO",
-      "venue": "Soho, Punta del Este",
-      "zone": "Punta del Este",
-      "image": "https://storage.googleapis.com/entraste-media/1797007645_caa4036f18636c6a.webp",
-      "price": "Desde $ 1000",
-      "info": "La fiesta de Soho se hace en la rambla del puerto, en la península. El ingreso publicado es a las 23:59 del jueves, con baile durante la madrugada del viernes.",
-      "kind": "Fiestas",
-      "ticket": "https://app.entraste.com/events/nye-en-soho",
-      "provider": "Entraste",
-      "rate": "segunda tanda",
-      "genre": "Fiesta · Año Nuevo"
     },
     {
       "url": "https://ondapass.app/evento/ano-nuevo-en-ferona-5ad2",
@@ -278,6 +205,36 @@ window.agenda={
       ]
     },
     {
+      "url": "https://ondapass.app/evento/el-templo-nye-2027-5095",
+      "date": "2026-12-31T23:59",
+      "name": "El Templo - NYE 2027",
+      "venue": "El bosque",
+      "zone": "Punta del Este",
+      "image": "https://storage.googleapis.com/entraste-media/1790701528_1c7b13eb4e397b08.webp",
+      "price": "Desde US$ 250",
+      "info": "El Templo instala su celebración en El Bosque, sobre la ruta 10. El horario de las 23:59 marca la noche del 31, aunque gran parte de la fiesta transcurre el 1 de enero.",
+      "kind": "Fiestas",
+      "ticket": "https://app.entraste.com/events/el-templo-nye-2027",
+      "provider": "Entraste",
+      "rate": "PREVENTA 12 +30",
+      "destination": "Ruta 10 km 169, Maldonado, Uruguay",
+      "genre": "Fiesta · Año Nuevo",
+      "practical": [
+        "La referencia de acceso es el km 169 de la ruta 10. Revisá la categoría de tu pase antes de comprar."
+      ]
+    },
+    {
+      "url": "https://ondapass.app/evento/sensation-new-years-eve-c965",
+      "date": "2026-12-31T23:59",
+      "name": "SENSATION - NEW YEARS EVE",
+      "venue": "104, Punta del Este",
+      "zone": "Manantiales",
+      "image": "https://storage.googleapis.com/entraste-media/1789780754_f380466337514f68.webp",
+      "price": "US$ 200 – US$ 500",
+      "info": "Toman, Agustín Clark, Dellacasa y Sour District integran la programación electrónica de Año Nuevo en La 104.",
+      "kind": "DJs"
+    },
+    {
       "url": "https://ondapass.app/evento/fantasy-nye-2027-5bb2",
       "date": "2026-12-31T23:59",
       "name": "FANTASY NYE - 2027",
@@ -297,6 +254,21 @@ window.agenda={
       ]
     },
     {
+      "url": "https://ondapass.app/evento/nye-en-soho-9ed0",
+      "date": "2026-12-31T23:59",
+      "name": "NYE EN SOHO",
+      "venue": "Soho, Punta del Este",
+      "zone": "Punta del Este",
+      "image": "https://storage.googleapis.com/entraste-media/1797007645_caa4036f18636c6a.webp",
+      "price": "Desde $ 1000",
+      "info": "La fiesta de Soho se hace en la rambla del puerto, en la península. El ingreso publicado es a las 23:59 del jueves, con baile durante la madrugada del viernes.",
+      "kind": "Fiestas",
+      "ticket": "https://app.entraste.com/events/nye-en-soho",
+      "provider": "Entraste",
+      "rate": "segunda tanda",
+      "genre": "Fiesta · Año Nuevo"
+    },
+    {
       "url": "https://app.entraste.com/events/sensation-new-years-eve",
       "provider": "Entraste",
       "date": "2026-12-31T23:59",
@@ -304,10 +276,10 @@ window.agenda={
       "venue": "La 104",
       "zone": "Manantiales",
       "kind": "DJs",
-      "price": "Desde US$ 150",
+      "price": "Desde US$ 250",
       "image": "https://storage.googleapis.com/entraste-media/1789780754_f380466337514f68.webp",
       "info": "La pista electrónica de Sensation combina a Toman y Agustín Clark con Dellacasa y Sour District. Key participa en la selección musical de esta celebración en La 104.",
-      "rate": "Preventa 11",
+      "rate": "Preventa 13",
       "destination": "Ruta 104 km 3,5, Manantiales, Uruguay",
       "genre": "House · Electrónica"
     },
@@ -347,6 +319,28 @@ window.agenda={
       ]
     },
     {
+      "url": "https://puntavibe.com/eventos/after-hour-power-boat-edition-ano-nuevo-en-el-mar-2027-01-01",
+      "name": "AFTER HOUR POWER BOAT EDITION - AÑO NUEVO EN EL MAR",
+      "venue": "Puerto de Punta del Este",
+      "zone": "Punta del Este",
+      "date": "2027-01-01T06:00",
+      "image": "https://www.passline.com/imagenes/eventos/-846003-rec.jpg",
+      "kind": "Fiestas",
+      "price": "$ 2440",
+      "source": "Punta Vibe",
+      "info": "Carlos Díaz, Matteo Americola, Böer, Lela y Magia comparten la cabina del Oceanía. La fiesta empieza al amanecer y sigue a bordo hasta el mediodía.",
+      "rate": "Precio de referencia de Punta Vibe",
+      "end": "2027-01-01T13:00",
+      "ticket": "https://www.passline.com/eventos/after-hour-power-boat-edition-ano-nuevo-en-el-mar",
+      "provider": "Passline",
+      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
+      "destination": "Puerto de Punta del Este, amarra 42, entrada por Ártico, Uruguay",
+      "genre": "Electrónica · After a bordo",
+      "practical": [
+        "De 06:00 a 13:00. Amarra 42, entrada por Ártico. La salida puede reprogramarse por lluvia."
+      ]
+    },
+    {
       "url": "https://ondapass.app/evento/first-sunset-2027-e581",
       "date": "2027-01-01T16:00",
       "name": "First Sunset 2027",
@@ -378,8 +372,65 @@ window.agenda={
       "end": "2027-01-02T05:00"
     },
     {
+      "url": "https://puntavibe.com/eventos/close-x-festa-plus15-en-open-park-2027-01-01",
+      "name": "Close x Festa — Plus15 en Open Park",
+      "venue": "Open Park",
+      "zone": "Punta del Este",
+      "date": "2027-01-01T23:59",
+      "image": "",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "Close y Festa llevan su edición Plus15 a Open Park. La fecha corresponde a la noche del viernes 1 de enero, en el predio junto al puente de La Barra.",
+      "ticket": "https://redtickets.uy/evento/CLOSE-x-FESTA--Open-Park/35476/",
+      "provider": "Redtickets",
+      "genre": "Fiesta · Plus15",
+      "practical": [
+        "Antes de comprar en RedTickets, revisá la edad de ingreso y la autorización requerida para menores."
+      ]
+    },
+    {
+      "url": "https://puntavibe.com/eventos/club-house-pde-2027-01-01",
+      "name": "CLUB HOUSE PDE",
+      "venue": "Montoya, PDE",
+      "zone": "La Barra",
+      "date": "2027-01-01T23:59",
+      "image": "https://img.cobraticket.uy/nO9zSRSgGnN9qg18jNHnR.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "Fiesta de Año Nuevo en formato de encuentro en una casa de Montoya. Confirmá el punto de ingreso con la organización antes de ir.",
+      "end": "2027-01-02T05:00",
+      "genre": "Fiesta · Montoya",
+      "ticket": "https://cobraticket.uy/e/club-house-pde-458596",
+      "provider": "CobraTicket",
+      "practical": [
+        "El mapa indica la zona de Montoya, no una dirección de acceso confirmada."
+      ]
+    },
+    {
+      "url": "https://puntavibe.com/eventos/fronteo-yacht-party-open-summer-2027-01-02",
+      "name": "FRONTEO YACHT PARTY OPEN SUMMER",
+      "venue": "Isla Gorriti",
+      "zone": "Punta del Este",
+      "date": "2027-01-02T16:00",
+      "image": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/31026_banner6.png",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "Fronteo abre su temporada con una salida de tarde vinculada a Isla Gorriti. La entrada se vende por Mi Entrada y corresponde a una experiencia sobre el agua.",
+      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
+      "destination": "Puerto de Punta del Este, Maldonado, Uruguay",
+      "genre": "Fiesta a bordo",
+      "ticket": "https://www.mientrada.com.uy/evento/fronteo-yacht-party-open-summer-31026",
+      "provider": "Mi Entrada",
+      "practical": [
+        "Isla Gorriti es la referencia de la actividad. Consultá el punto de embarque y la hora límite antes de ir."
+      ]
+    },
+    {
       "url": "https://ondapass.app/evento/sabado-2-01-michael-bibi-18-10b6",
-      "date": "2027-01-02T17:00",
+      "date": "2027-01-02T18:00",
       "name": "Michael Bibi",
       "venue": "Narbona",
       "zone": "Manantiales",
@@ -459,6 +510,22 @@ window.agenda={
       "genre": "Canción de autor"
     },
     {
+      "url": "https://ondapass.app/evento/bonaire-punta-del-este-2027-3e76",
+      "date": "2027-01-02T23:00",
+      "name": "Bonaire - Punta del Este 2027",
+      "venue": "Aguaverde Wine Lodge",
+      "zone": "La Barra",
+      "image": "https://images.venti.live/user-images/1792508652978-lg.jpg",
+      "price": "US$ 115 – US$ 130",
+      "info": "Fiesta en Aguaverde Wine Lodge. Consultá la programación y las condiciones de ingreso en Ondapass.",
+      "kind": "Fiestas",
+      "ticket": "https://venti.live/evento/bonaire-punta-del-este-2027",
+      "provider": "Venti",
+      "end": "2027-01-03T06:00",
+      "rate": "Precio de referencia de la agenda. Confirmá en Venti.",
+      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay"
+    },
+    {
       "url": "https://ondapass.app/evento/music-on-pde-2027-688c",
       "date": "2027-01-02T23:00",
       "name": "Music On · Marco Carola y Mau P",
@@ -479,24 +546,6 @@ window.agenda={
       ],
       "detail": "El horario corresponde al evento completo. El inicio de cada set puede ser posterior.",
       "genre": "Tech house · B2B"
-    },
-    {
-      "url": "https://venti.live/evento/bonaire-punta-del-este-2027",
-      "provider": "Venti",
-      "date": "2027-01-02T23:00",
-      "name": "Bonaire - Punta del Este 2027",
-      "venue": "Aguaverde Wine Lodge",
-      "zone": "La Barra",
-      "kind": "Fiestas",
-      "price": "",
-      "image": "https://images.venti.live/user-images/1792508652978-lg.jpg",
-      "info": "Bonaire reúne en Aguaverde a Pabels, Dobao, Juna, Pato Mallet, Loïc, Signo, Rockets e Isabella. La propuesta se presenta como Asamblea Hedonista, con una selección de varios artistas para la misma noche.",
-      "end": "2027-01-03T06:00",
-      "destination": "Aguaverde Wine Lodge, Camino del Cerro Eguzquiza km 7, Maldonado, Uruguay",
-      "genre": "Electrónica · Festival",
-      "practical": [
-        "La organización indica ingreso para mayores de 23 años."
-      ]
     },
     {
       "url": "https://ondapass.app/evento/paradise-2-fancy-x-odisea-x-set-3ffc",
@@ -556,8 +605,47 @@ window.agenda={
       "price": "Desde $ 500",
       "image": "https://storage.googleapis.com/entraste-media/1793380501_031e661e802a00fe.webp",
       "info": "La selección de Soho combina reguetón y éxitos de pista. Es una opción para salir por la península y seguir la noche sin desplazarse hasta los predios de la ruta 10.",
-      "rate": "Sabados de Noviembre",
+      "rate": "Tickets Sabados",
       "genre": "Reguetón · Pop"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/picheo-808-2027-01-02",
+      "name": "PICHEO 808",
+      "venue": "Lotus Club",
+      "zone": "La Barra",
+      "date": "2027-01-02T23:59",
+      "image": "https://img.cobraticket.uy/_GkzSzQjahN1nbn1PUyXL.jpg",
+      "kind": "Fiestas",
+      "price": "US$ 20",
+      "source": "Punta Vibe",
+      "info": "Picheo tiene dos noches anunciadas en La Barra, el 2 y el 8 de enero. Verificá la fecha en Cobraticket antes de elegir tu entrada.",
+      "rate": "Precio de referencia de Punta Vibe",
+      "end": "2027-01-03T06:00",
+      "genre": "Fiesta · Club",
+      "ticket": "https://cobraticket.uy/e/picheo-808-994585",
+      "provider": "CobraTicket"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este-2027-01-03",
+      "name": "AFTER HOUR POWER BOAT EDITION - IBIZA EN PUNTA DEL ESTE",
+      "venue": "Puerto de Punta del Este",
+      "zone": "Punta del Este",
+      "date": "2027-01-03T06:00",
+      "image": "https://www.passline.com/imagenes/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este-585281-rec.jpg",
+      "kind": "Fiestas",
+      "price": "$ 2440",
+      "source": "Punta Vibe",
+      "info": "La edición Ibiza en Punta del Este lleva a Carlos Díaz, Matteo Americola, Böer, Lela y Magia al Oceanía. Es una salida de mañana, con DJs a bordo y regreso a primera hora de la tarde.",
+      "rate": "Precio de referencia de Punta Vibe",
+      "end": "2027-01-03T13:00",
+      "ticket": "https://www.passline.com/eventos/after-hour-power-boat-edition-ibiza-en-punta-del-este",
+      "provider": "Passline",
+      "detail": "Confirmá el muelle y la hora de embarque con el organizador. La ubicación del puerto es orientativa.",
+      "destination": "Puerto de Punta del Este, amarra 42, entrada por Ártico, Uruguay",
+      "genre": "Electrónica · After a bordo",
+      "practical": [
+        "De 06:00 a 13:00. Amarra 42, entrada por Ártico. Sujeto a reprogramación si llueve."
+      ]
     },
     {
       "url": "https://ondapass.app/evento/yacht-party-20c6",
@@ -1025,6 +1113,37 @@ window.agenda={
       ]
     },
     {
+      "url": "https://puntavibe.com/eventos/festival-branca-2027-01-08",
+      "name": "Festival Fernet Branca",
+      "venue": "Open Park",
+      "zone": "Punta del Este",
+      "date": "2027-01-08T23:59",
+      "image": "https://app.entraste.com/events/festival-0801/opengraph-image?f30f232fc873918e",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "La edición de verano del Festival Fernet Branca se realiza en Open Park, junto al puente de La Barra. Entraste gestiona las entradas y los sectores.",
+      "ticket": "https://app.entraste.com/events/festival-0801",
+      "provider": "Entraste",
+      "genre": "Festival · Fiesta"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/picheo-808-2027-01-08",
+      "name": "PICHEO 808",
+      "venue": "Lotus Club",
+      "zone": "La Barra",
+      "date": "2027-01-08T23:59",
+      "image": "https://img.cobraticket.uy/qRkIsBFmwytp0-zX-gJ9K.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "Picheo tiene dos noches anunciadas en La Barra, el 2 y el 8 de enero. Verificá la fecha en Cobraticket antes de elegir tu entrada.",
+      "end": "2027-01-09T02:00",
+      "genre": "Fiesta · Club",
+      "ticket": "https://cobraticket.uy/e/picheo-808-371046",
+      "provider": "CobraTicket"
+    },
+    {
       "name": "Candlelight: Las Cuatro Estaciones de Vivaldi",
       "venue": "Jean Clevers Parque Hotel (Ballroom)",
       "zone": "Punta del Este",
@@ -1121,12 +1240,12 @@ window.agenda={
     {
       "url": "https://ondapass.app/evento/key-presenta-chris-stassy-2d08",
       "date": "2027-01-09T23:00",
-      "name": "Chris Stussy, Mateo Dufour y Nahomi",
+      "name": "Key Presenta CHRIS STUSSY",
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://storage.googleapis.com/entraste-media/1790019407_e299270b1ade93a6.webp",
       "price": "Desde US$ 38",
-      "info": "Chris Stussy combina bajos elásticos, percusión de club y pasajes de deep house. Mateo Dufour y Nahomi completan la programación de Key.",
+      "info": "En cabina, Chris Stussy, Mateo Dufour y Nahomi.",
       "kind": "DJs",
       "ticket": "https://app.entraste.com/events/key-presenta-chris-stassy",
       "provider": "Entraste",
@@ -1156,10 +1275,10 @@ window.agenda={
       "venue": "Open Park",
       "zone": "La Barra",
       "image": "https://files.redtickets.uy/imagenes/fbf833e2-5a99-4f6b-a66b-a615f0878940_Event_34875.jpg",
-      "price": "Desde $ 2.520",
+      "price": "Desde $ 2.920",
       "info": "El cantautor uruguayo presenta Taracá en Open Park. Su música combina guitarra acústica, ritmos de raíz rioplatense y producción electrónica, con letras que juegan con la métrica y los dobles sentidos.",
       "kind": "En vivo",
-      "rate": "CAMPO GENERAL TANDA 1",
+      "rate": "CAMPO GENERAL TANDA 2",
       "destination": "Open Park, La Barra, Maldonado, Uruguay",
       "genre": "Canción rioplatense"
     },
@@ -1251,6 +1370,22 @@ window.agenda={
       "end": "2027-01-15T01:00",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
       "genre": "Funk"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/club-jueves-2027-01-14",
+      "name": "CLUB JUEVES",
+      "venue": "Lotus Club",
+      "zone": "La Barra",
+      "date": "2027-01-14T23:59",
+      "image": "https://img.cobraticket.uy/RBR_5z6DuwpEmxQG3VHKS.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
+      "end": "2027-01-15T06:00",
+      "genre": "Fiesta semanal",
+      "ticket": "https://cobraticket.uy/e/club-jueves-266458",
+      "provider": "CobraTicket"
     },
     {
       "url": "https://venti.live/evento/mr-koolt-y-melina-serser",
@@ -1380,6 +1515,22 @@ window.agenda={
       "genre": "Fiesta · Club"
     },
     {
+      "url": "https://puntavibe.com/eventos/club-jueves-2027-01-21",
+      "name": "CLUB JUEVES",
+      "venue": "Lotus Club",
+      "zone": "La Barra",
+      "date": "2027-01-21T23:59",
+      "image": "https://img.cobraticket.uy/7SutUZDUcvUD-kVsywz-E.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
+      "end": "2027-01-22T06:00",
+      "genre": "Fiesta semanal",
+      "ticket": "https://cobraticket.uy/e/club-jueves-201616",
+      "provider": "CobraTicket"
+    },
+    {
       "url": "https://venti.live/evento/palta-and-the-moods",
       "provider": "Venti",
       "date": "2027-01-22T21:00",
@@ -1463,6 +1614,53 @@ window.agenda={
       "provider": "Fever"
     },
     {
+      "url": "https://puntavibe.com/eventos/playme-summer-2027-12-anos-2027-01-23",
+      "name": "PlayMe Summer 2027 — 12 años",
+      "venue": "Roll & Rock Beach House",
+      "zone": "Punta del Este",
+      "date": "2027-01-23T20:00",
+      "image": "",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "PlayMe celebra sus doce años en Roll & Rock Beach House. La fiesta comienza a las ocho de la noche frente a Playa Brava, antes de la franja habitual de medianoche.",
+      "ticket": "https://redtickets.uy/evento/PlayMe-Summer-2027/35545/",
+      "provider": "Redtickets",
+      "genre": "Fiesta de playa · Aniversario"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/latm-2027-01-23",
+      "name": "LATM",
+      "venue": "Lotus Club",
+      "zone": "La Barra",
+      "date": "2027-01-23T22:00",
+      "image": "https://img.cobraticket.uy/27Se5QLi5anexxCKeQ6CW.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "La convocatoria de La TM comienza a las diez en La Barra. La organización también anuncia una edición +35 más tarde esa noche. Revisá cuál de las dos aparece en tu pase.",
+      "end": "2027-01-24T05:00",
+      "genre": "Fiesta · Club"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/latm-35-2027-01-23",
+      "name": "LATM +35",
+      "venue": "OAK",
+      "zone": "La Barra",
+      "date": "2027-01-23T23:00",
+      "image": "https://img.cobraticket.uy/dPYGF0Z89Dhu409YC_mZw.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "La edición para mayores de 35 años se realiza en OAK a las 23:00. La otra fecha de La TM de esa misma noche figura con un horario diferente.",
+      "genre": "Fiesta · Mayores de 35",
+      "ticket": "https://cobraticket.uy/e/latm-35-885311",
+      "provider": "CobraTicket",
+      "practical": [
+        "El anuncio identifica esta fecha como +35."
+      ]
+    },
+    {
       "url": "https://ondapass.app/evento/blavicio-4st-chapter-at-open-park-b960",
       "date": "2027-01-23T23:59",
       "name": "BLAVICIO 4ST CHAPTER - AT OPEN PARK",
@@ -1494,6 +1692,18 @@ window.agenda={
       "genre": "Pop instrumental · Homenaje",
       "ticket": "https://feverup.com/m/804599",
       "provider": "Fever"
+    },
+    {
+      "url": "https://uruguayenvacaciones.com/cartelera/evento/1286-hakuna-group-music-en-uruguay",
+      "name": "Hakuna Group Music en Uruguay",
+      "venue": "Centro de Convenciones",
+      "zone": "Punta del Este",
+      "date": "2027-01-24T18:00",
+      "image": "https://uruguayenvacaciones.com/uploads/eventos/2026/12/hakuna-group-music-en-uruguay.png",
+      "kind": "En vivo",
+      "price": "",
+      "source": "Uruguay en Vacaciones",
+      "info": ""
     },
     {
       "name": "Candlelight: Homenaje a Charly García",
@@ -1554,6 +1764,22 @@ window.agenda={
       "end": "2027-01-28T01:00",
       "destination": "Ferona, 588R+MG7 Albatros, La Juanita, José Ignacio, Uruguay",
       "genre": "Soul · Rock · Septeto"
+    },
+    {
+      "url": "https://puntavibe.com/eventos/club-jueves-2027-01-28",
+      "name": "CLUB JUEVES",
+      "venue": "Lotus Club",
+      "zone": "La Barra",
+      "date": "2027-01-28T23:59",
+      "image": "https://img.cobraticket.uy/VJ4mO3qwqif9UzboT2gal.jpg",
+      "kind": "Fiestas",
+      "price": "",
+      "source": "Punta Vibe",
+      "info": "El ciclo de los jueves de Lotus tiene tres fechas anunciadas en enero, los días 14, 21 y 28. Las entradas se ofrecen por fecha a través de Cobraticket.",
+      "end": "2027-01-29T06:00",
+      "genre": "Fiesta semanal",
+      "ticket": "https://cobraticket.uy/e/club-jueves-767510",
+      "provider": "CobraTicket"
     },
     {
       "url": "https://uruguayenvacaciones.com/cartelera/evento/287-flamenco-handpan",
